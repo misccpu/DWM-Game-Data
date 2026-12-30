@@ -21,7 +21,7 @@
     "skill": {
       "type": "string",
       "minLength": 1,
-      "description": "Exact skill name associated with this resistance category. The skill should also exist in the corresponding game's skills dataset."
+      "description": "Exact skill name associated with this resistance category. Some mapped names may be effects or staff abilities rather than entries in the skill acquisition dataset."
     }
   }
 }
