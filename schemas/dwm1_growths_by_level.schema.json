@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/dwm1_growths_by_level.schema.json",
+  "title": "DWM1 Growths by Level Record",
+  "description": "A row from the DWM1 level-by-level growth reference matrix. Numeric CSV column labels are retained as string property names and identify growth indexes; values are nonnegative cumulative growth reference values.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "level",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31"
+  ],
+  "properties": {
+    "0": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 0; the source uses numeric column labels."
+    },
+    "1": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 1; the source uses numeric column labels."
+    },
+    "2": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 2; the source uses numeric column labels."
+    },
+    "3": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 3; the source uses numeric column labels."
+    },
+    "4": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 4; the source uses numeric column labels."
+    },
+    "5": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 5; the source uses numeric column labels."
+    },
+    "6": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 6; the source uses numeric column labels."
+    },
+    "7": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 7; the source uses numeric column labels."
+    },
+    "8": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 8; the source uses numeric column labels."
+    },
+    "9": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 9; the source uses numeric column labels."
+    },
+    "10": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 10; the source uses numeric column labels."
+    },
+    "11": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 11; the source uses numeric column labels."
+    },
+    "12": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 12; the source uses numeric column labels."
+    },
+    "13": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 13; the source uses numeric column labels."
+    },
+    "14": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 14; the source uses numeric column labels."
+    },
+    "15": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 15; the source uses numeric column labels."
+    },
+    "16": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 16; the source uses numeric column labels."
+    },
+    "17": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 17; the source uses numeric column labels."
+    },
+    "18": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 18; the source uses numeric column labels."
+    },
+    "19": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 19; the source uses numeric column labels."
+    },
+    "20": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 20; the source uses numeric column labels."
+    },
+    "21": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 21; the source uses numeric column labels."
+    },
+    "22": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 22; the source uses numeric column labels."
+    },
+    "23": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 23; the source uses numeric column labels."
+    },
+    "24": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 24; the source uses numeric column labels."
+    },
+    "25": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 25; the source uses numeric column labels."
+    },
+    "26": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 26; the source uses numeric column labels."
+    },
+    "27": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 27; the source uses numeric column labels."
+    },
+    "28": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 28; the source uses numeric column labels."
+    },
+    "29": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 29; the source uses numeric column labels."
+    },
+    "30": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 30; the source uses numeric column labels."
+    },
+    "31": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Cumulative growth reference value for growth index 31; the source uses numeric column labels."
+    },
+    "level": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 99,
+      "description": "Monster level represented by this row."
+    }
+  }
+}
