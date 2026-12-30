@@ -85,7 +85,7 @@
         2,
         3
       ],
-      "description": "Game-defined sex code. Numeric meanings are not expanded here; use the established DWM1 reference for their definitions."
+      "description": "Sex ratio code: 0 = always male; 1 = 9/10 male; 2 = even chance; 3 = 5/6 female. These definitions are intended to apply to both DWM1 and DWM2; the exact ratios remain to be verified against game behavior."
     },
     "fly": {
       "type": "integer",
