@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/foreign_master_encounter_dwm1.schema.json",
+  "title": "DWM1 Foreign Master Encounter Record",
+  "description": "A challenge-specific DWM1 Foreign Master encounter record containing the monster's pool, level, stats, and starting skills. This research dataset is not part of the normal bot-facing data interface.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "pool",
+    "level",
+    "hp",
+    "mp",
+    "atk",
+    "def",
+    "agl",
+    "int",
+    "skill1",
+    "skill2",
+    "skill3"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Monster name as recorded for the Foreign Master encounter."
+    },
+    "pool": {
+      "type": "string",
+      "enum": [
+        "1-18",
+        "19-38",
+        "39-58",
+        "59-78",
+        "79-98",
+        "99-118",
+        "119-138",
+        "139+"
+      ],
+      "description": "Foreign Master encounter pool grouping."
+    },
+    "level": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Monster level in the encounter record."
+    },
+    "hp": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Recorded HP stat for the encounter."
+    },
+    "mp": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Recorded MP stat for the encounter."
+    },
+    "atk": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Recorded ATK stat for the encounter."
+    },
+    "def": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Recorded DEF stat for the encounter."
+    },
+    "agl": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Recorded AGL stat for the encounter."
+    },
+    "int": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Recorded INT stat for the encounter."
+    },
+    "skill1": {
+      "type": "string",
+      "minLength": 1,
+      "description": "First recorded starting skill."
+    },
+    "skill2": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Second recorded starting skill."
+    },
+    "skill3": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "Third recorded starting skill; null where the source cell is blank."
+    }
+  }
+}
