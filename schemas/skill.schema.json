@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/skill.schema.json",
+  "title": "Dragon Warrior Monsters Skill",
+  "description": "Shared record schema for skill acquisition requirements in Dragon Warrior Monsters (DWM1) and Dragon Warrior Monsters 2 (DWM2). Each game's skill records are defined in its own dataset.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "level",
+    "hp",
+    "mp",
+    "atk",
+    "def",
+    "agl",
+    "int"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Skill name."
+    },
+    "level": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Minimum monster level required to learn the skill."
+    },
+    "hp": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum HP required to learn the skill; 0 means no HP requirement."
+    },
+    "mp": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum MP required to learn the skill; 0 means no MP requirement."
+    },
+    "atk": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum Attack required to learn the skill; 0 means no Attack requirement."
+    },
+    "def": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum Defense required to learn the skill; 0 means no Defense requirement."
+    },
+    "agl": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum Agility required to learn the skill; 0 means no Agility requirement."
+    },
+    "int": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Minimum Intelligence required to learn the skill; 0 means no Intelligence requirement."
+    }
+  }
+}
