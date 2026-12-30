@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/resistance.schema.json",
+  "title": "Dragon Warrior Monsters Resistance-to-Skill Mapping",
+  "description": "A single row from a DWM1 or DWM2 resistance mapping dataset. Each record associates one resistance category with a skill.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resistance_id",
+    "skill"
+  ],
+  "properties": {
+    "resistance_id": {
+      "type": "string",
+      "enum": [
+        "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M",
+        "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "~"
+      ],
+      "description": "Resistance category identifier. A through Z are the standard categories; ~ is the water category used in DWM2 and represented in the DWM1 dataset as well."
+    },
+    "skill": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Exact skill name associated with this resistance category. The skill should also exist in the corresponding game's skills dataset."
+    }
+  }
+}
