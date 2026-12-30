@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/dwm2_breeding_recipe.schema.json",
+  "title": "Dragon Warrior Monsters 2 Breeding Recipe",
+  "description": "A DWM2 breeding recipe record from the current compiled recipe dataset. This schema is intentionally separate from DWM1 because the rule categories and populated fields differ, and the underlying DWM2 breeding implementation is not yet fully verified.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "pedigree",
+    "pedigree_id",
+    "mate",
+    "mate_id",
+    "offspring",
+    "offspring_id",
+    "rule_type",
+    "requirement",
+    "minimum_level",
+    "unknown",
+    "source",
+    "source_line"
+  ],
+  "properties": {
+    "pedigree": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name of the pedigree monster or family category."
+    },
+    "pedigree_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "DWM2 monster ID for the pedigree when it is a specific monster; null for family categories."
+    },
+    "mate": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name of the mate monster or family category."
+    },
+    "mate_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "DWM2 monster ID for the mate when it is a specific monster; null for family categories."
+    },
+    "offspring": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name of the resulting monster."
+    },
+    "offspring_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "DWM2 monster ID of the resulting monster."
+    },
+    "rule_type": {
+      "type": "string",
+      "enum": [
+        "family_or_special",
+        "specific_monster"
+      ],
+      "description": "Rule classification used by the current DWM2 compiled recipe dataset."
+    },
+    "requirement": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Additional requirement recorded for some specific-monster recipes, such as PlusFive, Link, or PlusTen. Null when no additional requirement is recorded."
+    },
+    "minimum_level": {
+      "type": "null",
+      "description": "Not populated in the current DWM2 recipe dataset; retained as a null CSV field for structural correspondence with the source table."
+    },
+    "unknown": {
+      "type": "null",
+      "description": "Not populated in the current DWM2 recipe dataset; retained as a null CSV field for structural correspondence with the source table."
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Source identifier for this recipe record."
+    },
+    "source_line": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "description": "Line number in the cited source when available; null for user-confirmed corrections without a source line."
+    }
+  }
+}
