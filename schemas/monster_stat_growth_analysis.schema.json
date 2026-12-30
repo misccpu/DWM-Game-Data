@@ -1,0 +1,485 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/monster_stat_growth_analysis.schema.json",
+  "title": "Monster Stat Growth Analysis Record",
+  "description": "A row from the derived monster stat-growth analysis dataset. Growth parameters are source attributes; cumulative growth values and percentiles are project-derived metrics. Null values preserve unavailable or inapplicable calculations, particularly for incomplete DWM2 growth data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "game",
+    "monster_id",
+    "name",
+    "family",
+    "max_level",
+    "exp_growth",
+    "hp_growth_parameter",
+    "mp_growth_parameter",
+    "atk_growth_parameter",
+    "def_growth_parameter",
+    "agl_growth_parameter",
+    "int_growth_parameter",
+    "hp_growth_to_max_level",
+    "mp_growth_to_max_level",
+    "atk_growth_to_max_level",
+    "def_growth_to_max_level",
+    "agl_growth_to_max_level",
+    "int_growth_to_max_level",
+    "hp_growth_to_level_10",
+    "mp_growth_to_level_10",
+    "atk_growth_to_level_10",
+    "def_growth_to_level_10",
+    "agl_growth_to_level_10",
+    "int_growth_to_level_10",
+    "hp_growth_to_level_20",
+    "mp_growth_to_level_20",
+    "atk_growth_to_level_20",
+    "def_growth_to_level_20",
+    "agl_growth_to_level_20",
+    "int_growth_to_level_20",
+    "hp_growth_to_level_40",
+    "mp_growth_to_level_40",
+    "atk_growth_to_level_40",
+    "def_growth_to_level_40",
+    "agl_growth_to_level_40",
+    "int_growth_to_level_40",
+    "hp_growth_to_level_60",
+    "mp_growth_to_level_60",
+    "atk_growth_to_level_60",
+    "def_growth_to_level_60",
+    "agl_growth_to_level_60",
+    "int_growth_to_level_60",
+    "hp_growth_to_level_80",
+    "mp_growth_to_level_80",
+    "atk_growth_to_level_80",
+    "def_growth_to_level_80",
+    "agl_growth_to_level_80",
+    "int_growth_to_level_80",
+    "hp_growth_percentile",
+    "mp_growth_percentile",
+    "atk_growth_percentile",
+    "def_growth_percentile",
+    "agl_growth_percentile",
+    "int_growth_percentile",
+    "equal_weight_growth_percentile_mean",
+    "growth_data_status"
+  ],
+  "properties": {
+    "game": {
+      "type": "string",
+      "enum": [
+        "DWM1",
+        "DWM2"
+      ],
+      "description": "Game dataset identifier."
+    },
+    "monster_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Native monster ID within the specified game."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "max_level": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Maximum level recorded for the monster."
+    },
+    "exp_growth": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Experience-growth parameter from the monster reference data."
+    },
+    "hp_growth_parameter": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "HP growth parameter from the source monster data."
+    },
+    "mp_growth_parameter": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "MP growth parameter from the source monster data."
+    },
+    "atk_growth_parameter": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "ATK growth parameter from the source monster data."
+    },
+    "def_growth_parameter": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "DEF growth parameter from the source monster data."
+    },
+    "agl_growth_parameter": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "AGL growth parameter from the source monster data."
+    },
+    "int_growth_parameter": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "INT growth parameter from the source monster data."
+    },
+    "hp_growth_to_max_level": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived HP growth growth to max level; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "mp_growth_to_max_level": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived MP growth growth to max level; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "atk_growth_to_max_level": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived ATK growth growth to max level; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "def_growth_to_max_level": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived DEF growth growth to max level; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "agl_growth_to_max_level": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived AGL growth growth to max level; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "int_growth_to_max_level": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived INT growth growth to max level; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "hp_growth_to_level_10": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived HP growth growth to level 10; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "mp_growth_to_level_10": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived MP growth growth to level 10; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "atk_growth_to_level_10": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived ATK growth growth to level 10; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "def_growth_to_level_10": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived DEF growth growth to level 10; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "agl_growth_to_level_10": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived AGL growth growth to level 10; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "int_growth_to_level_10": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived INT growth growth to level 10; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "hp_growth_to_level_20": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived HP growth growth to level 20; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "mp_growth_to_level_20": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived MP growth growth to level 20; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "atk_growth_to_level_20": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived ATK growth growth to level 20; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "def_growth_to_level_20": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived DEF growth growth to level 20; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "agl_growth_to_level_20": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived AGL growth growth to level 20; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "int_growth_to_level_20": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived INT growth growth to level 20; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "hp_growth_to_level_40": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived HP growth growth to level 40; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "mp_growth_to_level_40": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived MP growth growth to level 40; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "atk_growth_to_level_40": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived ATK growth growth to level 40; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "def_growth_to_level_40": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived DEF growth growth to level 40; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "agl_growth_to_level_40": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived AGL growth growth to level 40; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "int_growth_to_level_40": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived INT growth growth to level 40; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "hp_growth_to_level_60": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived HP growth growth to level 60; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "mp_growth_to_level_60": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived MP growth growth to level 60; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "atk_growth_to_level_60": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived ATK growth growth to level 60; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "def_growth_to_level_60": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived DEF growth growth to level 60; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "agl_growth_to_level_60": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived AGL growth growth to level 60; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "int_growth_to_level_60": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived INT growth growth to level 60; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "hp_growth_to_level_80": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived HP growth growth to level 80; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "mp_growth_to_level_80": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived MP growth growth to level 80; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "atk_growth_to_level_80": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived ATK growth growth to level 80; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "def_growth_to_level_80": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived DEF growth growth to level 80; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "agl_growth_to_level_80": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived AGL growth growth to level 80; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "int_growth_to_level_80": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Derived INT growth growth to level 80; null where the source calculation is unavailable or the checkpoint exceeds the monster's maximum level."
+    },
+    "hp_growth_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived percentile for HP growth; null when not calculated."
+    },
+    "mp_growth_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived percentile for MP growth; null when not calculated."
+    },
+    "atk_growth_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived percentile for ATK growth; null when not calculated."
+    },
+    "def_growth_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived percentile for DEF growth; null when not calculated."
+    },
+    "agl_growth_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived percentile for AGL growth; null when not calculated."
+    },
+    "int_growth_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived percentile for INT growth; null when not calculated."
+    },
+    "equal_weight_growth_percentile_mean": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Arithmetic mean of the six stat-growth percentiles with equal weighting; null when not calculated."
+    },
+    "growth_data_status": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Provenance/completeness label describing the growth data available for this row."
+    }
+  }
+}
