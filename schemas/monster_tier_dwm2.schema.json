@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/monster_tier_dwm2.schema.json",
+  "title": "DWM2 Monster Breeding Tier Record",
+  "description": "A project-derived DWM2 breeding-difficulty tier record. Tier values and letter labels are analysis outputs, not official in-game classifications.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "monster_id",
+    "name",
+    "family",
+    "tier",
+    "tier_letter",
+    "status",
+    "recipe_count",
+    "qualifying_recipe_count",
+    "used_as_parent",
+    "produced_as_offspring",
+    "notes"
+  ],
+  "properties": {
+    "monster_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Native DWM2 monster ID."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Monster family label; '???' preserves an unknown family."
+    },
+    "tier": {
+      "type": "number",
+      "minimum": 0,
+      "multipleOf": 0.5,
+      "description": "Project-derived DWM2 breeding-difficulty tier in half-step increments."
+    },
+    "tier_letter": {
+      "type": "string",
+      "enum": [
+        "F",
+        "D",
+        "C",
+        "B",
+        "A",
+        "S"
+      ],
+      "description": "Letter label corresponding to the project's DWM2 tier scale."
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "tiered",
+        "starting_stock_tier_zero",
+        "manual_high_tier_seed",
+        "derived_question_family_baseline"
+      ],
+      "description": "Project classification describing how the tier record was assigned."
+    },
+    "recipe_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total recipe count associated with this monster in the source analysis."
+    },
+    "qualifying_recipe_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Count of recipes qualifying under the project's tier calculation."
+    },
+    "used_as_parent": {
+      "type": "boolean",
+      "description": "Whether the monster appears as a breeding parent in the analyzed recipe set."
+    },
+    "produced_as_offspring": {
+      "type": "boolean",
+      "description": "Whether the monster appears as an offspring in the analyzed recipe set."
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional explanatory note; null when the CSV cell is blank."
+    }
+  }
+}
