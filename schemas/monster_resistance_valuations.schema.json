@@ -1,0 +1,720 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/monster_resistance_valuations.schema.json",
+  "title": "Monster Resistance Valuation Record",
+  "description": "A cross-game, project-derived resistance valuation row. Scores and percentile ranks are separate measures: mean resistance scores can exceed 1, while percentile fields are bounded from 0 to 1. Missing game-specific values are represented as null.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "valuation_id",
+    "canonical_name",
+    "identity_status",
+    "dwm1_name",
+    "dwm1_monster_id",
+    "dwm1_mean_resistance",
+    "dwm1_weakness_count",
+    "dwm1_strong_protection_count",
+    "dwm1_immunity_count",
+    "dwm1_percentile",
+    "dwm2_name",
+    "dwm2_monster_id",
+    "dwm2_mean_resistance",
+    "dwm2_common_mean_resistance",
+    "dwm2_weakness_count",
+    "dwm2_strong_protection_count",
+    "dwm2_immunity_count",
+    "dwm2_percentile",
+    "shared_mean_resistance",
+    "shared_percentile",
+    "dwm1_A",
+    "dwm1_B",
+    "dwm1_C",
+    "dwm1_D",
+    "dwm1_E",
+    "dwm1_F",
+    "dwm1_G",
+    "dwm1_H",
+    "dwm1_I",
+    "dwm1_J",
+    "dwm1_K",
+    "dwm1_L",
+    "dwm1_M",
+    "dwm1_N",
+    "dwm1_O",
+    "dwm1_P",
+    "dwm1_Q",
+    "dwm1_R",
+    "dwm1_S",
+    "dwm1_T",
+    "dwm1_U",
+    "dwm1_V",
+    "dwm1_W",
+    "dwm1_X",
+    "dwm1_Y",
+    "dwm1_Z",
+    "dwm2_A",
+    "dwm2_B",
+    "dwm2_C",
+    "dwm2_D",
+    "dwm2_E",
+    "dwm2_F",
+    "dwm2_G",
+    "dwm2_H",
+    "dwm2_I",
+    "dwm2_J",
+    "dwm2_K",
+    "dwm2_L",
+    "dwm2_M",
+    "dwm2_N",
+    "dwm2_O",
+    "dwm2_P",
+    "dwm2_Q",
+    "dwm2_R",
+    "dwm2_S",
+    "dwm2_T",
+    "dwm2_U",
+    "dwm2_V",
+    "dwm2_W",
+    "dwm2_X",
+    "dwm2_Y",
+    "dwm2_Z",
+    "dwm2_water_resistance"
+  ],
+  "properties": {
+    "valuation_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable row identifier used by this derived valuation dataset."
+    },
+    "canonical_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Canonical display name used to align the cross-game valuation row."
+    },
+    "identity_status": {
+      "type": "string",
+      "enum": [
+        "shared",
+        "dwm2_only",
+        "dwm2_only_form"
+      ],
+      "description": "Project identity-alignment category; retained as a dataset classification."
+    },
+    "dwm1_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "Monster name in DWM1 when a corresponding monster exists."
+    },
+    "dwm1_monster_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Native DWM1 monster ID when a corresponding monster exists."
+    },
+    "dwm1_mean_resistance": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Project-derived mean resistance valuation; this is a score and may exceed 1."
+    },
+    "dwm1_weakness_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Count of resistance categories in the named classification."
+    },
+    "dwm1_strong_protection_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Count of resistance categories in the named classification."
+    },
+    "dwm1_immunity_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Count of resistance categories in the named classification."
+    },
+    "dwm1_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived percentile rank, on a 0–1 scale."
+    },
+    "dwm2_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "Monster name in DWM2 when a corresponding monster exists."
+    },
+    "dwm2_monster_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Native DWM2 monster ID when a corresponding monster exists."
+    },
+    "dwm2_mean_resistance": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Project-derived mean resistance valuation; this is a score and may exceed 1."
+    },
+    "dwm2_common_mean_resistance": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Project-derived mean resistance valuation; this is a score and may exceed 1."
+    },
+    "dwm2_weakness_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Count of resistance categories in the named classification."
+    },
+    "dwm2_strong_protection_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Count of resistance categories in the named classification."
+    },
+    "dwm2_immunity_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Count of resistance categories in the named classification."
+    },
+    "dwm2_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived percentile rank, on a 0–1 scale."
+    },
+    "shared_mean_resistance": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Project-derived shared/cross-game mean resistance valuation; may exceed 1."
+    },
+    "shared_percentile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Project-derived shared percentile rank, on a 0–1 scale."
+    },
+    "dwm1_A": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code A; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_B": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code B; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_C": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code C; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_D": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code D; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_E": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code E; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_F": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code F; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_G": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code G; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_H": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code H; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_I": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code I; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_J": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code J; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_K": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code K; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_L": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code L; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_M": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code M; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_N": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code N; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_O": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code O; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_P": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code P; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_Q": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code Q; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_R": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code R; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_S": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code S; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_T": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code T; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_U": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code U; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_V": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code V; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_W": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code W; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_X": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code X; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_Y": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code Y; null when no corresponding monster/resistance record is present."
+    },
+    "dwm1_Z": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM1 resistance code Z; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_A": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code A; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_B": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code B; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_C": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code C; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_D": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code D; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_E": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code E; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_F": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code F; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_G": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code G; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_H": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code H; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_I": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code I; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_J": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code J; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_K": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code K; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_L": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code L; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_M": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code M; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_N": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code N; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_O": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code O; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_P": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code P; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_Q": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code Q; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_R": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code R; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_S": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code S; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_T": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code T; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_U": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code U; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_V": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code V; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_W": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code W; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_X": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code X; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_Y": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code Y; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_Z": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 resistance code Z; null when no corresponding monster/resistance record is present."
+    },
+    "dwm2_water_resistance": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "DWM2 water resistance code; null when unavailable."
+    }
+  }
+}
