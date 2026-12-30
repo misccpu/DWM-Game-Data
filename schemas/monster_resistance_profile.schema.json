@@ -1,0 +1,307 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/monster_resistance_profile.schema.json",
+  "title": "Monster Resistance Profile Record",
+  "description": "A flattened per-monster resistance profile. Resistance values use the project's 0–3 coding; blank source cells are represented as null. The water column is retained separately from the lettered resistance identifiers.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "game",
+    "monster_id",
+    "name",
+    "family",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "water"
+  ],
+  "properties": {
+    "game": {
+      "type": "string",
+      "enum": [
+        "DWM1",
+        "DWM2"
+      ],
+      "description": "Game dataset identifier."
+    },
+    "monster_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Native monster ID within the specified game."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "A": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance A; null preserves a blank source cell."
+    },
+    "B": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance B; null preserves a blank source cell."
+    },
+    "C": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance C; null preserves a blank source cell."
+    },
+    "D": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance D; null preserves a blank source cell."
+    },
+    "E": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance E; null preserves a blank source cell."
+    },
+    "F": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance F; null preserves a blank source cell."
+    },
+    "G": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance G; null preserves a blank source cell."
+    },
+    "H": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance H; null preserves a blank source cell."
+    },
+    "I": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance I; null preserves a blank source cell."
+    },
+    "J": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance J; null preserves a blank source cell."
+    },
+    "K": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance K; null preserves a blank source cell."
+    },
+    "L": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance L; null preserves a blank source cell."
+    },
+    "M": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance M; null preserves a blank source cell."
+    },
+    "N": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance N; null preserves a blank source cell."
+    },
+    "O": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance O; null preserves a blank source cell."
+    },
+    "P": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance P; null preserves a blank source cell."
+    },
+    "Q": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance Q; null preserves a blank source cell."
+    },
+    "R": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance R; null preserves a blank source cell."
+    },
+    "S": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance S; null preserves a blank source cell."
+    },
+    "T": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance T; null preserves a blank source cell."
+    },
+    "U": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance U; null preserves a blank source cell."
+    },
+    "V": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance V; null preserves a blank source cell."
+    },
+    "W": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance W; null preserves a blank source cell."
+    },
+    "X": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance X; null preserves a blank source cell."
+    },
+    "Y": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance Y; null preserves a blank source cell."
+    },
+    "Z": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for resistance Z; null preserves a blank source cell."
+    },
+    "water": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance code for the water category; null preserves a blank source cell."
+    }
+  }
+}
