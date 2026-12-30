@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/monster.schema.json",
+  "title": "Dragon Warrior Monsters Monster",
+  "description": "Shared record schema for monster species in Dragon Warrior Monsters (DWM1) and Dragon Warrior Monsters 2 (DWM2). Monster IDs are unique within each game. Cobi's Journey and Tara's Adventure share the DWM2 monster ID space.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "monster_id",
+    "family",
+    "maxlevel",
+    "exp",
+    "sex",
+    "fly",
+    "metal",
+    "hp",
+    "mp",
+    "atk",
+    "def",
+    "agl",
+    "int",
+    "skill1",
+    "skill2",
+    "skill3",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "~"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Monster's species name."
+    },
+    "monster_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Monster identifier within this game's dataset. DWM1 and DWM2 have independent ID spaces; Cobi and Tara share the DWM2 ID space."
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Monster family."
+    },
+    "maxlevel": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Maximum level for this monster."
+    },
+    "exp": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Experience-growth classification/value recorded for this monster."
+    },
+    "sex": {
+      "type": "integer",
+      "enum": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "description": "Game-defined sex code. Numeric meanings are not expanded here; use the established DWM1 reference for their definitions."
+    },
+    "fly": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ],
+      "description": "Whether the monster is classified as flying (0 = no, 1 = yes)."
+    },
+    "metal": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ],
+      "description": "Whether the monster has the metal classification (0 = no, 1 = yes)."
+    },
+    "hp": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "HP growth value/parameter. This is not the monster's starting or base HP; actual stats are calculated in-game based on location and other factors."
+    },
+    "mp": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "MP growth value/parameter. This is not the monster's starting or base MP; actual stats are calculated in-game based on location and other factors."
+    },
+    "atk": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Attack growth value/parameter. This is not the monster's starting or base Attack; actual stats are calculated in-game based on location and other factors."
+    },
+    "def": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Defense growth value/parameter. This is not the monster's starting or base Defense; actual stats are calculated in-game based on location and other factors."
+    },
+    "agl": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Agility growth value/parameter. This is not the monster's starting or base Agility; actual stats are calculated in-game based on location and other factors."
+    },
+    "int": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Intelligence growth value/parameter. This is not the monster's starting or base Intelligence; actual stats are calculated in-game based on location and other factors."
+    },
+    "skill1": {
+      "type": "string",
+      "description": "First starting skill name, when present."
+    },
+    "skill2": {
+      "type": "string",
+      "description": "Second starting skill name, when present."
+    },
+    "skill3": {
+      "type": "string",
+      "description": "Third starting skill name, when present."
+    }
+  },
+  "$comment": "Resistance fields A-Z and ~ use integer values 0-3. Skill lists below summarize the skills associated with each resistance category in the current shared resistance reference data. Empty or absent skill names in a monster's starting-skill fields should be handled according to the CSV dataset's established conventions.",
+  "allOf": [
+    {
+      "properties": {
+        "A": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Blaze, Blazemore, Blazemost, FireSlash, BigBang, and FireStaff."
+        },
+        "B": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Firebal, Firebane, Firebolt, and LavaStaff."
+        },
+        "C": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Bang, Boom, and Explodet."
+        },
+        "D": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Infernos, Infermore, Infermost, VacuSlash, MultiCut, WindBeast, Vacuum, and WindStaff."
+        },
+        "E": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Bolt, Zap, Thordain, BoltSlash, Lightning, Hellblast, and BoltStaff."
+        },
+        "F": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to IceBolt, SnowStorm, Blizzard, IceSlash, and SnowStaff."
+        },
+        "G": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Surround, SandStorm, and Radiant."
+        },
+        "H": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Sleep, SleepAll, NapAttack, and SleepAir."
+        },
+        "I": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Beat, Defeat, K.O.Dance, EerieLite, and UltraDown."
+        },
+        "J": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to RobMagic, TakeMagic, OddDance, and RobDance."
+        },
+        "K": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to StopSpell and MistStaff."
+        },
+        "L": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to PanicAll and PaniDance."
+        },
+        "M": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Sap, Defence, and SickLick."
+        },
+        "N": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Slow and SlowAll."
+        },
+        "O": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Sacrifice, Ramming, and Kamikaze."
+        },
+        "P": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to MegaMagic."
+        },
+        "Q": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to FireAir, BlazeAir, Scorching, and WhiteFire."
+        },
+        "R": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to FrigidAir, IceAir, IceStorm, and WhiteAir."
+        },
+        "S": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to PoisonHit, PoisonGas, PoisonAir, and BadMeat."
+        },
+        "T": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Paralyze and PalsyAir."
+        },
+        "U": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Curse."
+        },
+        "V": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to Ahhh, LureDance, LushLicks, LegSweep, BigTrip, and WarCry."
+        },
+        "W": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to DanceShut."
+        },
+        "X": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to MouthShut."
+        },
+        "Y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to CallHelp, YellHelp, and RockThrow."
+        },
+        "Z": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Resistance to GigaSlash."
+        },
+        "~": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "Water resistance. In DWM2, this applies to Geyser, WaterShot, and Tidalwave. The field is retained for DWM1 as well."
+        }
+      }
+    }
+  ]
+}
