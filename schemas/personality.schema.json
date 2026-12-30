@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/personality.schema.json",
+  "title": "Monster Personality Record",
+  "description": "Validates one row from shared/personalities.csv after parsing the CSV row into a JSON object. The three coded attributes are retained as integer values from 0 through 2; this schema does not assign behavioral meanings to those codes.",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Personality name."
+    },
+    "charge": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2,
+      "description": "Coded charge attribute, as recorded in the source dataset."
+    },
+    "mixed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2,
+      "description": "Coded mixed attribute, as recorded in the source dataset."
+    },
+    "cautious": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2,
+      "description": "Coded cautious attribute, as recorded in the source dataset."
+    }
+  },
+  "required": [
+    "name",
+    "charge",
+    "mixed",
+    "cautious"
+  ],
+  "additionalProperties": false
+}
