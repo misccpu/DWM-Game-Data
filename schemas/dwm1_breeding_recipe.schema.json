@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/dwm1_breeding_recipe.schema.json",
+  "title": "Dragon Warrior Monsters 1 Breeding Recipe",
+  "description": "A DWM1 breeding-table record. DWM1 uses a default breeding table and an explicit breeding list; the unknown field is retained without assigning it an unverified meaning.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "pedigree",
+    "pedigree_id",
+    "mate",
+    "mate_id",
+    "offspring",
+    "offspring_id",
+    "rule_type",
+    "requirement",
+    "minimum_level",
+    "unknown",
+    "source",
+    "source_line"
+  ],
+  "properties": {
+    "pedigree": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name of the pedigree monster or family category."
+    },
+    "pedigree_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "DWM1 monster ID for the pedigree when it is a specific monster; null for family categories."
+    },
+    "mate": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name of the mate monster or family category."
+    },
+    "mate_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "DWM1 monster ID for the mate when it is a specific monster; null for family categories."
+    },
+    "offspring": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Name of the resulting monster."
+    },
+    "offspring_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "DWM1 monster ID of the resulting monster."
+    },
+    "rule_type": {
+      "type": "string",
+      "enum": [
+        "default_table",
+        "explicit_list"
+      ],
+      "description": "DWM1 source table from which this breeding rule is represented."
+    },
+    "requirement": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Reserved requirement field; currently blank throughout the DWM1 dataset."
+    },
+    "minimum_level": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Minimum level value recorded for explicit-list entries when present."
+    },
+    "unknown": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Uninterpreted numeric field retained from the DWM1 source data."
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Source identifier for this recipe record."
+    },
+    "source_line": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Line number in the cited source."
+    }
+  }
+}
