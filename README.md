@@ -4,9 +4,7 @@ A centralized repository of standardized, curated, and research-backed data for 
 
 ## Purpose
 
-This repository serves as the shared data foundation for projects across the DWM research and development ecosystem. Its purpose is to maintain authoritative, reusable datasets independently of any particular application, guide, or research project.
-
-Data is organized around the underlying games rather than the needs of an individual tool. This allows projects such as the Foreign Master Monster Compendium, Virtual DWM Farm, and future ROM/RAM research tools to use consistent information without maintaining competing copies of the same datasets.
+This repository serves as the shared data foundation for projects across the DWM research and development ecosystem. It maintains reusable datasets independently of any particular application, guide, or research project.
 
 ## Data principles
 
@@ -17,34 +15,33 @@ Data is organized around the underlying games rather than the needs of an indivi
 - **Reusable:** Data is designed to support multiple independent applications and research projects.
 - **Version-controlled:** Changes to datasets and schemas are tracked alongside their documentation.
 
-## Scope
+## Repository layout
 
-The repository may contain data covering:
+- `games/dwm1/` — factual DWM1 datasets.
+- `games/dwm2/` — factual DWM2 datasets shared by Cobi's Journey and Tara's Adventure unless a verified difference requires explicit representation.
+- `shared/` — game-independent reference tables.
+- `derived/bot_evaluation/` — project-derived evaluation metrics and rankings used to compare monsters for bot planning. These are not canonical game mechanics.
+- `research/compendium/` — challenge- and guide-specific research, including DWM1 Foreign Master encounter records.
 
-- Monsters, families, attributes, and starting skills
-- Skills, upgrades, combinations, and effects
-- Resistances and resistance relationships
-- Stat growth and progression parameters
-- Breeding relationships and requirements
-- Recruitment and encounter information
-- Other game mechanics and reference information established through research
+See [DATA_CATALOG.md](DATA_CATALOG.md) for the dataset inventory, intended consumers, and interpretation notes.
 
-## Game organization
+## Cobi's Journey and Tara's Adventure
 
-The primary organization is by game:
+The two DWM2 versions are represented by one shared dataset by default. Known differences such as wild monster availability and the Sky World gameplay change should be modeled explicitly when verified; they should not cause unrelated shared data to be duplicated.
 
-- `games/dwm1/` — Dragon Warrior Monsters
-- `games/dwm2/` — shared Dragon Warrior Monsters 2 data
+## Consumer boundaries
 
-Cobi's Journey and Tara's Adventure are treated as the same underlying DWM2 dataset unless a verified difference requires an explicit version-specific record or overlay. Known variation in wild monster availability and the Sky World gameplay change will be represented explicitly rather than by duplicating otherwise identical datasets.
+Not every dataset is intended for every application.
 
-## Relationship to other projects
+- Ordinary game-data consumers should use the curated files under `games/` and `shared/`.
+- Bot projects may use `derived/bot_evaluation/` when their evaluation logic calls for those project-defined rankings.
+- Foreign Master encounter records under `research/compendium/` are not part of the normal bot data interface. Bot integrations should use an explicit dataset allowlist and must not ingest those records by default.
 
-This repository is intended to be the shared data source for the wider DWM project ecosystem. Applications and research projects should consume these datasets rather than independently maintaining competing authoritative copies. Project-specific derived data, analysis outputs, and application state should remain in their respective repositories unless there is a clear reason for inclusion here.
+**Important:** Directory placement is organizational, not an access-control mechanism. Anyone or any application with repository-wide read access can technically read every file. If encounter data must be inaccessible to a bot, it must be kept in a separate repository or other separately permissioned store.
 
 ## Research integrity
 
-Not all game mechanics and records are equally well understood. Dataset documentation should distinguish verified information, calculated results, sourced claims, and unresolved research. Unconfirmed information should not silently become authoritative data.
+Dataset documentation should distinguish verified game facts, calculated results, project-defined rankings, sourced claims, and unresolved research. Derived rankings must not be presented as intrinsic game mechanics. Unconfirmed information should not silently become authoritative data.
 
 ## Licensing
 
