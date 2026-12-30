@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/misccpu/DWM-Game-Data/blob/main/schemas/monster_shared_valuations.schema.json",
+  "title": "Monster Shared Valuation Record",
+  "description": "A project-derived cross-game monster identity and breeding-tier valuation. Tier values are project-defined half-step scores, not official in-game classifications. Missing game-specific values are represented as null.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "valuation_id",
+    "canonical_name",
+    "identity_status",
+    "identity_basis",
+    "name_occurrence",
+    "family",
+    "dwm1_name",
+    "dwm1_monster_id",
+    "dwm1_tier",
+    "dwm1_tier_letter",
+    "dwm2_name",
+    "dwm2_monster_id",
+    "dwm2_tier",
+    "dwm2_tier_letter",
+    "shared_tier",
+    "shared_tier_letter",
+    "tier_basis"
+  ],
+  "properties": {
+    "valuation_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable identifier for this cross-game valuation row."
+    },
+    "canonical_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Canonical display name used for the aligned monster identity."
+    },
+    "identity_status": {
+      "type": "string",
+      "enum": [
+        "shared",
+        "dwm2_only",
+        "dwm2_only_form"
+      ],
+      "description": "Project classification of the monster's cross-game identity."
+    },
+    "identity_basis": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Recorded rationale or matching rule used to establish the identity alignment."
+    },
+    "name_occurrence": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Occurrence index used when a monster name appears more than once."
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Monster family label; the source's unknown marker is retained as '???'."
+    },
+    "dwm1_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "dwm1_monster_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "dwm1_tier": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "multipleOf": 0.5,
+      "description": "Project-derived DWM1 breeding-difficulty tier, in half-step increments."
+    },
+    "dwm1_tier_letter": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "S",
+        "X",
+        null
+      ]
+    },
+    "dwm2_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "dwm2_monster_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "dwm2_tier": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "multipleOf": 0.5,
+      "description": "Project-derived DWM2 breeding-difficulty tier, in half-step increments."
+    },
+    "dwm2_tier_letter": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "S",
+        null
+      ]
+    },
+    "shared_tier": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "multipleOf": 0.5,
+      "description": "Project-derived cross-game tier; the dataset's shared-tier method is described by tier_basis."
+    },
+    "shared_tier_letter": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "S",
+        "X",
+        null
+      ]
+    },
+    "tier_basis": {
+      "type": "string",
+      "enum": [
+        "higher_of_dwm1_and_dwm2",
+        "dwm2_only"
+      ],
+      "description": "Method label identifying how the shared tier was selected."
+    }
+  }
+}
