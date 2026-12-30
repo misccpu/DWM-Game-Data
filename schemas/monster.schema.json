@@ -144,175 +144,169 @@
     "skill3": {
       "type": "string",
       "description": "Third starting skill name, when present."
+    },
+    "A": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Blaze, Blazemore, Blazemost, FireSlash, BigBang, and FireStaff."
+    },
+    "B": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Firebal, Firebane, Firebolt, and LavaStaff."
+    },
+    "C": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Bang, Boom, and Explodet."
+    },
+    "D": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Infernos, Infermore, Infermost, VacuSlash, MultiCut, WindBeast, Vacuum, and WindStaff."
+    },
+    "E": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Bolt, Zap, Thordain, BoltSlash, Lightning, Hellblast, and BoltStaff."
+    },
+    "F": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to IceBolt, SnowStorm, Blizzard, IceSlash, and SnowStaff."
+    },
+    "G": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Surround, SandStorm, and Radiant."
+    },
+    "H": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Sleep, SleepAll, NapAttack, and SleepAir."
+    },
+    "I": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Beat, Defeat, K.O.Dance, EerieLite, and UltraDown."
+    },
+    "J": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to RobMagic, TakeMagic, OddDance, and RobDance."
+    },
+    "K": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to StopSpell and MistStaff."
+    },
+    "L": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to PanicAll and PaniDance."
+    },
+    "M": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Sap, Defence, and SickLick."
+    },
+    "N": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Slow and SlowAll."
+    },
+    "O": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Sacrifice, Ramming, and Kamikaze."
+    },
+    "P": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to MegaMagic."
+    },
+    "Q": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to FireAir, BlazeAir, Scorching, and WhiteFire."
+    },
+    "R": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to FrigidAir, IceAir, IceStorm, and WhiteAir."
+    },
+    "S": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to PoisonHit, PoisonGas, PoisonAir, and BadMeat."
+    },
+    "T": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Paralyze and PalsyAir."
+    },
+    "U": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Curse."
+    },
+    "V": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to Ahhh, LureDance, LushLicks, LegSweep, BigTrip, and WarCry."
+    },
+    "W": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to DanceShut."
+    },
+    "X": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to MouthShut."
+    },
+    "Y": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to CallHelp, YellHelp, and RockThrow."
+    },
+    "Z": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Resistance to GigaSlash."
+    },
+    "~": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3,
+      "description": "Water resistance. In DWM2, this applies to Geyser, WaterShot, and Tidalwave. The field is retained for DWM1 as well."
     }
   },
-  "$comment": "Resistance fields A-Z and ~ use integer values 0-3. Skill lists below summarize the skills associated with each resistance category in the current shared resistance reference data. Empty or absent skill names in a monster's starting-skill fields should be handled according to the CSV dataset's established conventions.",
-  "allOf": [
-    {
-      "properties": {
-        "A": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Blaze, Blazemore, Blazemost, FireSlash, BigBang, and FireStaff."
-        },
-        "B": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Firebal, Firebane, Firebolt, and LavaStaff."
-        },
-        "C": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Bang, Boom, and Explodet."
-        },
-        "D": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Infernos, Infermore, Infermost, VacuSlash, MultiCut, WindBeast, Vacuum, and WindStaff."
-        },
-        "E": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Bolt, Zap, Thordain, BoltSlash, Lightning, Hellblast, and BoltStaff."
-        },
-        "F": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to IceBolt, SnowStorm, Blizzard, IceSlash, and SnowStaff."
-        },
-        "G": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Surround, SandStorm, and Radiant."
-        },
-        "H": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Sleep, SleepAll, NapAttack, and SleepAir."
-        },
-        "I": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Beat, Defeat, K.O.Dance, EerieLite, and UltraDown."
-        },
-        "J": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to RobMagic, TakeMagic, OddDance, and RobDance."
-        },
-        "K": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to StopSpell and MistStaff."
-        },
-        "L": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to PanicAll and PaniDance."
-        },
-        "M": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Sap, Defence, and SickLick."
-        },
-        "N": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Slow and SlowAll."
-        },
-        "O": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Sacrifice, Ramming, and Kamikaze."
-        },
-        "P": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to MegaMagic."
-        },
-        "Q": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to FireAir, BlazeAir, Scorching, and WhiteFire."
-        },
-        "R": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to FrigidAir, IceAir, IceStorm, and WhiteAir."
-        },
-        "S": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to PoisonHit, PoisonGas, PoisonAir, and BadMeat."
-        },
-        "T": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Paralyze and PalsyAir."
-        },
-        "U": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Curse."
-        },
-        "V": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to Ahhh, LureDance, LushLicks, LegSweep, BigTrip, and WarCry."
-        },
-        "W": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to DanceShut."
-        },
-        "X": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to MouthShut."
-        },
-        "Y": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to CallHelp, YellHelp, and RockThrow."
-        },
-        "Z": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Resistance to GigaSlash."
-        },
-        "~": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 3,
-          "description": "Water resistance. In DWM2, this applies to Geyser, WaterShot, and Tidalwave. The field is retained for DWM1 as well."
-        }
-      }
-    }
-  ]
+  "$comment": "Resistance fields A-Z and ~ use integer values 0-3. Skill lists below summarize the skills associated with each resistance category in the current shared resistance reference data. Empty or absent skill names in a monster's starting-skill fields should be handled according to the CSV dataset's established conventions."
 }
