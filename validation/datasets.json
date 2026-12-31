@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "description": "Maps every tracked CSV dataset to the JSON Schema used to validate its parsed records.",
+  "datasets": [
+    {"path": "games/dwm1/monsters.csv", "schema": "schemas/monster.schema.json", "name": "DWM1 monsters"},
+    {"path": "games/dwm1/skills.csv", "schema": "schemas/skill.schema.json", "name": "DWM1 skills"},
+    {"path": "games/dwm1/resistances.csv", "schema": "schemas/resistance.schema.json", "name": "DWM1 resistances"},
+    {"path": "games/dwm1/upgrades.csv", "schema": "schemas/upgrade.schema.json", "name": "DWM1 upgrades"},
+    {"path": "games/dwm1/combo_recipes.csv", "schema": "schemas/combo_recipe.schema.json", "name": "DWM1 combo recipes"},
+    {"path": "games/dwm1/breeding_recipes.csv", "schema": "schemas/dwm1_breeding_recipe.schema.json", "name": "DWM1 breeding recipes"},
+    {"path": "games/dwm1/growths_by_level.csv", "schema": "schemas/dwm1_growths_by_level.schema.json", "name": "DWM1 growths by level"},
+    {"path": "games/dwm2/monsters.csv", "schema": "schemas/monster.schema.json", "name": "DWM2 monsters"},
+    {"path": "games/dwm2/skills.csv", "schema": "schemas/skill.schema.json", "name": "DWM2 skills"},
+    {"path": "games/dwm2/resistances.csv", "schema": "schemas/resistance.schema.json", "name": "DWM2 resistances"},
+    {"path": "games/dwm2/upgrades.csv", "schema": "schemas/upgrade.schema.json", "name": "DWM2 upgrades"},
+    {"path": "games/dwm2/combo_recipes.csv", "schema": "schemas/combo_recipe.schema.json", "name": "DWM2 combo recipes"},
+    {"path": "games/dwm2/breeding_recipes.csv", "schema": "schemas/dwm2_breeding_recipe.schema.json", "name": "DWM2 breeding recipes"},
+    {"path": "shared/personalities.csv", "schema": "schemas/personality.schema.json", "name": "Shared personalities"},
+    {"path": "derived/bot_evaluation/monster_stat_growth_analysis.csv", "schema": "schemas/monster_stat_growth_analysis.schema.json", "name": "Monster stat growth analysis"},
+    {"path": "derived/bot_evaluation/monster_resistance_profiles.csv", "schema": "schemas/monster_resistance_profile.schema.json", "name": "Monster resistance profiles"},
+    {"path": "derived/bot_evaluation/monster_resistance_valuations.csv", "schema": "schemas/monster_resistance_valuations.schema.json", "name": "Monster resistance valuations"},
+    {"path": "derived/bot_evaluation/monster_tiers_dwm1.csv", "schema": "schemas/monster_tier_dwm1.schema.json", "name": "DWM1 monster tiers"},
+    {"path": "derived/bot_evaluation/monster_tiers_dwm2.csv", "schema": "schemas/monster_tier_dwm2.schema.json", "name": "DWM2 monster tiers"},
+    {"path": "derived/bot_evaluation/monster_shared_valuations.csv", "schema": "schemas/monster_shared_valuations.schema.json", "name": "Shared monster valuations"},
+    {"path": "research/compendium/foreign_master_encounters_dwm1.csv", "schema": "schemas/foreign_master_encounter_dwm1.schema.json", "name": "DWM1 Foreign Master encounters"}
+  ]
+}
