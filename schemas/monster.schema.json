@@ -86,7 +86,8 @@
         0,
         1,
         2,
-        3
+        3,
+        null
       ],
       "description": "Sex ratio code: 0 = always male; 1 = 9/10 male; 2 = even chance; 3 = 5/6 female. These definitions are intended to apply to both DWM1 and DWM2; the exact ratios remain to be verified against game behavior. Null indicates that this value is not recorded in the source dataset."
     },
@@ -97,7 +98,8 @@
       ],
       "enum": [
         0,
-        1
+        1,
+        null
       ],
       "description": "Whether the monster is classified as flying (0 = no, 1 = yes). Null indicates that this value is not recorded in the source dataset."
     },
