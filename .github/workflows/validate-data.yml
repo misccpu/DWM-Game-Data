@@ -10,6 +10,7 @@ on:
       - "schemas/**"
       - "validation/**"
       - "scripts/validate_data.py"
+      - "scripts/validate_integrity.py"
       - "tests/**"
       - "requirements-dev.txt"
       - ".github/workflows/validate-data.yml"
@@ -22,6 +23,7 @@ on:
       - "schemas/**"
       - "validation/**"
       - "scripts/validate_data.py"
+      - "scripts/validate_integrity.py"
       - "tests/**"
       - "requirements-dev.txt"
       - ".github/workflows/validate-data.yml"
@@ -46,3 +48,5 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Validate datasets
         run: python scripts/validate_data.py
+      - name: Check cross-dataset integrity
+        run: python scripts/validate_integrity.py
