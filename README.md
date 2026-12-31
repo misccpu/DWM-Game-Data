@@ -45,4 +45,9 @@ Dataset documentation should distinguish verified game facts, calculated results
 
 ## Licensing
 
-Unless otherwise noted, curated datasets and original documentation in this repository are licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE-DATA). Third-party material, game assets, screenshots, and other content identified as belonging to another rights holder are not relicensed by this notice.
+Licensing is separated by material type:
+
+- **Curated game datasets, derived research datasets, schemas, and original documentation:** [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE-DATA). You may share and adapt covered material for permitted noncommercial purposes with appropriate attribution. Commercial use requires separate permission from the relevant rights holder.
+- **Original source code and software tools:** [MIT License](LICENSE-CODE), unless a file or directory states otherwise.
+
+These licenses apply only to material the repository contributors have the right to license. They do not grant rights to third-party material, Dragon Warrior Monsters game assets, screenshots, trademarks, or other content belonging to another rights holder. Such material remains subject to its own rights and terms. Where provenance or rights are uncertain, do not assume this repository's licenses authorize redistribution or reuse.
