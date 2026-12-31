@@ -27,19 +27,28 @@
       "description": "Second required skill for the combo."
     },
     "prerequisite3": {
-      "type": "string",
+      "type": [
+        "string",
+        "null"
+      ],
       "minLength": 1,
-      "description": "Optional third required skill. Omit when the recipe has fewer than three prerequisites."
+      "description": "Optional third required skill. Leave blank when the recipe has fewer prerequisites."
     },
     "prerequisite4": {
-      "type": "string",
+      "type": [
+        "string",
+        "null"
+      ],
       "minLength": 1,
-      "description": "Optional fourth required skill. Omit when the recipe has fewer than four prerequisites."
+      "description": "Optional fourth required skill. Leave blank when the recipe has fewer prerequisites."
     },
     "prerequisite5": {
-      "type": "string",
+      "type": [
+        "string",
+        "null"
+      ],
       "minLength": 1,
-      "description": "Optional fifth required skill. Omit when the recipe has fewer than five prerequisites."
+      "description": "Optional fifth required skill. Leave blank when the recipe has fewer prerequisites."
     }
   }
 }
