@@ -78,22 +78,28 @@
       "description": "Experience-growth classification/value recorded for this monster."
     },
     "sex": {
-      "type": "integer",
+      "type": [
+        "integer",
+        "null"
+      ],
       "enum": [
         0,
         1,
         2,
         3
       ],
-      "description": "Sex ratio code: 0 = always male; 1 = 9/10 male; 2 = even chance; 3 = 5/6 female. These definitions are intended to apply to both DWM1 and DWM2; the exact ratios remain to be verified against game behavior."
+      "description": "Sex ratio code: 0 = always male; 1 = 9/10 male; 2 = even chance; 3 = 5/6 female. These definitions are intended to apply to both DWM1 and DWM2; the exact ratios remain to be verified against game behavior. Null indicates that this value is not recorded in the source dataset."
     },
     "fly": {
-      "type": "integer",
+      "type": [
+        "integer",
+        "null"
+      ],
       "enum": [
         0,
         1
       ],
-      "description": "Whether the monster is classified as flying (0 = no, 1 = yes)."
+      "description": "Whether the monster is classified as flying (0 = no, 1 = yes). Null indicates that this value is not recorded in the source dataset."
     },
     "metal": {
       "type": "integer",
