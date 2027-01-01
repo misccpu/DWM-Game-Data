@@ -1,0 +1,16 @@
+mode,battle_class,entry_cost,prize_type,prize_name,printed_page,source_status,notes
+Challenge Battle,Kid's Club,0,guaranteed, Pirate Key,32,prima_guide,Required progression reward
+Challenge Battle,C,100,guaranteed,Magic Key,33,prima_guide,Standard class-clear reward
+Challenge Battle,B,500,guaranteed,Magic Key,34,prima_guide,Standard class-clear reward
+Challenge Battle,A,1000,guaranteed,Magic Key,34,prima_guide,Standard class-clear reward
+Challenge Battle,S,5000,unlock,Free Battle Mode,35,prima_guide,Advancement rather than a Magic Key
+Free Battle,C,1000,random_choice,NOT_TRANSCRIBED,36,prima_guide,Prize list requires a dedicated visual transcription
+Free Battle,B,2000,random_choice,AGLseed,36,prima_guide,One item from the listed prize pool
+Free Battle,B,2000,random_choice,BeNice Book,36,prima_guide,One item from the listed prize pool
+Free Battle,B,2000,random_choice,Comedy Book,36,prima_guide,One item from the listed prize pool
+Free Battle,B,2000,random_choice,LoveWater,36,prima_guide,One item from the listed prize pool
+Free Battle,B,2000,random_choice,MagicKey,36,prima_guide,One item from the listed prize pool
+Free Battle,B,2000,random_choice,Quest Book,36,prima_guide,One item from the listed prize pool
+Free Battle,B,2000,random_choice,SteelFang,36,prima_guide,One item from the listed prize pool
+Free Battle,A,3000,random_choice,NOT_TRANSCRIBED,37,prima_guide,Prize list requires a dedicated visual transcription
+Free Battle,S,5000,random_choice,NOT_TRANSCRIBED,38,prima_guide,Prize list requires a dedicated visual transcription
