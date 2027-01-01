@@ -1,10 +1,10 @@
 pedigree,pedigree_id,mate,mate_id,offspring,offspring_id,rule_type,requirement,minimum_level,unknown,source,source_line
-Slime Family,,Slime Family,,KingSlime,16,family_x_family,+5 or higher,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
-Slime Family,,Dragon Family,,DrakSlime,1,family_x_family,,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
-Slime Family,,Beast Family,,SpotSlime,2,family_x_family,,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
-Slime Family,,Bird Family,,WingSlime,3,family_x_family,,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
-Slime Family,,Plant Family,,TreeSlime,4,family_x_family,,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
-Slime Family,,Bug Family,,Snaily,5,family_x_family,,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
-Slime Family,,Devil Family,,SlimeNite,6,family_x_family,,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
-Slime Family,,Zombie Family,,Babble,7,family_x_family,,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
-Slime Family,,Material Family,,BoxSlime,8,family_x_family,,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Slime Family,,KingSlime,16,family_x_family,+5 or higher,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Dragon Family,,DrakSlime,1,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Beast Family,,SpotSlime,2,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Bird Family,,WingSlime,3,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Plant Family,,TreeSlime,4,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Bug Family,,Snaily,5,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Devil Family,,SlimeNite,6,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Zombie Family,,Babble,7,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
+Slime Family,,Material Family,,BoxSlime,8,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,41
