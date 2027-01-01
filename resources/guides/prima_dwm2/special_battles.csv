@@ -1,0 +1,26 @@
+battle_id,battle_name,battle_category,world,trigger,version_scope,enemy_order,monster_name_printed,level,hp,mp,skills,printed_page,roster_status,source_status
+OASIS_BEAVERN,Beavern,story_boss,Oasis World,Defeat Beavern in the Canal,Both,1,Beavern,,98,16,,8,partial,prima_guide
+OASIS_CURSELAMP,CurseLamp,story_boss,Oasis World,Defeat CurseLamp at the thieves' hideout,Both,1,CurseLamp,,250,8,Upper,9,partial,prima_guide
+PIRATE_HOODSQUID,HoodSquid,story_boss,Pirate World,Defeat HoodSquid in West Cape Cave,Both,1,HoodSquid,12,350,100,"BiAttack; LureDance",11,complete_stats,prima_guide
+PIRATE_CAPTDEAD,CaptDead,story_boss,Pirate Ship,Defeat the Pirate Captain's spirit aboard the Pirate Ship,Both,1,CaptDead,13,500,105,"AquaCut; CallHelp; SquallHit",12,partial_party,prima_guide
+ICE_BOMBCRAG,BombCrag,story_boss,Ice World,Defeat BombCrag in the Border Mine,Both,1,BombCrag,18,650,10,"ChargeUp; RockThrow",17,complete_stats,prima_guide
+ICE_AGDEVIL,AgDevil,story_boss,Ice World,Defeat the AgDevil masquerading as the King of Norden,Both,1,AgDevil,18,550,50,"Firebane; SleepAir; WarCry",17,complete_stats,prima_guide
+ICE_PUPPETOR,Puppetor,story_boss,Ice World,Defeat Puppetor in Lady Yuna's room,Both,1,Puppetor,22,440,82,"BiAttack; LureDance; OddDance; PaniDance",18,complete_stats,prima_guide
+ICE_GOATHORN_QUEEN,GoatHorn,story_boss,Ice World,Defeat GoatHorn to cure the Queen's nightmares,Both,1,GoatHorn,,,,,19,stats_to_verify,prima_guide
+ICE_GOATHORN_SPIRIT,GoatHorn and ArcDemons,story_boss,Ice World,Defeat the Spirit's lake guardian and its ArcDemon companions,Both,1,GoatHorn,,,,,19,stats_to_verify,prima_guide
+ICE_GOATHORN_SPIRIT,GoatHorn and ArcDemons,story_boss,Ice World,Defeat the Spirit's lake guardian and its ArcDemon companions,Both,2,ArcDemon,,,,,19,stats_to_verify,prima_guide
+SKY_MADCONDOR,MadCondor,story_boss,Sky World,Defeat MadCondor in its nest,Both,1,MadCondor,,,,,23,stats_to_verify,prima_guide
+SKY_METABBLE,Metabble,story_boss,Sky World,Defeat Metabble in the Small Cave,Both,1,Metabble,37,20,368,"Bang; Firebal",24,complete_stats,prima_guide
+SKY_NITERICH,Niterich,story_boss,Sky World,Defeat Niterich in the Cemetery,Both,1,Niterich,36,1500,106,"DiagoCall; HealMore; IceStorm",23,complete_stats,prima_guide
+SKY_MUDOU,Mudou,story_boss,Sky World,Defeat Mudou in the Monster King's Castle,Both,1,Mudou,38,3000,413,"DeMagic; IceStorm; PoisonHit; Scorching",25,complete_stats,prima_guide
+LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,1,Centasaur,,,,,27,roster_partial,prima_guide
+LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,2,Garudian,,,,,27,roster_partial,prima_guide
+LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,3,GiantDrak,,,,,27,roster_partial,prima_guide
+LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,1,Ar m orpion,,,,,27,roster_partial,prima_guide
+LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,2,DeadNoble,,,,,27,roster_partial,prima_guide
+LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,3,Grakos,,,,,27,roster_partial,prima_guide
+LIMBO_DARCK,Darck,final_boss,Limbo World,Defeat Darck to obtain the Magic Plug,Both,1,Darck,44,4000,999,"DeMagic; Firebolt; GigaSlash; PanicAll",27,complete_stats,prima_guide
+POSTGAME_PRINCE_KAMEHA,Prince Kameha,postgame_named_master_battle,GreatLog,Defeat Prince Kameha after completing the game and collecting over 50 monster types for the Elf/Lonely Key,Both,1,Prince Kameha,,,,,28,roster_not_listed,prima_guide
+POSTGAME_PRINCE_KAMEHA_TRAVELER,Prince Kameha,postgame_named_master_battle,GreatLog,Defeat Prince Kameha after completing the game and collecting over 150 monster types and completing Elf or Lonely World events,Both,1,Prince Kameha,,,,,29,roster_not_listed,prima_guide
+POSTGAME_TERRY,Terry,postgame_named_master_battle,GreatLog,Defeat Terry at the Arena after collecting over 150 monster types,Both,1,Terry,,,,,40,roster_not_listed,prima_guide
+POSTGAME_MILAYOU,Milayou,postgame_named_master_battle,GreatLog,Defeat Milayou after completing the Traveler's World events,Both,1,Milayou,,,,,40,roster_not_listed,prima_guide
