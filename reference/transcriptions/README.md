@@ -8,7 +8,7 @@ This directory preserves the monster names and three listed skills transcribed f
 
 - DWM1: 215 screenshot entries; 211 unique printed monster names.
 - DWM2: 312 screenshot entries; 308 unique printed monster names.
-- All screenshot monster names and three listed skills now match the corresponding canonical game records.
+- All screenshot monster names and three listed skills match the corresponding canonical game records.
 - Skill order in the canonical monster records follows the order shown in the screenshots.
 - No DWM1 values were normalized to DWM2, or vice versa.
 - Other canonical fields not shown in these Library screenshots (stats, resistance values, growth, and other metadata) were not changed by this reconciliation.
@@ -16,8 +16,6 @@ This directory preserves the monster names and three listed skills transcribed f
 ## Audit trail
 
 - [Canonical reconciliation audit](library_canonical_reconciliation.csv) — one row for every canonical monster record changed, including its previous name/skills, screenshot-verified name/skills, monster ID, and source screenshot.
-- [Final canonical comparison](library_canonical_comparison.csv) — confirms the final name and skill-set match for each game's full Library list.
-- [Ambiguities](library_transcription_ambiguities.csv) — items requiring a closer proofread, if any remain.
 
 ## DWM1
 
