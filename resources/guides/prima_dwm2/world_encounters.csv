@@ -1,184 +1,184 @@
-world,area,monster_name_printed,version_scope,level_range,hp_printed,mp_printed,printed_page,roster_status,source_status
-Oasis World,Oasis World,CactiBall,Both,,,,"7",stats_transcribed,prima_guide
-Oasis World,Oasis World,King Cobra,Both,,,,"7",stats_transcribed,prima_guide
-Oasis World,Oasis World,Crestpent,Both,,,,"7",stats_transcribed,prima_guide
-Oasis World,Oasis World,SpotSlime,Both,,,,"7",stats_transcribed,prima_guide
-Oasis World,Oasis World,TailEater,Cobi only,,,,"7",stats_transcribed,prima_guide
-Oasis World,Oasis World,Catapila,Tara only,,,,"7",stats_transcribed,prima_guide
-Oasis World,Canal,GiantWorm,Both,,,,"8",stats_transcribed,prima_guide
-Oasis World,Canal,Spooky,Both,,,,"8",stats_transcribed,prima_guide
-Oasis World,Canal,MadCandle,Both,,,,"8",stats_transcribed,prima_guide
-Oasis World,Canal,TailEater,Cobi only,,,,"8",stats_transcribed,prima_guide
-Oasis World,Canal,Catapila,Tara only,,,,"8",stats_transcribed,prima_guide
-Pirate World,Pirate World,Antbear,Both,,,,"9",stats_transcribed,prima_guide
-Pirate World,Pirate World,Brushhead,Both,,,,"9",stats_transcribed,prima_guide
-Pirate World,Pirate World,ArmyAnt,Both,,,,"9",stats_transcribed,prima_guide
-Pirate World,Pirate World,Dracky,Both,,,,"9",stats_transcribed,prima_guide
-Pirate World,Pirate World,ArrowDog,Both,,,,"9",stats_transcribed,prima_guide
-Pirate World,Pirate World,DragonKid,Both,,,,"9",stats_transcribed,prima_guide
-Pirate World,Pirate World,MadGopher,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Pteranod,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Merman,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,RogueWave,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Octokid,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Slime,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,PearlGel,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Snaily,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Petiteel,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Wyvern,Both,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,1EyeClown,Cobi only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Butterfly,Tara only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,CatFly,Cobi only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,CatMage,Tara only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,DanceVegi,Cobi only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Facer,Tara only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Eggplaton,Cobi only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Octoreach,Tara only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Gamanian,Cobi only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Picky,Tara only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Healer,Cobi only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Picky,Tara only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,MixDrak,Cobi only,,,,"10",stats_transcribed,prima_guide
-Pirate World,Pirate World,Toadstool,Tara only,,,,"10",stats_transcribed,prima_guide
-Pirate World,West Cape Cave,PearlGel,Both,,,,"11",stats_transcribed,prima_guide
-Pirate World,West Cape Cave,Moray,Cobi only,,,,"11",stats_transcribed,prima_guide
-Pirate World,West Cape Cave,Aquarella,Tara only,,,,"11",stats_transcribed,prima_guide
-Pirate World,West Cape Cave,Healer,Cobi only,,,,"11",stats_transcribed,prima_guide
-Pirate World,West Cape Cave,Purefish,Tara only,,,,"11",stats_transcribed,prima_guide
-Pirate World,West Cape Cave,Octokid,Tara only,,,,"11",stats_transcribed,prima_guide
-Pirate World,Pirate Ship,JewelBag,Both,,,,"12",stats_transcribed,prima_guide
-Pirate World,Pirate Ship,RayGigas,Both,,,,"12",stats_transcribed,prima_guide
-Pirate World,Pirate Ship,Hork,Cobi only,,,,"12",stats_transcribed,prima_guide
-Pirate World,Pirate Ship,Inverzon,Tara only,,,,"12",stats_transcribed,prima_guide
-Pirate World,Lighthouse,Eyeder,Both,,,,"13",stats_transcribed,prima_guide
-Pirate World,Lighthouse,Wyvern,Both,,,,"13",stats_transcribed,prima_guide
-Pirate World,Lighthouse,Snaily,Both,,,,"13",stats_transcribed,prima_guide
-Pirate World,Lighthouse,1EyeClown,Cobi only,,,,"13",stats_transcribed,prima_guide
-Pirate World,Lighthouse,Pixy,Tara only,,,,"13",stats_transcribed,prima_guide
-Pirate World,Volcano Cave,Aquawalk,Both,,,,"13",stats_transcribed,prima_guide
-Pirate World,Volcano Cave,DragonKid,Both,,,,"13",stats_transcribed,prima_guide
-Pirate World,Volcano Cave,DarkEye,Both,,,,"13",stats_transcribed,prima_guide
-Pirate World,Volcano Cave,SpikyBoy,Both,,,,"13",stats_transcribed,prima_guide
-Pirate World,Volcano Cave,Totragon,Cobi only,,,,"14",stats_transcribed,prima_guide
-Pirate World,Volcano Cave,EvilWand,Cobi only,,,,"14",stats_transcribed,prima_guide
-Pirate World,Volcano Cave,DeadNite,Tara only,,,,"14",stats_transcribed,prima_guide
-Pirate World,Volcano Cave,Slabbit,Tara only,,,,"14",stats_transcribed,prima_guide
-Ice World,Ice World,Almiraj,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,HammerMan,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,BullBird,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Orc,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,CragDevil,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Pumpkin,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Drygon,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,RogueNite,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,FoxFire,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Saccer,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Gismo,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,SealTorse,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Goategon,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,SlimeNite,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Grizzly,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,WingSlime,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Gulpple,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,Yeti,Both,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,BeastNite,Cobi only,,,,"15",stats_transcribed,prima_guide
-Ice World,Ice World,AmberWeed,Tara only,,,,"15",stats_transcribed,prima_guide
-Ice World,Border Mine,Drill,Both,,,,"16",stats_transcribed,prima_guide
-Ice World,Border Mine,TreeBoy,Both,,,,"16",stats_transcribed,prima_guide
-Ice World,Border Mine,Goopi,Both,,,,"16",stats_transcribed,prima_guide
-Ice World,Border Mine,Mummy,Cobi only,,,,"16",stats_transcribed,prima_guide
-Ice World,Border Mine,Voodoll,Tara only,,,,"16",stats_transcribed,prima_guide
-Ice World,Southern Forest,Demonite,Cobi only,,,,"18",stats_transcribed,prima_guide
-Ice World,Southern Forest,Shadow,Cobi only,,,,"18",stats_transcribed,prima_guide
-Ice World,Southern Forest,Stubsuck,Cobi only,,,,"18",stats_transcribed,prima_guide
-Ice World,Southern Forest,Foothero,Tara only,,,,"18",stats_transcribed,prima_guide
-Ice World,Southern Forest,Mudron,Tara only,,,,"18",stats_transcribed,prima_guide
-Ice World,Southern Forest,Unicorn,Tara only,,,,"18",stats_transcribed,prima_guide
-Ice World,Eastern Mountain,GiantMoth,Both,,,,"18",stats_transcribed,prima_guide
-Ice World,Eastern Mountain,StubBird,Both,,,,"18",stats_transcribed,prima_guide
-Ice World,Eastern Mountain,WingTree,Both,,,,"18",stats_transcribed,prima_guide
-Ice World,Ice Tower,AgDevil,Both,,,,"19",stats_transcribed,prima_guide
-Ice World,Ice Tower,Golem,Both,,,,"19",stats_transcribed,prima_guide
-Ice World,Ice Tower,Puppetor,Both,,,,"19",stats_transcribed,prima_guide
-Ice World,Ice Tower,MetalDrak,Cobi only,,,,"19",stats_transcribed,prima_guide
-Ice World,Ice Tower,HerbMan,Tara only,,,,"19",stats_transcribed,prima_guide
-Sky World,Sky World,Andreal,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,Dragon,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,DrakSlime,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,Bubblemon,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,FlyGuy,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,HurtSlime,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,FangSlime,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,FairyRat,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,FloraJay,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,FireWeed,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sky World,FloraMan,Both,,,,"21",stats_transcribed,prima_guide
-Sky World,Sage Tower,Gigantes,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,Ghostree,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,KiteHawk,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,MadGoose,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,MadRaven,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,Metaly,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,Mommonja,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,Slurperon,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,WingSnake,Both,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,BigRoost,Cobi only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,DrakSlime,Cobi only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,EvilWand,Cobi only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,KingSlime,Cobi only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,MadPlant,Cobi only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,Metabble,Cobi only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,MimeSlime,Cobi only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,Phoenix,Cobi only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,Slider,Tara only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,DrakSlime,Tara only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,KingSlime,Tara only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,MadPlant,Tara only,,,,"22",stats_transcribed,prima_guide
-Sky World,Sage Tower,MadPlant,Tara only,,,,"22",stats_transcribed,prima_guide
-Sky World,Wind Tower,ArmorPede,Both,,,,"25",stats_transcribed,prima_guide
-Sky World,Wind Tower,Exaucers,Both,,,,"25",stats_transcribed,prima_guide
-Sky World,Wind Tower,MadHornet,Both,,,,"25",stats_transcribed,prima_guide
-Sky World,Wind Tower,ColBird,Cobi only,,,,"25",stats_transcribed,prima_guide
-Sky World,Wind Tower,SkyDragon,Cobi only,,,,"25",stats_transcribed,prima_guide
-Sky World,Wind Tower,NoctoKing,Tara only,,,,"25",stats_transcribed,prima_guide
-Sky World,Wind Tower,SnakeBat,Tara only,,,,"25",stats_transcribed,prima_guide
-Limbo World,Limbo World,BossTroll,Both,,,,"26",stats_transcribed,prima_guide
-Limbo World,Limbo World,ChopClown,Both,,,,"26",stats_transcribed,prima_guide
-Limbo World,Limbo World,MistyWing,Both,,,,"26",stats_transcribed,prima_guide
-Limbo World,Limbo World,GreatDrak,Cobi only,,,,"26",stats_transcribed,prima_guide
-Limbo World,Limbo World,1EyeClown,Tara only,,,,"26",stats_transcribed,prima_guide
-Elf World,Elf World,FairyRat,Both,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,FireWeed,Both,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,GoHopper,Both,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,Grendal,Both,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,MadPlant,Both,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,MultiEyes,Cobi only,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,Slabbit,Both,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,Snapper,Cobi only,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,StagBug,Both,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,Stubsuck,Both,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,Unicorn,Tara only,34-38,,,"27",stats_transcribed,prima_guide
-Elf World,Elf World,WingSnake,Tara only,34-38,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,CatMage,Cobi only,40-43,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,Grizzly,Both,40-43,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,MadCandle,Both,40-43,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,ProtoMech,Both,40-43,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,Redper,Both,40-43,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,Shadow,Both,40-43,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,Skullrider,Both,40-43,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,TreeSlime,Tara only,40-43,,,"27",stats_transcribed,prima_guide
-Lonely World,Lonely World,WalrusMan,Both,40-43,,,"27",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Anemon,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Butterfly,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Clauster,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,CurseLamp,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,FaceTree,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Lipsy,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Mimic,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Ogre,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Scallopa,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Skullgon,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Skulpent,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Snaily,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,Spikerous,Both,45-50,,,"29",stats_transcribed,prima_guide
-Traveler's World,Traveler's World,WeedBug,Both,45-50,,,"29",stats_transcribed,prima_guide
+world,area,monster_name_printed,version_scope,level_range,printed_page,roster_status,source_status
+Oasis World,Oasis World,CactiBall,Both,,"7",stats_transcribed,prima_guide
+Oasis World,Oasis World,King Cobra,Both,,"7",stats_transcribed,prima_guide
+Oasis World,Oasis World,Crestpent,Both,,"7",stats_transcribed,prima_guide
+Oasis World,Oasis World,SpotSlime,Both,,"7",stats_transcribed,prima_guide
+Oasis World,Oasis World,TailEater,Cobi only,,"7",stats_transcribed,prima_guide
+Oasis World,Oasis World,Catapila,Tara only,,"7",stats_transcribed,prima_guide
+Oasis World,Canal,GiantWorm,Both,,"8",stats_transcribed,prima_guide
+Oasis World,Canal,Spooky,Both,,"8",stats_transcribed,prima_guide
+Oasis World,Canal,MadCandle,Both,,"8",stats_transcribed,prima_guide
+Oasis World,Canal,TailEater,Cobi only,,"8",stats_transcribed,prima_guide
+Oasis World,Canal,Catapila,Tara only,,"8",stats_transcribed,prima_guide
+Pirate World,Pirate World,Antbear,Both,,"9",stats_transcribed,prima_guide
+Pirate World,Pirate World,Brushhead,Both,,"9",stats_transcribed,prima_guide
+Pirate World,Pirate World,ArmyAnt,Both,,"9",stats_transcribed,prima_guide
+Pirate World,Pirate World,Dracky,Both,,"9",stats_transcribed,prima_guide
+Pirate World,Pirate World,ArrowDog,Both,,"9",stats_transcribed,prima_guide
+Pirate World,Pirate World,DragonKid,Both,,"9",stats_transcribed,prima_guide
+Pirate World,Pirate World,MadGopher,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Pteranod,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Merman,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,RogueWave,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Octokid,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Slime,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,PearlGel,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Snaily,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Petiteel,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Wyvern,Both,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,1EyeClown,Cobi only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Butterfly,Tara only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,CatFly,Cobi only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,CatMage,Tara only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,DanceVegi,Cobi only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Facer,Tara only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Eggplaton,Cobi only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Octoreach,Tara only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Gamanian,Cobi only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Picky,Tara only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Healer,Cobi only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Picky,Tara only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,MixDrak,Cobi only,,"10",stats_transcribed,prima_guide
+Pirate World,Pirate World,Toadstool,Tara only,,"10",stats_transcribed,prima_guide
+Pirate World,West Cape Cave,PearlGel,Both,,"11",stats_transcribed,prima_guide
+Pirate World,West Cape Cave,Moray,Cobi only,,"11",stats_transcribed,prima_guide
+Pirate World,West Cape Cave,Aquarella,Tara only,,"11",stats_transcribed,prima_guide
+Pirate World,West Cape Cave,Healer,Cobi only,,"11",stats_transcribed,prima_guide
+Pirate World,West Cape Cave,Purefish,Tara only,,"11",stats_transcribed,prima_guide
+Pirate World,West Cape Cave,Octokid,Tara only,,"11",stats_transcribed,prima_guide
+Pirate World,Pirate Ship,JewelBag,Both,,"12",stats_transcribed,prima_guide
+Pirate World,Pirate Ship,RayGigas,Both,,"12",stats_transcribed,prima_guide
+Pirate World,Pirate Ship,Hork,Cobi only,,"12",stats_transcribed,prima_guide
+Pirate World,Pirate Ship,Inverzon,Tara only,,"12",stats_transcribed,prima_guide
+Pirate World,Lighthouse,Eyeder,Both,,"13",stats_transcribed,prima_guide
+Pirate World,Lighthouse,Wyvern,Both,,"13",stats_transcribed,prima_guide
+Pirate World,Lighthouse,Snaily,Both,,"13",stats_transcribed,prima_guide
+Pirate World,Lighthouse,1EyeClown,Cobi only,,"13",stats_transcribed,prima_guide
+Pirate World,Lighthouse,Pixy,Tara only,,"13",stats_transcribed,prima_guide
+Pirate World,Volcano Cave,Aquawalk,Both,,"13",stats_transcribed,prima_guide
+Pirate World,Volcano Cave,DragonKid,Both,,"13",stats_transcribed,prima_guide
+Pirate World,Volcano Cave,DarkEye,Both,,"13",stats_transcribed,prima_guide
+Pirate World,Volcano Cave,SpikyBoy,Both,,"13",stats_transcribed,prima_guide
+Pirate World,Volcano Cave,Totragon,Cobi only,,"14",stats_transcribed,prima_guide
+Pirate World,Volcano Cave,EvilWand,Cobi only,,"14",stats_transcribed,prima_guide
+Pirate World,Volcano Cave,DeadNite,Tara only,,"14",stats_transcribed,prima_guide
+Pirate World,Volcano Cave,Slabbit,Tara only,,"14",stats_transcribed,prima_guide
+Ice World,Ice World,Almiraj,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,HammerMan,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,BullBird,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Orc,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,CragDevil,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Pumpkin,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Drygon,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,RogueNite,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,FoxFire,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Saccer,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Gismo,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,SealTorse,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Goategon,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,SlimeNite,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Grizzly,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,WingSlime,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Gulpple,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,Yeti,Both,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,BeastNite,Cobi only,,"15",stats_transcribed,prima_guide
+Ice World,Ice World,AmberWeed,Tara only,,"15",stats_transcribed,prima_guide
+Ice World,Border Mine,Drill,Both,,"16",stats_transcribed,prima_guide
+Ice World,Border Mine,TreeBoy,Both,,"16",stats_transcribed,prima_guide
+Ice World,Border Mine,Goopi,Both,,"16",stats_transcribed,prima_guide
+Ice World,Border Mine,Mummy,Cobi only,,"16",stats_transcribed,prima_guide
+Ice World,Border Mine,Voodoll,Tara only,,"16",stats_transcribed,prima_guide
+Ice World,Southern Forest,Demonite,Cobi only,,"18",stats_transcribed,prima_guide
+Ice World,Southern Forest,Shadow,Cobi only,,"18",stats_transcribed,prima_guide
+Ice World,Southern Forest,Stubsuck,Cobi only,,"18",stats_transcribed,prima_guide
+Ice World,Southern Forest,Foothero,Tara only,,"18",stats_transcribed,prima_guide
+Ice World,Southern Forest,Mudron,Tara only,,"18",stats_transcribed,prima_guide
+Ice World,Southern Forest,Unicorn,Tara only,,"18",stats_transcribed,prima_guide
+Ice World,Eastern Mountain,GiantMoth,Both,,"18",stats_transcribed,prima_guide
+Ice World,Eastern Mountain,StubBird,Both,,"18",stats_transcribed,prima_guide
+Ice World,Eastern Mountain,WingTree,Both,,"18",stats_transcribed,prima_guide
+Ice World,Ice Tower,AgDevil,Both,,"19",stats_transcribed,prima_guide
+Ice World,Ice Tower,Golem,Both,,"19",stats_transcribed,prima_guide
+Ice World,Ice Tower,Puppetor,Both,,"19",stats_transcribed,prima_guide
+Ice World,Ice Tower,MetalDrak,Cobi only,,"19",stats_transcribed,prima_guide
+Ice World,Ice Tower,HerbMan,Tara only,,"19",stats_transcribed,prima_guide
+Sky World,Sky World,Andreal,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,Dragon,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,DrakSlime,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,Bubblemon,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,FlyGuy,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,HurtSlime,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,FangSlime,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,FairyRat,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,FloraJay,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,FireWeed,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sky World,FloraMan,Both,,"21",stats_transcribed,prima_guide
+Sky World,Sage Tower,Gigantes,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,Ghostree,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,KiteHawk,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,MadGoose,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,MadRaven,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,Metaly,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,Mommonja,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,Slurperon,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,WingSnake,Both,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,BigRoost,Cobi only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,DrakSlime,Cobi only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,EvilWand,Cobi only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,KingSlime,Cobi only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,MadPlant,Cobi only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,Metabble,Cobi only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,MimeSlime,Cobi only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,Phoenix,Cobi only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,Slider,Tara only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,DrakSlime,Tara only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,KingSlime,Tara only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,MadPlant,Tara only,,"22",stats_transcribed,prima_guide
+Sky World,Sage Tower,MadPlant,Tara only,,"22",stats_transcribed,prima_guide
+Sky World,Wind Tower,ArmorPede,Both,,"25",stats_transcribed,prima_guide
+Sky World,Wind Tower,Exaucers,Both,,"25",stats_transcribed,prima_guide
+Sky World,Wind Tower,MadHornet,Both,,"25",stats_transcribed,prima_guide
+Sky World,Wind Tower,ColBird,Cobi only,,"25",stats_transcribed,prima_guide
+Sky World,Wind Tower,SkyDragon,Cobi only,,"25",stats_transcribed,prima_guide
+Sky World,Wind Tower,NoctoKing,Tara only,,"25",stats_transcribed,prima_guide
+Sky World,Wind Tower,SnakeBat,Tara only,,"25",stats_transcribed,prima_guide
+Limbo World,Limbo World,BossTroll,Both,,"26",stats_transcribed,prima_guide
+Limbo World,Limbo World,ChopClown,Both,,"26",stats_transcribed,prima_guide
+Limbo World,Limbo World,MistyWing,Both,,"26",stats_transcribed,prima_guide
+Limbo World,Limbo World,GreatDrak,Cobi only,,"26",stats_transcribed,prima_guide
+Limbo World,Limbo World,1EyeClown,Tara only,,"26",stats_transcribed,prima_guide
+Elf World,Elf World,FairyRat,Both,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,FireWeed,Both,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,GoHopper,Both,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,Grendal,Both,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,MadPlant,Both,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,MultiEyes,Cobi only,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,Slabbit,Both,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,Snapper,Cobi only,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,StagBug,Both,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,Stubsuck,Both,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,Unicorn,Tara only,34-38,"27",stats_transcribed,prima_guide
+Elf World,Elf World,WingSnake,Tara only,34-38,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,CatMage,Cobi only,40-43,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,Grizzly,Both,40-43,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,MadCandle,Both,40-43,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,ProtoMech,Both,40-43,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,Redper,Both,40-43,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,Shadow,Both,40-43,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,Skullrider,Both,40-43,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,TreeSlime,Tara only,40-43,"27",stats_transcribed,prima_guide
+Lonely World,Lonely World,WalrusMan,Both,40-43,"27",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Anemon,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Butterfly,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Clauster,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,CurseLamp,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,FaceTree,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Lipsy,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Mimic,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Ogre,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Scallopa,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Skullgon,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Skulpent,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Snaily,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,Spikerous,Both,45-50,"29",stats_transcribed,prima_guide
+Traveler's World,Traveler's World,WeedBug,Both,45-50,"29",stats_transcribed,prima_guide
