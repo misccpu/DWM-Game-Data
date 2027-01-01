@@ -2,7 +2,7 @@
 
 This directory contains screenshots of the in-game monster reference entries from *Dragon Warrior Monsters* (Game Boy Color).
 
-The screenshots were collected from **RSlickback's Dragon Warrior Monsters guide** on GameFAQs and are organized by monster family. They are retained as visual reference material for the Foreign Master Monster Compendium project, particularly for verifying monster names, statistics, skills, and other in-game information.
+The screenshots were collected from **RSlickback's Dragon Warrior Monsters guide** on GameFAQs and are organized by monster family. They are retained as visual reference material for DWM1 data research, particularly for verifying monster names, statistics, skills, and other in-game information.
 
 ## Source and Attribution
 
@@ -11,7 +11,7 @@ The screenshots were collected from **RSlickback's Dragon Warrior Monsters guide
 
 RSlickback granted permission on December 18, 2026, to use these screenshots, with the request that he receive a shout-out in the project credits. His permission was given in a message received at 6:11:33 AM on that date.
 
-**Special thanks to RSlickback** for creating and sharing the guide, and for generously allowing this project to use the screenshots. His contribution is acknowledged in the project's README and SOURCES file.
+**Special thanks to RSlickback** for creating and sharing the guide, and for generously allowing this project to use the screenshots. The permission and attribution record is preserved in the parent `reference/screenshots/README.md` file.
 
 This permission applies to use of the screenshots; it does not transfer ownership of the original guide or the game's content. RSlickback retains credit for his work.
 
