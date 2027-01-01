@@ -10,17 +10,17 @@ ICE_GOATHORN_QUEEN,GoatHorn,story_boss,Ice World,Defeat GoatHorn to cure the Que
 ICE_GOATHORN_SPIRIT,GoatHorn and ArcDemons,story_boss,Ice World,Defeat the Spirit's lake guardian and its ArcDemon companions,Both,1,GoatHorn,,,,,19,stats_to_verify,prima_guide
 ICE_GOATHORN_SPIRIT,GoatHorn and ArcDemons,story_boss,Ice World,Defeat the Spirit's lake guardian and its ArcDemon companions,Both,2,ArcDemon,,,,,19,stats_to_verify,prima_guide
 SKY_MADCONDOR,MadCondor,story_boss,Sky World,Defeat MadCondor in its nest,Both,1,MadCondor,,,,,23,stats_to_verify,prima_guide
-SKY_METABBLE,Metabble,story_boss,Sky World,Defeat Metabble in the Small Cave,Both,1,Metabble,37,20,368,"Bang; Firebal",24,complete_stats,prima_guide
-SKY_NITERICH,Niterich,story_boss,Sky World,Defeat Niterich in the Cemetery,Both,1,Niterich,36,1500,106,"DiagoCall; HealMore; IceStorm",23,complete_stats,prima_guide
+SKY_METABBLE,Metabble,story_boss,Sky World,Defeat Metabble in the Small Cave,Both,1,Metabble,37,20,368,"Bang; Firebal",23,complete_stats,prima_guide
+SKY_NITERICH,Niterich,story_boss,Sky World,Defeat Niterich in the Cemetery,Both,1,Niterich,36,1500,106,"DiagoCall; HealMore; IceStorm",24,complete_stats,prima_guide
 SKY_MUDOU,Mudou,story_boss,Sky World,Defeat Mudou in the Monster King's Castle,Both,1,Mudou,38,3000,413,"DeMagic; IceStorm; PoisonHit; Scorching",25,complete_stats,prima_guide
-LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,1,Centasaur,,,,,27,roster_partial,prima_guide
-LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,2,Garudian,,,,,27,roster_partial,prima_guide
-LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,3,GiantDrak,,,,,27,roster_partial,prima_guide
-LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,1,Ar m orpion,,,,,27,roster_partial,prima_guide
-LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,2,DeadNoble,,,,,27,roster_partial,prima_guide
-LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,3,Grakos,,,,,27,roster_partial,prima_guide
-LIMBO_DARCK,Darck,final_boss,Limbo World,Defeat Darck to obtain the Magic Plug,Both,1,Darck,44,4000,999,"DeMagic; Firebolt; GigaSlash; PanicAll",27,complete_stats,prima_guide
-POSTGAME_PRINCE_KAMEHA,Prince Kameha,postgame_named_master_battle,GreatLog,Defeat Prince Kameha after completing the game and collecting over 50 monster types for the Elf/Lonely Key,Both,1,Prince Kameha,,,,,28,roster_not_listed,prima_guide
-POSTGAME_PRINCE_KAMEHA_TRAVELER,Prince Kameha,postgame_named_master_battle,GreatLog,Defeat Prince Kameha after completing the game and collecting over 150 monster types and completing Elf or Lonely World events,Both,1,Prince Kameha,,,,,29,roster_not_listed,prima_guide
-POSTGAME_TERRY,Terry,postgame_named_master_battle,GreatLog,Defeat Terry at the Arena after collecting over 150 monster types,Both,1,Terry,,,,,40,roster_not_listed,prima_guide
-POSTGAME_MILAYOU,Milayou,postgame_named_master_battle,GreatLog,Defeat Milayou after completing the Traveler's World events,Both,1,Milayou,,,,,40,roster_not_listed,prima_guide
+LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,1,Centasaur,,,,,26,roster_partial,prima_guide
+LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,2,Garudian,,,,,26,roster_partial,prima_guide
+LIMBO_HENCHMAN_COBI,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Cobi,3,GiantDrak,,,,,26,roster_partial,prima_guide
+LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,1,Armorpion,,,,,26,roster_partial,prima_guide
+LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,2,DeadNoble,,,,,26,roster_partial,prima_guide
+LIMBO_HENCHMAN_TARA,Darck's Henchman,Cross-version scripted battle,Limbo World,Give the three treasures to Darck's henchman and defeat his team,Tara,3,Grakos,,,,,26,roster_partial,prima_guide
+LIMBO_DARCK,Darck,final_boss,Limbo World,Defeat Darck to obtain the Magic Plug,Both,1,Darck,44,4000,999,"DeMagic; Firebolt; GigaSlash; PanicAll",26,complete_stats,prima_guide
+POSTGAME_PRINCE_KAMEHA,Prince Kameha,postgame_named_master_battle,GreatLog,Defeat Prince Kameha after completing the game and collecting over 50 monster types for the Elf/Lonely Key,Both,1,Prince Kameha,,,,,27,roster_not_listed,prima_guide
+POSTGAME_PRINCE_KAMEHA_TRAVELER,Prince Kameha,postgame_named_master_battle,GreatLog,Defeat Prince Kameha after completing the game and collecting over 150 monster types and completing Elf or Lonely World events,Both,1,Prince Kameha,,,,,28,roster_not_listed,prima_guide
+POSTGAME_TERRY,Terry,postgame_named_master_battle,GreatLog,Defeat Terry at the Arena after collecting over 150 monster types,Both,1,Terry,,,,,39,roster_not_listed,prima_guide
+POSTGAME_MILAYOU,Milayou,postgame_named_master_battle,GreatLog,Defeat Milayou after completing the Traveler's World events,Both,1,Milayou,,,,,39,roster_not_listed,prima_guide
