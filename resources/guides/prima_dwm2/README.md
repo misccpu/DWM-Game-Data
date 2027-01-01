@@ -16,6 +16,39 @@ The guide is a secondary reference. It is useful for historical comparison, iden
 
 | File | Source | Contents | Status |
 | --- | --- | --- | --- |
+| `terry_mode_conversions.csv` | Printed page 44 (PDF page 46) | 43 DWM2 monster names mapped to their DWM1 Terry Mode breeding equivalents | Transcribed and visually reviewed; monster names normalized to canonical repository spellings |
+| `magic_key_rarity_keywords.csv` | Printed page 30 (PDF page 32) | 17 generic Magic Key first-part keywords, ordered from most common to rarest | Transcribed and reviewed |
+| `magic_key_family_keywords.csv` | Printed page 30 (PDF page 32) | 56 generic Magic Key second-part keywords, mapped to one or two monster families | Transcribed and reviewed |
+
+The generic Magic Key datasets describe the two-part naming system only. The first keyword controls the rarity of monsters encountered; the second identifies the monster family or family pair. They do not represent individual keys, destinations, or the additional generation parameters encoded by the game.
+
+For the rarity table, `common_to_rare_rank` is 1 for the most common keyword and 17 for the rarest. `prima_order` preserves the guide's displayed order from rarest to most common. Keyword abbreviations and spelling are retained as printed. Family names are normalized to the repository's canonical family vocabulary; a blank `family_2` means a single-family world. The `Lord` keyword maps to the special `???` family.
+
+## Planned extraction order
+
+1. Confirm named Magic Key records and their story/post-game classification, destinations, acquisition details, and version availability.
+2. Story Magic Key world recruitable-monster listings, by version, including the guide's level, HP, and MP values where supplied.
+3. Arena opponent/recruitable-monster listings by battle tier and version, including level, HP, and MP where supplied.
+4. Consolidated Cobi/Tara availability differences, without interpreting absence from a list as global unavailability.
+5. DWM1 and DWM2 Library metadata pass for rarity and size, with matching canonical monster schemas.
+6. DWM2 Library breeding-information follow-up, including ROM/RAM research into unlock flags and possible GameShark-assisted screenshots.
+7. Monster Compendium metadata not already present in canonical data; compare its rarity and other useful fields with Library screenshots.
+8. Breeding Patterns tables.
+9. Skills and Spells reference tables.
+10. Items Galore and remaining mechanics notes.
+
+## Source and verification policy
+
+- Preserve guide-specific keyword abbreviations and ordering where they represent in-game behavior.
+- Normalize monster and skill names against the canonical game datasets before committing guide-derived records; bring unmatched or ambiguous names forward for review.
+- Keep guide-derived data separate from ROM-verified canonical data until independently checked.
+- Include printed and PDF page references in extracted datasets.
+- Record ambiguous or illegible source entries rather than guessing.
+- Use DWM1 and DWM2 canonical datasets as separate game-specific datasets. Version-specific encounter availability should be represented explicitly rather than treated as proof that a monster is globally exclusive.
+
+
+| File | Source | Contents | Status |
+| --- | --- | --- | --- |
 | `terry_mode_conversions.csv` | Printed page 44 (PDF page 46) | 43 DWM2 monster names mapped to their DWM1 Terry Mode breeding equivalents | Transcribed and visually reviewed; spelling preserved exactly as printed |
 
 ## Planned extraction order
