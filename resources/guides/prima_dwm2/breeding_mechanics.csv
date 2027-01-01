@@ -1,0 +1,27 @@
+section,topic,rule_or_value,printed_page,source_status,notes
+Breeding,Town facility,The Starry Shrine is north of the well; it becomes available after winning Kid's Club but cannot be entered until the Pirate World is cleared,40,prima_guide,
+Breeding,Parent eligibility,Both parents must be at least level 10 and of opposite genders,40,prima_guide,
+Breeding,Base monster,The Base Monster determines the family of the offspring,40,prima_guide,
+Breeding,Mate monster,The Mate Monster must be the opposite gender of the Base Monster,40,prima_guide,
+Breeding,Parent selection,The game previews the prospective offspring while selecting a Mate Monster,40,prima_guide,
+Breeding,Confirmation,Professor Monster confirms the resulting monster and its + Level before the player confirms mating,40,prima_guide,
+Breeding,Reversibility,The breeding result is not automatically saved; the guide says the player can restart from the last save if dissatisfied,40,prima_guide,
+Breeding,Egg,After mating the female lays an Egg; Professor Monster collects it and either hatches it or gives it to the player,40,prima_guide,
+Breeding,Service cost,Starry Shrine breeding is free; hatching has a charge based on the Egg's + Level,40,prima_guide,
+Breeding,Egg gender,The Tamer identifies the Egg's monster type but not its gender; the Egg Evaluator can evaluate or bless it,40,prima_guide,
+Breeding,Egg blessing,A blessing changes the Egg's gender,40,prima_guide,
+Breeding,Family x Family,The Base Monster's family combined with a different Mate Monster family produces a monster determined by the family-pair pattern,40-41,prima_guide,Exceptions may apply for Monster x Family and Monster-specific patterns
+Breeding,Monster x Family,A specific monster combined with a monster from another family can produce a specified offspring,41,prima_guide,Example: BoneSlave plus Water Family produces CaptDead
+Breeding,Monster-specific,Some powerful monsters require two specific parent monsters,41,prima_guide,Example: WhiteKing plus DracoLord produces Lazamanus
+Breeding,Same-family strengthening,Mating a monster with another monster from its own family can retain the monster while increasing its power and growth potential,41,prima_guide,Example in guide uses Roboster and Material Family
+Breeding,Experience levels,The resulting + Level is based on the parents' + Levels and/or experience levels,41,prima_guide,Guide's wording describes a combined parental value
+Breeding,+ Level threshold,Two Slimes with combined + Levels of +5 or higher produce KingSlime,41,prima_guide,
+Breeding,Experience-level conversion,Combined parental experience-level sums map to resulting + Levels as shown in plus-level table,41,prima_guide,See breeding_plus_levels.csv
+Breeding,Skill inheritance,Bred monsters inherit skills from parents and grandparents,42,prima_guide,Guide states bred monsters can learn up to eight skills
+Breeding,Skill capacity,Monsters can learn up to eight skills,42,prima_guide,Guide contrasts this with wild monsters learning up to three spells
+Breeding,Skill types,Growth skills; learned skills; regular skills,42,prima_guide,
+Breeding,Growth skills,Growth skills evolve into stronger forms when the monster meets requirements,42,prima_guide,Example: Blaze to Blazemore to Blazemost
+Breeding,Learned skills,Learned skills require prerequisite skills,42,prima_guide,Example: GigaSlash requires FireSlash, BoltSlash, VacuSlash, and IceSlash
+Breeding,Game Link,Each player chooses their own monster as Base Monster and receives an Egg based on that Base Monster,42,prima_guide,Two different Eggs result from one link mating
+Breeding,Game Link + Level,In Game Link breeding the offspring's + Level is based on the Base Monster's + Level rather than the combined parental + Levels,42,prima_guide,
+Breeding,Game Link compatibility,Game Link parents must have compatible personalities or they will not mate,42,prima_guide,Guide recommends books such as Cheater Book or Quest Book to adjust personalities
