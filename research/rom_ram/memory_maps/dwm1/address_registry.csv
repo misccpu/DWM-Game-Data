@@ -1,0 +1,1 @@
+record_id,game_id,rom_sha1,address_space,start_address,end_address,bank_context,size_bytes,object_type,structure_name,field_name,data_type,endianness,access,description,status,confidence,evidence_ids,source_refs,related_record_ids,notes

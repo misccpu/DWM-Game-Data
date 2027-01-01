@@ -1,0 +1,800 @@
+Source:
+https://gamefaqs.gamespot.com/gbc/197155-dragon-warrior-monsters/faqs/81263
+
+Vault Item 1	01xx65CA
+Vault Item 2	01xx66CA
+Vault Item 3	01xx67CA
+Vault Item 4	01xx68CA
+Vault Item 5	01xx69CA
+Vault Item 6	01xx6ACA
+Vault Item 7	01xx6BCA
+Vault Item 8	01xx6CCA
+Vault Item 9	01xx6DCA
+Vault Item 10	01xx6ECA
+Vault Item 11	01xx6FCA
+Vault Item 12	01xx70CA
+Vault Item 13	01xx71CA
+Vault Item 14	01xx72CA
+Vault Item 15	01xx73CA
+Vault Item 16	01xx74CA
+Vault Item 17	01xx75CA
+Vault Item 18	01xx76CA
+Vault Item 19	01xx77CA
+Vault Item 20	01xx78CA
+Vault Item 21	01xx79CA
+Vault Item 22	01xx7ACA
+Vault Item 23	01xx7BCA
+Vault Item 24	01xx7CCA
+Vault Item 25	01xx7DCA
+Vault Item 26	01xx7ECA
+Vault Item 27	01xx7FCA
+Vault Item 28	01xx80CA
+Vault Item 29	01xx81CA
+Vault Item 30	01xx82CA
+Vault Item 31	01xx83CA
+Vault Item 32	01xx84CA
+Vault Item 33	01xx85CA
+Vault Item 34	01xx86CA
+Vault Item 35	01xx87CA
+Vault Item 36	01xx88CA
+Vault Item 37	01xx89CA
+Vault Item 38	01xx8ACA
+Vault Item 39	01xx8BCA
+Vault Item 40	01xx8CCA
+
+Traveler's Gate Location: 01xx35C9 (01 to 1F; 1F is an unused, 99-floor gate with no boss)
+Change floor when dropping down a hole: 01xx39C9
+Auto-join last defeated monster: 010DECD9
+
+After-Battle Experience (this may be only part of a code):
+01xx35DC
+xx = 01 to FF
+01 = 21847
+FF = 5570985
+
+Scripted Monster Encounters:
+Change first monster: 01xx03DA, 010y04DA
+Change second monster: 01xx05DA, 010y06DA
+Change third monster: 01xx07DA, 010y08DA
+xx are scripted monsters, which is a different table, and y must be 0 or 1; either is valid
+
+Scripted Monsters (this page credits rslickback for these):
+Slime	01, 02, E3, E5
+Anteater	03, E1
+Dracky	04, E0, E2
+Stubsuck	05, E4
+Gohopper	06
+Gremlin	07
+Spooky	08, E6, E8
+Goopi	09
+ArmyAnt	0A
+Healer	0B, 0C
+MiniDrak	0D
+Picky	0E
+PillowRat	0F
+Hork	10, E7
+DragonKid	11
+EvilSeed	12
+Catapilla	13
+FairyRat	14
+BigRoost	15
+Demonite	16
+BoneSlave	17
+SabreMan	18
+SpotSlime	19, E9, EA, EB
+Crestpent	1A, F2
+BeanMan	1B
+1EyeClown	1C
+CoilBird	1D
+Metaly	1E
+Dragon	1F, F6
+Golem	20
+Almiraj	21, ED
+BullBird	22
+FloraMan	23
+GiantWorm	24
+SkulRider	25
+GiantSlug	26
+MudDoll	27, EC, EE
+TreeSlime	28, F3
+Poisongon	29, F4
+CatFly	2A
+WingTree	2B
+Eyeder	2C
+PutrePup	2D, EF
+DrakSlime	2E, F5
+FairyDrak	2F, F7
+SkullRoo	30, F1
+Butterfly	31
+MadRaven	32, F0
+MadCat	33, 34
+FaceTree	35, 36
+MadKnight	37, 38
+Mudron	39
+Facer	3A
+Snaily	3B, F8, FA
+Saccer	3C, FB
+MadPecker	3D
+Gulple	3E
+EyeBall	3F
+Mummy	40
+Babble	41
+Pteranod	42
+Tonguella	43
+FloraJay	44, FC
+MadPlant	45, FE
+Armorpede	46, F9
+MedusaEye	47, FE
+MadCandle	48
+WingSlime	49
+MadGopher	
+4A, FF
+FangSlime	
+4B, 4C
+BigEye	
+4D, 4E
+Gigantes	
+4F, 50
+Slabbit	
+51
+Gasgon	
+52
+WindBeast	
+53
+StubBird	
+54
+Oniono	
+55
+Gophecada	
+56
+Pixy	
+57
+DeadNite	
+58
+SpikyBoy	
+59
+SlimeNite	
+5A
+KingCobra	
+5B
+Mommanja	
+5C
+MistyWing	
+5D
+StagBug	
+5E
+DarkEye	
+5F
+NiteWhip	
+60
+RogueNite	
+61
+BoxSlime	
+62
+StoneMan	
+63, 64
+BattleWrex	
+65, 66
+CopyCat	
+67, 68
+Orc	
+69
+Reaper	
+6A
+Gismo	
+6B
+RockSlime	
+6C
+Chamelgon	
+6D
+Goategon	
+6E
+DuckKite	
+6F
+CactiBall	
+70
+TailEater	
+71
+AgDevil	
+72
+WindMerg	
+73
+WeedBug	
+74
+SpotKing	
+75
+LizardFly	
+76
+HammerMan	
+77
+MadGoose	
+78
+TreeBoy	
+79
+Droll	
+7A
+FunkyBird	
+7B, 7C
+SkyDragon	
+7D, 7E
+Digster	
+7F, 80
+GiantMoth	
+81
+ArcDemon	
+82
+MadSpirit	
+83
+CurseLamp	
+84
+Tortragon	
+85
+WildApe	
+86
+LandOwl	
+87
+AmberWeed	
+88
+ArmyCrab	
+89
+EvilBeast	
+8A
+Shadow	
+8B
+EvilWand	
+8C
+SlimeBorg	
+8D
+LizardMan	
+8E
+Grizzly	
+8F
+Wyvern	
+90
+FireWeed	
+91
+MadHornet	
+92
+Jamirus	
+93, 94
+Servant	
+95, 96
+Centasaur	
+97
+EvilArmor	
+98
+KingSlime	
+99, 9A
+Toadstool	
+9B
+Lipsy	
+9C
+Lionex	
+9D
+RotRaven	
+9E
+JewelBag	
+9F
+Swordgon	
+A0
+SuperTen	
+A1
+MadCondor	
+A2
+ManEater	
+A3
+Grendal	
+A4
+DarkCrab	
+A5
+MadMirror	
+A6
+WingSnake	
+A7
+Yeti	
+A8
+DanceVegi	
+A9
+Ogre	
+AA
+Skullgon	
+AB
+Voodoll	
+AC
+Rayburn	
+AD
+IronTurt	
+AE
+DarkHorn	
+AF, B0
+Akubar	
+B1, B2
+Orochi	
+B3, B4
+Metabble	
+B5
+GulpBeast	
+B6
+Balzak	
+B7
+Spikerous	
+B8
+Trumpeter	
+B9
+Skeletor	
+BA
+MetalDrak	
+BB
+MadDragon	
+BC
+Snapper	
+BD
+GoatHorn	
+BE
+DeadNoble	
+BF
+Roboster	
+C0
+BombCrag	
+C1
+Andreal	
+C2
+Unicorn	
+C3
+GreatDrak	
+C4
+ZapBird	
+C5
+WhipVird	
+C6
+Durran	
+C7, C8
+DracoLord	
+C9, CA
+Hargon	
+CB, CC
+Sidoh	
+CD, CE
+Baramos	
+CF, D0
+Zoma	
+D1, D2
+Pizzaro	
+D3, D4
+Esterk	
+D5, D6
+Mirudraas	
+D7, D8
+Mudou	
+D9, DA
+DeathMore1	
+DB, DC
+DarkDrium	
+DD, DE
+Watabou	
+DF
+
+Monster Codes
+These codes may be difficult to use due to the way this game stores its monster data. Each time you receive a new monster, including eggs, the game will store its data directly after the last monster you received. The first monster code will affect the first monster you have received.
+
+If you use the sleep function on the farm this will affect the first monster in your team. If there are no monsters in your farm after you use the sleep function then the first, second, and third monster will be the ones in your team, from left to right. Afterwards, any newly recruited monsters will follow in that order. Now, here is the tricky part. If you use the sleep function while there are monsters in your farm, and there are sleeping monsters, the order becomes based on who is in your farm followed by the monsters in your team.
+
+The order in which monster data is stored is the same as they are listed in the farm. Try depositing all your monsters and seeing the order they are listed in the farm to know which monster code to use. The easiest method to modify a specific monster would be to make sure you have no monsters sleeping. Then have only the monster you wish to modify in your party. Lastly, use the farm's sleep function. Now, you can use the Monster 1 Codes to modify that monster.
+
+You will need to use an offset of A4 to modify Monster 2, continue using this offset until you get to the monster you wish to modify. I will try to post all 40 monster codes, at least the 1st code of each monster. This will be in a future update.
+
+Monster 1 Codes
+Monster Id
+(This is the species of the monster.)	01xxCACA
+xx = monster-id
+Monster Family
+(This determines which family the monster belongs to. Things like DrakSlash check this stat.)	
+010xCBCA
+0 = Slime
+1 = Dragon
+2 = Beast
+3 = Bird
+4 = Plant
+5 = Bug
+6 = Devil
+7 = Zombie
+8 = Material
+9 = ?
+
+Skills
+(These are the skills a monster has already learned. Use the values listed here: skill-id)
+Skill 1	01xxEACA
+Skill 2	01xxEBCA
+Skill 3	01xxECCA
+Skill 4	01xxEDCA
+Skill 5	01xxEECA
+Skill 6	01xxEFCA
+Skill 7	01xxF0CA
+Skill 8	01xxF1CA
+Skill Roster
+(These are the skills a monster will learn, up to 11 from each parent and 3 innate skills. After learning a skill from this list, the game will remove it from the list by setting it to FF. Use the values listed here: skill-id)
+Skill 1	01xxF2CA
+Skill 2	01xxF3CA
+Skill 3	01xxF4CA
+Skill 4	01xxF5CA
+Skill 5	01xxF6CA
+Skill 6	01xxF7CA
+Skill 7	01xxF8CA
+Skill 8	01xxF9CA
+Skill 9	01xxFACA
+Skill 10	01xxFBCA
+Skill 11	01xxFCCA
+Skill 12	01xxFDCA
+Skill 13	01xxFECA
+Skill 14	01xxFFCA
+Skill 15	01xx00CB
+Skill 16	01xx01CB
+Skill 17	01xx02CB
+Skill 18	01xx03CB
+Skill 19	01xx04CB
+Skill 20	01xx05CB
+Skill 21	01xx06CB
+Skill 22	01xx07CB
+Skill 23	01xx08CB
+Skill 24	01xx09CB
+Skill 25	01xx0ACB
+Status
+(This pertains to any ailments from battle.)	01xx0BCB
+Current Level	01xx0CCB
+xx = 01 to 63
+Level Cap	01xx0DCB
+xx = 01 to 63
+Current Experience
+(This code uses 3 bytes of data. The order of bytes are in reverse. The first line of code is the 3rd byte.)	
+01xx0ECB
+01xx0FCB
+01xx10CB
+
+The following codes use 2 bytes of data. XX is the 2nd byte and X is the first byte.
+Current HP	01xx11CB
+010x12CB
+Maximum HP	01xx13CB
+010x14CB
+Current MP	01xx15CB
+010x16CB
+Maximum MP	01xx17CB
+010x18CB
+ATK	01xx19CB
+010x1ACB
+DEF	01xx1BCB
+010x1CCB
+AGL	01xx1DCB
+010x1ECB
+INT	01xx1FCB
+010x20CB
+WLD	01xx21CB
+010x22CB
+Breeding +	01xx23CB
+xx = 00 to 63
+Egg State
+(You can essentially clone monsters by changing a monster into an egg. The monster will appear as an egg and in your farm or party, but hatching it will create a clone.)	
+010x24CB
+0 = Not Egg
+1 = Egg
+
+Charge
+(A hidden stat that determines a monster's personality. It can also give random buffs at higher values.)	01xx25CB
+xx = 00 to FF
+Mixed
+(A hidden stat that determines a monster's personality. It can also give random buffs at higher values.)	01xx26CB
+xx = 00 to FF
+Command
+(A hidden stat that gives random buffs at higher values.)	
+01xx27CB
+xx = 00 to FF
+
+Cautious
+(A hidden stat that determines a monster's personality. It can also give random buffs at higher values.)	01xx28CB
+xx = 00 to FF
+Monster Resistances!
+(Use the values to the right for the following codes.)
+
+0 = Weak
+1 = Normal
+2 = Strong
+3 = Immune
+
+Blaze, Blazemore, Blazemost, BigBang, FireSlash	010x29CB
+Firebal, Firebane, Firebolt	010x2ACB
+Bang, Boom, Explodet	010x2BCB
+Infernos, Infermore, Infermost, WindBeast, Vacuum, VacuSlash, MultiCut	010x2CCB
+Bolt, Zap, Thordain, Hellblast, Lightning, BoltSlash	010x2DCB
+IceBolt, SnowStorm, Blizzard, IceSlash	010x2ECB
+Surround, SandStorm, Radiant	010x2FCB
+Sleep, NapAttack, SleepAir, SleepAll	010x30CB
+Beat, Defeat, EerieLite, KODance, UltraDown	010x31CB
+RobMagic, OddDance, RobDance	010x32CB
+StopSpell	010x33CB
+PanicAll, PaniDance	010x34CB
+Sap, Defense, SickLick	010x35CB
+Slow, SlowAll	010x36CB
+Sacrifice, Ramming, Kamikaze	010x37CB
+MegaMagic	010x38CB
+FireAir, BlazeAir, Scorching, WhiteFire	010x39CB
+FrigidAir, IceAir, IceStorm, WhiteAir	010x3ACB
+PoisonHit, PoisonGas, PoisonAir	010x3BCB
+Paralyze, PalsyAir	010x3CCB
+Curse	010x3DCB
+LureDance, LushLicks, LegSweep, BigTrip, Ahhh, WarCry	010x3ECB
+DanceShut	010x3FCB
+MouthShut	010x40CB
+RockThrow, CallHelp, YellHelp	010x41CB
+GigaSlash	010x42CB
+Can Fly?
+(Flying enemies are immune to LegSweep and BigTrip.)
+
+010x43CB
+0 = False
+1 = True
+
+
+Skill Id
+(The highlighted skills, at the bottom, are real
+skills. I have no idea why they are so far
+away from the rest of the skills.)
+00	Blaze
+01	Blazemore
+02	Blazemost
+03	Firebal
+04	Firebane
+05	Firebolt
+06	Bang
+07	Boom
+08	Explodet
+09	Infernos
+0A	Infermore
+0B	Infermost
+0C	IceBolt
+0D	SnowStorm
+0E	Blizzard
+0F	Bolt
+10	Zap
+11	Thordain
+12	Beat
+13	Defeat
+14	Sacrifice
+15	Sleep
+16	SleepAll
+17	StopSpell
+18	Surround
+19	PanicAll
+1A	RobMagic
+1B	TakeMagic
+1C	Sap
+1D	Defence
+1E	Upper
+1F	Increase
+20	Slow
+21	SlowAll
+22	Speed
+23	SpeedUp
+24	Barrier
+25	TwinHits
+26	MagicWall
+27	MagicBack
+28	Bounce
+29	Transform
+2A	Ironize
+2B	Heal
+2C	HealMore
+2D	HealAll
+2E	HealUs
+2F	HealUsAll
+30	Vivify
+31	Revive
+32	Farewell
+33	Antidote
+34	NumbOff
+35	DeChaos
+36	CurseOff
+37	StepGuard
+38	MapMagic
+39	Chance
+3A	Attack
+(Similar to ATK command.)
+3B	TwinSlash
+3C	Ramming
+3D	Berserker
+3E	Kamikaze
+3F	Massacre
+40	EvilSlash
+41	ChargeUp
+42	HighJump
+43	SuckAir
+44	FireSlash
+45	BoltSlash
+46	VacuSlash
+47	IceSlash
+48	MetalCut
+49	DrakSlash
+4A	BeastCut
+4B	BirdBlow
+4C	DevilCut
+4D	ZombieCut
+4E	CleanCut
+4F	MultiCut
+50	BiAttack
+51	QuadHits
+52	CallHelp
+53	YellHelp
+54	Focus
+55	SquallHit
+56	PsycheUp
+57	RainSlash
+58	WindBeast
+59	Vacuum
+5A	Lightning
+5B	RockThrow
+5C	FireAir
+5D	BlazeAir
+5E	Scorching
+5F	WhiteFire
+60	FrigidAir
+61	IceAir
+62	IceStorm
+63	WhiteAir
+64	Hellblast
+65	BigBang
+66	MegaMagic
+67	PoisonHit
+68	NapAttack
+69	Paralyze
+6A	SleepAir
+6B	PalsyAir
+6C	PoisonGas
+6D	PoisonAir
+6E	PaniDance
+6F	Curse
+70	Ahhh
+71	K.O.Dance
+72	SandStorm
+73	Radiant
+74	EerieLite
+75	OddDance
+76	RobDance
+77	SideStep
+78	LureDance
+79	LushLicks
+7A	SickLick
+7B	LegSweep
+7C	BigTrip
+7D	WarCry
+7E	Whistle
+7F	Imitate
+80	DeMagic
+81	Surge
+82	UltraDown
+83	ThickFog
+84	TatsuCall
+85	DiagoCall
+86	SamsiCall
+87	BazooCall
+88	Cover
+89	Guardian
+8A	TailWind
+8B	StormWind
+8C	Dodge
+8D	Defence
+(Similar to DEF command.)
+8E	StrongD
+8F	SuckAll
+90	BladeD
+91	DanceShut
+92	MouthShut
+93	Meditate
+94	Hustle
+95	LifeSong
+96	LifeDance
+97	
+Run
+(Similar to RUN in battle.)
+
+98	Daze
+(Miss a turn in battle.)
+99	HitAlly
+(Similar to being confused.)
+9A	
+HitEnemy
+(Similar to the ATK command.
+
+9B	HitRandom
+(Similar to Massacre.)
+9C	Scared
+(Miss a turn.)
+9D	Dance
+(Similar to being affected by LureDance.)
+9E	
+Trip
+(Similar to being affected by BigTrip.)
+
+9F	Paralyze
+(Become paralyzed.)
+A0	CANTMOVE
+(Become paralyzed.)
+A1	RUN
+(Similar to RUN in battle.)
+A2	?
+A3	?
+A4	?
+A5	?
+A6	?
+A7	?
+A8	?
+A9	?
+AA	?
+AB	?
+AC	?
+AD	?
+AE	?
+AF	?
+B0	?
+B1	?
+B2	?
+B3	?
+B4	?
+B5	?
+B6	?
+B7	?
+B8	?
+B9	?
+BA	?
+BB	?
+BC	?
+BD	?
+BE	?
+BF	?
+C0	?
+C1	?
+C2	?
+C3	?
+C4	?
+C5	?
+C6	?
+C7	?
+C8	?
+C9	?
+CA	?
+CB	?
+CC	?
+CD	?
+CE	?
+CF	?
+D0	HORRORBK
+(Untested)
+D1	BENICEBK
+(Untested)
+D2	CHEATERBK
+(Untested)
+D3	
+SMARTBK
+(Untested)
+
+D4	
+COMEDYBK
+(Untested)
+
+D5	BeDragon
+D6	SmashSlime
+D7	ShelDodge
+(Similar to BugBlow)
+D8	Branching
+D9	GigaSlash
+DA	LIFE
+(Cast PanicAll)
+DB	RUN
+(Untested)
+DC	IRONIZE
+(Untested)
+DD	Ahhh
+(Untested)
+DE	" "
+(Literally blank, also untested.)
+DF	" "
+(Literally blank, also untested.)
+You can continue up to FF, but most skills are
+bugged if they aren't blank.
