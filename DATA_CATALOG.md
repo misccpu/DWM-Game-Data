@@ -60,7 +60,7 @@ Foreign Master encounter records are game-related data, but they are not part of
 
 - DWM2 growth data is not yet present as a verified level-by-level table.
 - DWM2 upgrade coverage is incomplete; the current file contains only confirmed links.
-- DWM2 monster starting-skill references in the original Compendium data were not fully normalized against the DWM2 skill table. Validate cross-references before relying on them programmatically.
+- The DWM1 and DWM2 monster names and three Library-listed starting skills have been reconciled against the in-game Library screenshots. Some starting-skill spellings may still not match entries in the separate skill-acquisition tables; the integrity validator reports these as warnings rather than silently normalizing screenshot text.
 - Cobi's Journey and Tara's Adventure share one dataset unless a verified difference requires explicit version-specific representation.
 - Derived bot-evaluation datasets should eventually move to a bot-specific repository or be regenerated from canonical game data and documented analysis code.
 
