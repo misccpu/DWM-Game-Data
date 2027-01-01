@@ -27,7 +27,8 @@ The guide is a secondary reference. It is useful for historical comparison, iden
 | `arena_battles.csv` | Printed pages 32–35 | Kid's Club and fixed Challenge Battle round rosters, separated by Cobi/Tara version | Fixed rosters transcribed; numeric stats intentionally omitted from this pass; final guide-wide audit deferred |
 | `arena_rewards.csv` | Printed pages 32–38 | Challenge Battle entry costs and guaranteed rewards; Free Battle costs and prize options | Challenge Battle costs/rewards and B/A/S Free Battle prize pools transcribed; C-class prize entries flagged for source recheck |
 | `breeding_mechanics.csv` | Printed pages 40–42 | Breeding eligibility, parent roles, Eggs, breeding pattern categories, skill inheritance, + Levels, and Game Link rules | Initial mechanics transcription committed; source-wide review remains pending |
-| `breeding_plus_levels.csv` | Printed page 41 | Parent experience-level sum to resulting + Level table | Numeric table transcribed; guide-specific rule, not yet independently verified against game code |\n| `recruiting_dream_egg_mechanics.csv` | Printed pages 43–44 | Wild recruitment, foreign Monster Master recruitment, Dream Egg customization/hatching, and Terry Mode unlock mechanics | Initial mechanics transcription committed; item effects and recruitment claims remain guide-derived pending verification |
+| `breeding_plus_levels.csv` | Printed page 41 | Parent experience-level sum to resulting + Level table | Numeric table transcribed; retained as structured research data, pending ROM/game verification |
+| `recruiting_dream_egg_mechanics.csv` | Printed pages 43–44 | Wild recruitment, foreign Monster Master recruitment, Dream Egg customization/hatching, and Terry Mode unlock mechanics | Initial mechanics transcription committed; item effects and recruitment claims remain guide-derived pending verification |
 | `special_battles.csv` | PDF pages 10–30, 41 (printed pages 8–28, 39) | Scripted story bosses and named post-game character battles; version-specific henchman teams; available levels, HP, MP, and skills | Initial transcription committed; incomplete/uncertain rosters and missing stats explicitly marked for follow-up |
 
 
@@ -44,9 +45,8 @@ For the rarity table, `common_to_rare_rank` is 1 for the most common keyword and
 5. DWM1 and DWM2 Library metadata pass for rarity and size, with matching canonical monster schemas.
 6. DWM2 Library breeding-information follow-up, including ROM/RAM research into unlock flags and possible GameShark-assisted screenshots.
 7. Monster Compendium metadata not already present in canonical data; compare its rarity and other useful fields with Library screenshots.
-8. Breeding Patterns tables.
-9. Skills and Spells reference tables.
-10. Items Galore and remaining mechanics notes.
+8. Skills and Spells reference tables.
+9. Items Galore and remaining structured reference data.
 
 ## Encounter extraction rules
 
