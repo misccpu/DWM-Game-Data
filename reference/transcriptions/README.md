@@ -20,6 +20,9 @@ This directory contains transcriptions of monster names and the three listed ski
 - [Unique skill-name list](dwm2_library_skill_names.csv).
 - Family source transcriptions: `dwm2_library_beast.csv`, `dwm2_library_bird.csv`, `dwm2_library_boss.csv`, `dwm2_library_bug.csv`, `dwm2_library_devil.csv`, `dwm2_library_dragon.csv`, `dwm2_library_material.csv`, `dwm2_library_plant.csv`, `dwm2_library_slime.csv`, `dwm2_library_water.csv`, and `dwm2_library_zombie.csv`.
 
+### Canonical comparison
+- [Library transcription vs. canonical data comparison](library_canonical_comparison.csv) — exact printed-name and starting-skill set differences. Skill ordering is ignored in this comparison; spelling and membership differences are retained for review.
+
 ### Ambiguities
 - [Items needing a closer proofread](library_transcription_ambiguities.csv).
 
