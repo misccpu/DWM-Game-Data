@@ -1,13 +1,13 @@
-key_name,category,version_availability,acquisition_method,acquisition_context,destination,printed_page,source_status
-Oasis Key,story,Both,Warubou gives it when player accepts Magic Plug quest,GreatLog quest; access to Oasis World,Oasis World,9,prima_guide
-Pirate Key,story,Both,Win the Kid's Club battle in the Arena,Story progression battle,Pirate World,11,prima_guide
-Ice Key,story,Both,Bring MadGopher to father at Monster Farm; give ArmyAnt to merchant at dock; merchant discovers key beneath cargo,Story progression,Ice World,16,prima_guide
-Sky Key,story,Both,Agree to find Prince Kameha for the King of GreatLog,Story progression,Sky World,22,prima_guide
-Limbo Key,story,Both,Darck gives it after Mudou is defeated in Sky World,Final Magic Plug quest world,Limbo World,28,prima_guide
-GreatLog Key,story,Both,User-confirmed as required for returning home after adventuring; Prima guide listing not located,Return home to GreatLog,GreatLog,not located,user_confirmed
-Elf Key,non_story,Cobi,Defeat Prince Kameha after collecting over 50 monster types and completing the game,Post-game optional world,Elf World,29,prima_guide
-Lonely Key,non_story,Tara,Defeat Prince Kameha after collecting over 50 monster types and completing the game,Post-game optional world,Lonely World,29,prima_guide
-Traveler Key,non_story,Both,"Defeat Prince Kameha after collecting over 150 monster types, completing the game, and completing either Elf or Lonely World events",Post-game optional world,Traveler's World,30,prima_guide
-Brawn Key,non_story,Cobi (origin); may be received in either version by trading,"Show Rare Key Man a previously unseen monster from the listed special monsters after completing the game; if Baffle events were completed via a traded key, Brawn is received instead",Post-game tower challenge,Power Tower,30,prima_guide
-Baffle Key,non_story,Tara (origin); may be received in either version by trading,"Show Rare Key Man a previously unseen monster from the listed special monsters after completing the game; if Brawn events were completed via a traded key, Baffle is received instead",Post-game tower challenge,Baffle Tower,31,prima_guide
-Soul Key,non_story,Both,Clear both Power and Baffle Towers; Rare Key Man gives the key,Final post-game tower challenge,Soul Tower,31,prima_guide
+key_name,category,version_of_origin,version_obtainable,acquisition_method,acquisition_context,destination,printed_page,source_status
+Oasis Key,story,Both,Both,Warubou gives it when player accepts Magic Plug quest,GreatLog quest; access to Oasis World,Oasis World,9,prima_guide
+Pirate Key,story,Both,Both,Win the Kid's Club battle in the Arena,Story progression battle,Pirate World,11,prima_guide
+Ice Key,story,Both,Both,Bring MadGopher to father at Monster Farm; give ArmyAnt to merchant at dock; merchant discovers key beneath cargo,Story progression,Ice World,16,prima_guide
+Sky Key,story,Both,Both,Agree to find Prince Kameha for the King of GreatLog,Story progression,Sky World,22,prima_guide
+Limbo Key,story,Both,Both,Darck gives it after Mudou is defeated in Sky World,Final Magic Plug quest world,Limbo World,28,prima_guide
+GreatLog Key,story,Both,Both,User-confirmed as required for returning home after adventuring; Prima guide listing not located,Return home to GreatLog,GreatLog,not located,user_confirmed
+Elf Key,non_story,Cobi,Cobi; either version through trading,Defeat Prince Kameha after collecting over 50 monster types and completing the game,Post-game optional world,Elf World,29,prima_guide
+Lonely Key,non_story,Tara,Tara; either version through trading,Defeat Prince Kameha after collecting over 50 monster types and completing the game,Post-game optional world,Lonely World,29,prima_guide
+Traveler Key,non_story,Both,Both,"Defeat Prince Kameha after collecting over 150 monster types, completing the game, and completing either Elf or Lonely World events",Post-game optional world,Traveler's World,30,prima_guide
+Brawn Key,non_story,Cobi,Cobi; either version through trading,"Show Rare Key Man a previously unseen monster from the listed special monsters after completing the game; if Baffle events were completed via a traded key, Brawn is received instead",Post-game tower challenge,Power Tower,30,prima_guide
+Baffle Key,non_story,Tara,Tara; either version through trading,"Show Rare Key Man a previously unseen monster from the listed special monsters after completing the game; if Brawn events were completed via a traded key, Baffle is received instead",Post-game tower challenge,Baffle Tower,31,prima_guide
+Soul Key,non_story,Both,Both,Clear both Power and Baffle Towers; Rare Key Man gives the key,Final post-game tower challenge,Soul Tower,31,prima_guide
