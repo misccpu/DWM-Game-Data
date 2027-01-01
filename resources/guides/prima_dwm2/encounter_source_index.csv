@@ -1,0 +1,27 @@
+section,world_or_encounter,encounter_group,pdf_page,printed_page,version_scope,recruitment_treatment,notes
+Story,Oasis World,Main world encounter roster,10,9,Both,Recruitable general world encounters; verify named boss exclusions separately,Prima lists monster roster and HP/MP
+Story,Pirate World,Main world encounter roster,11-13,10-12,Both,Recruitable general world encounters; verify named boss exclusions separately,Prima lists monster roster and HP/MP
+Story,Pirate Ship,Dungeon encounter roster,14,13,Both,Recruitable general world encounters; boss/sub-boss encounters excluded,Prima lists monster roster and HP/MP
+Story,Lighthouse,Dungeon encounter roster,14-15,13-14,Both,Recruitable general world encounters; boss/sub-boss encounters excluded,Prima lists monster roster and HP/MP
+Story,Volcano Cave,Dungeon encounter roster,15-16,14-15,Both,Random encounters presumed recruitable; no dungeon boss stated,Prima discusses encounters; roster needs transcription
+Story,Ice World,Main world encounter roster,17-18,16-17,Both,Recruitable general world encounters; named boss battles excluded,Prima lists monster roster and HP/MP
+Story,Border Mine,Dungeon encounter roster,18-19,17-18,Both,Recruitable general world encounters; BombCrag boss excluded,Prima lists monster roster and HP/MP
+Story,Southern Forest / Weston / Estria,Regional encounters,19-21,18-20,Both,Recruitable general world encounters; boss battles excluded,Encounter rosters and stats appear across pages; verify sublocation grouping
+Story,Ice Tower,Post-Ice story dungeon roster,21,20,Both,Recruitable general world encounters; distinguish from boss encounters,Prima provides treasure/dungeon context; roster page reference
+Story,Sky World,Main world encounter roster,22-24,21-23,Both,Recruitable general world encounters; named boss battles excluded,Prima lists monster roster and HP/MP
+Story,Sage Tower,Dungeon encounter roster,24-25,23-24,Both,Recruitable general world encounters; boss encounters excluded,Prima lists monster roster and HP/MP
+Story,Wind Tower,Dungeon encounter roster,26-27,25-26,Both,Recruitable general world encounters; boss encounters excluded,Prima lists monster roster and HP/MP
+Story,Limbo World,Main world encounter roster,28,27,Both,Recruitable general world encounters; Darck and henchman boss battles excluded,Prima lists monster roster and HP/MP
+Post-game,Elf World,Hidden-key world roster,29,28,Cobi origin; traded access possible,Recruitable world encounters; version-only notes attached to individual monsters,Prima explicitly lists monsters and level range 34-38
+Post-game,Lonely World,Hidden-key world roster,29,28,Tara origin; traded access possible,Recruitable world encounters; version-only notes attached to individual monsters,Prima explicitly lists monsters and level range 40-43
+Post-game,Traveler's World,Hidden-key world roster,30,29,Both,Recruitable world encounters,Prima explicitly lists monsters and level range 45-50
+Post-game,Power Tower,Tower challenge encounters,30-31,29-30,Brawn key origin Cobi,Challenge battles are not ordinary recruitable encounters; keep separate from world recruitment data,Tower floors; monster tables need transcription
+Post-game,Baffle Tower,Tower challenge encounters,31,30,Baffle key origin Tara,Challenge battles are not ordinary recruitable encounters; keep separate from world recruitment data,Tower floors; monster tables need transcription
+Post-game,Soul Tower,Tower challenge encounters,31-32,30-31,Both,Challenge battles are not ordinary recruitable encounters; keep separate from world recruitment data,Tower floors; monster tables need transcription
+Arena,Kid's Club,Story key battle,11,10,Both,Not recruitable; awards Pirate Key,"Keep in Arena encounter dataset, not recruitable dataset"
+Arena,Arena Classes,Standard tournament tiers,34-36,33-35,Both,Not recruitable,Prima explicitly says Arena monsters cannot be recruited
+Arena,Challenge Battle Classes,Challenge tiers B/A/S and related,36-40,35-39,Both,Not recruitable; standard prize Magic Key,Separate tier/roster dataset
+Arena,Free Battle Classes,Post-S Class battles,40-41,39-40,Both,Not recruitable,Separate tier/roster dataset
+Special battle,Terry,Post-game visitor battle,41,40,Both,Not a recruitable encounter roster; unlocks Terry Mode breeding opportunity,Record separately if battle reference data is desired
+Special battle,Milayou,Post-Traveler's World visitor battle,41,40,Both,Special battle; recruitment status not established by this section,Keep separate pending game verification
+Special battle,Warubou,Post-game event,41,40,Both,Special event; not a standard encounter,Recruitment event notes only
