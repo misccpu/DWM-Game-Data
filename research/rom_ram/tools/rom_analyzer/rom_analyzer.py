@@ -161,7 +161,8 @@ def verify_manifest(path: str | Path, manifest_path: str | Path) -> dict[str, An
         "sha256_matches": match.get("sha256", "").lower() == actual["sha256"],
         "crc32_matches": match.get("crc32", "").lower() == actual["crc32"],
     }
-    verified = (checks["size_matches"] and checks["sha1_matches"]\n                and checks["sha256_matches"] and checks["crc32_matches"])
+    verified = (checks["size_matches"] and checks["sha1_matches"]
+                and checks["sha256_matches"] and checks["crc32_matches"])
     return {"matched": verified, "status": "verified" if verified else "manifest_mismatch",
             "game_id": match.get("game_id"), "game_title": match.get("game_title"),
             "region": match.get("region"), "checks": checks,
