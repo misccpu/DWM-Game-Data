@@ -29,10 +29,10 @@ Free Battle,A,3000,random_choice,STRseed,37,prima_guide,One item from the class 
 Free Battle,A,3000,random_choice,TinyMedal,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
 Free Battle,A,3000,random_choice,WorldLeaf,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
 Free Battle,S,5000,random_choice,Accessory*,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
-Free Battle,S,5000,random_choice,DESeed,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,DEFseed,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
 Free Battle,S,5000,random_choice,Friend Staff,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
 Free Battle,S,5000,random_choice,MagicKey,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
-Free Battle,S,5000,random_choice,MeteorB,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,MeteOrb,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
 Free Battle,S,5000,random_choice,Smart Book,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
 Free Battle,S,5000,random_choice,STRseed,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
 Free Battle,S,5000,random_choice,TinyMedal,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
