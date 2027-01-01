@@ -19,6 +19,7 @@ The guide is a secondary reference. It is useful for historical comparison, iden
 | `terry_mode_conversions.csv` | Printed page 44 (PDF page 46) | 43 DWM2 monster names mapped to their DWM1 Terry Mode breeding equivalents | Transcribed and visually reviewed; monster names normalized to canonical repository spellings |
 | `magic_key_rarity_keywords.csv` | Printed page 30 (PDF page 32) | 17 generic Magic Key first-part keywords, ordered from most common to rarest | Transcribed and reviewed |
 | `magic_key_family_keywords.csv` | Printed page 30 (PDF page 32) | 56 generic Magic Key second-part keywords, mapped to one or two monster families | Transcribed and reviewed |
+| `named_magic_keys.csv` | Printed pages 9, 11, 16, 22, 28–31 | Named story and post-game keys, version availability, acquisition, and destination | Transcribed; GreatLog Key recorded from user confirmation because it was not located in the guide's key summary |
 
 The generic Magic Key datasets describe the two-part naming system only. The first keyword controls the rarity of monsters encountered; the second identifies the monster family or family pair. They do not represent individual keys, destinations, or the additional generation parameters encoded by the game.
 
