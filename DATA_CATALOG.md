@@ -29,6 +29,7 @@ This catalog distinguishes canonical game facts from derived project-specific ev
 | `resources/guides/prima_dwm2/magic_key_rarity_keywords.csv` | 17 first-part generic Magic Key keywords ordered by monster rarity | Generic Magic Key name interpretation; guide-derived, not ROM-verified |
 | `resources/guides/prima_dwm2/magic_key_family_keywords.csv` | 56 second-part generic Magic Key keywords mapped to one or two monster families | Generic Magic Key name interpretation; guide-derived, not ROM-verified |
 | `resources/guides/prima_dwm2/named_magic_keys.csv` | Named story and post-game Magic Keys, including version availability, acquisition, and destinations | Named-key reference; guide-derived except explicitly identified user-confirmed information |
+| `resources/guides/prima_dwm2/encounter_source_index.csv` | Prima PDF page index for story, post-game, Arena, and special encounter rosters | Extraction roadmap and source locator; individual encounter records are not yet transcribed |
 
 The original copyrighted Prima PDF is retained locally and excluded from Git. This directory stores factual transcriptions and research notes, not the guide's page images or artwork. See `resources/guides/prima_dwm2/README.md` for source details and planned extraction work.
 
