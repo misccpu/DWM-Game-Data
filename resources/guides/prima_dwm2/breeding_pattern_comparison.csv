@@ -1,12 +1,12 @@
 pedigree,pedigree_id,mate,mate_id,offspring,offspring_id,rule_type,requirement,minimum_level,unknown,source,source_line
-Slime Family,,GiantMoth,190,Babble,7,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
-Zombie Family,,Poisongon,42,Babble,7,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
-Slime Family,,Almiraj,72,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
-Slime Family,,GulpBeast,76,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
-Slime Family,,MadCat,98,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
-Slime Family,,DarkHorn,97,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
-Slime Family,,KingLeo,96,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
-Slime Family,,Trumpeter,95,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+Slime Family,,GiantMoth,,Babble,7,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+Zombie Family,,Poisongon,,Babble,7,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+Slime Family,,Almiraj,,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+Slime Family,,GulpBeast,,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+Slime Family,,MadCat,,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+Slime Family,,DarkHorn,,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+Slime Family,,KingLeo,,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+Slime Family,,Trumpeter,,FangSlime,12,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
 Slime Family,,Material Family,,BoxSlime,8,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
 KingSlime,16,GoldGolem,309,GoldSlime,24,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
 SpotKing,19,GoldGolem,309,GoldSlime,24,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
@@ -14,40 +14,44 @@ MetalKing,23,GoldGolem,309,GoldSlime,24,specific_recipe,,,,Prima Official Strate
 WonderEgg,26,MetalKing,23,GoldSlime,24,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
 Slime Family,,Dragon Family,,DrakSlime,1,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
 GoldSlime,24,DarkMate,310,GranSlime,25,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
-GoldSlime,24,Deathmore,,GranSlime,25,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+GoldSlime,24,GoldSlime,24,GranSlime,25,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
+GoldSlime,24,DeathMore,,GranSlime,25,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
 WonderEgg,26,GoldSlime,24,GranSlime,25,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,46
 MimeSlime,21,Pixy,211,HaloSlime,22,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MimeSlime,21,StubBird,124,HaloSlime,22,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+MimeSlime,21,StubBird,118,HaloSlime,22,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 MimeSlime,21,Zombie Family,,HaloSlime,22,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+Slime,10,Copycat,,HaloSlime,22,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+WonderEgg,26,Bird Family,,HaloSlime,22,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 Metaly,17,Metaly,17,Metabble,18,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+Metaly,17,WonderEgg,26,Metabble,18,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 Slime Family,,Copycat,,Healer,11,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-Slime Family,,MadPlant,141,Healer,11,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 Slime Family,,FunkyBird,128,Healer,11,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+Slime Family,,MadPlant,141,Healer,11,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 Slime Family,,PillowRat,74,Healer,11,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 KingSlime,16,MetalDrak,292,MetalKing,23,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 SpotKing,19,MetalDrak,292,MetalKing,23,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 Metabble,18,Metabble,18,MetalKing,23,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 WonderEgg,26,Metabble,18,MetalKing,23,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-Slime,10,Slime,10,KingSlime,16,specific_recipe,higher than +4,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+Slime,10,Slime,10,KingSlime,16,specific_recipe,offspring higher than +4,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 Slime Family,,??? Family,,KingSlime,16,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 SpotKing,19,BattleRex,61,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,BossTroll,229,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,Centasaur,235,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,DeadNoble,263,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,Divinegon,64,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,Gigantes,234,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,BossTroll,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,Centasaur,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,DeadNoble,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,Divinegon,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,Gigantes,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 SpotKing,19,GreatDrak,56,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,KingLeo,96,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,MadCondor,121,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,Unicorn,92,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,WhipBird,127,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,WhiteKing,264,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotKing,19,ZapBird,125,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,KingLeo,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,MadCondor,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,Unicorn,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,WhipBird,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,WhiteKing,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+SpotKing,19,ZapBird,,KingSlime,16,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
 Slime Family,,MetalDrak,292,Metaly,17,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-Healer,11,1EyeClown,220,Mimeslime,,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
-Healer,11,EvilWand,282,Mimeslime,,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
-Healer,11,TreeBoy,153,Mimeslime,,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
-WonderEgg,26,Devil Family,,Mimeslime,,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
+Healer,11,1EyeClown,,MimeSlime,21,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
+Healer,11,EvilWand,282,MimeSlime,21,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
+Healer,11,TreeBoy,153,MimeSlime,21,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
+WonderEgg,26,Devil Family,,MimeSlime,21,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
 Slime Family,,Skullroo,77,Slabbit,15,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
 Slime Family,,Water Family,,PearlGel,9,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
 Slime Family,,BombCrag,308,RockSlime,13,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,48
@@ -64,33 +68,33 @@ Slime Family,,Devil Family,,SlimeNite,6,family_x_family,,,,Prima Official Strate
 Slime Family,,Beast Family,,SpotSlime,2,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
 Slime Family,,Bug Family,,Snaily,5,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
 Slime Family,,Plant Family,,TreeSlime,4,family_x_family,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
-KingSlime,16,BattleRex,61,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,BossTroll,229,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,DeadNoble,263,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,Gigantes,234,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,Centasaur,235,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,Divinegon,64,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,GreatDrak,56,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,KingLeo,96,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,MadCondor,121,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,Unicorn,92,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,WhipBird,127,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,WhiteKing,264,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-KingSlime,16,ZapBird,125,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,BattleRex,61,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,BossTroll,229,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,DeadNoble,263,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,Gigantes,234,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,Centasaur,235,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,Divinegon,64,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,GreatDrak,56,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,KingLeo,96,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,MadCondor,121,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,Unicorn,92,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,WhipBird,127,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,WhiteKing,264,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-MetalKing,23,ZapBird,125,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
-SpotSlime,2,SpotSlime,2,SpotKing,19,specific_recipe,higher than +4,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,47
+KingSlime,16,BattleRex,61,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,BattleRex,61,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,BossTroll,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,BossTroll,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,Centasaur,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,Centasaur,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,DeadNoble,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,DeadNoble,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,Divinegon,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,Divinegon,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,Gigantes,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,Gigantes,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,GreatDrak,56,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,GreatDrak,56,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,KingLeo,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,KingLeo,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,MadCondor,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,MadCondor,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,Unicorn,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,Unicorn,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,WhipBird,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,WhipBird,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,WhiteKing,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,WhiteKing,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+KingSlime,16,ZapBird,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+MetalKing,23,ZapBird,,SpotKing,19,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
+SpotSlime,2,SpotSlime,2,SpotKing,19,specific_recipe,offspring higher than +4,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
 Slime,10,Mommonja,83,TropicGel,20,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
 Slime,10,PillowRat,74,TropicGel,20,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
 TreeSlime,4,Beast Family,,TropicGel,20,specific_recipe,,,,Prima Official Strategy Guide: Dragon Warrior Monsters 2,49
