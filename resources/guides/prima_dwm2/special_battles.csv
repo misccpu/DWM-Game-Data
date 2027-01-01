@@ -3,6 +3,9 @@ OASIS_BEAVERN,Beavern,story_boss,Oasis World,Defeat Beavern in the Canal,Both,1,
 OASIS_CURSELAMP,CurseLamp,story_boss,Oasis World,Defeat CurseLamp at the thieves' hideout,Both,1,CurseLamp,,250,8,Upper,9,partial,prima_guide
 PIRATE_HOODSQUID,HoodSquid,story_boss,Pirate World,Defeat HoodSquid in West Cape Cave,Both,1,HoodSquid,12,350,100,"BiAttack; LureDance",11,complete_stats,prima_guide
 PIRATE_CAPTDEAD,CaptDead,story_boss,Pirate Ship,Defeat the Pirate Captain's spirit aboard the Pirate Ship,Both,1,CaptDead,13,500,105,"AquaCut; CallHelp; SquallHit",12,partial_party,prima_guide
+PIRATE_CAPTDEAD,CaptDead,story_boss,Pirate Ship,Defeat the Pirate Captain's spirit aboard the Pirate Ship,Both,2,BoneSlave,,,,,12,partial_party,prima_guide
+PIRATE_CAPTDEAD,CaptDead,story_boss,Pirate Ship,Defeat the Pirate Captain's spirit aboard the Pirate Ship,Both,3,BoneSlave,,,,,12,partial_party,prima_guide
+PIRATE_KINGSQUID,KingSquid,optional_story_boss,Pirate World,After completing the Ice World and gaining flight, defeat KingSquid in the waters east of the Volcano Cave and Lighthouse,Both,1,KingSquid,,,,,14,stats_to_verify,prima_guide
 ICE_BOMBCRAG,BombCrag,story_boss,Ice World,Defeat BombCrag in the Border Mine,Both,1,BombCrag,18,650,10,"ChargeUp; RockThrow",17,complete_stats,prima_guide
 ICE_AGDEVIL,AgDevil,story_boss,Ice World,Defeat the AgDevil masquerading as the King of Norden,Both,1,AgDevil,18,550,50,"Firebane; SleepAir; WarCry",17,complete_stats,prima_guide
 ICE_PUPPETOR,Puppetor,story_boss,Ice World,Defeat Puppetor in Lady Yuna's room,Both,1,Puppetor,22,440,82,"BiAttack; LureDance; OddDance; PaniDance",18,complete_stats,prima_guide
