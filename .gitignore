@@ -241,3 +241,7 @@ __marimo__/
 /private_data/
 /research/rom_ram/ram_research/captures/*
 !/research/rom_ram/ram_research/captures/README.md
+
+# Copyrighted strategy guides: retain locally, do not commit
+/resources/guides/prima_dwm2/*.pdf
+/resources/guides/prima_dwm2/*.PDF
