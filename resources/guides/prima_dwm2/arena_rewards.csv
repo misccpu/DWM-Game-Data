@@ -4,13 +4,35 @@ Challenge Battle,C,100,guaranteed,Magic Key,33,prima_guide,Standard class-clear 
 Challenge Battle,B,500,guaranteed,Magic Key,34,prima_guide,Standard class-clear reward
 Challenge Battle,A,1000,guaranteed,Magic Key,34,prima_guide,Standard class-clear reward
 Challenge Battle,S,5000,unlock,Free Battle Mode,35,prima_guide,Advancement rather than a Magic Key
-Free Battle,C,1000,random_choice,NOT_TRANSCRIBED,36,prima_guide,Prize list requires a dedicated visual transcription
-Free Battle,B,2000,random_choice,AGLseed,36,prima_guide,One item from the listed prize pool
-Free Battle,B,2000,random_choice,BeNice Book,36,prima_guide,One item from the listed prize pool
-Free Battle,B,2000,random_choice,Comedy Book,36,prima_guide,One item from the listed prize pool
-Free Battle,B,2000,random_choice,LoveWater,36,prima_guide,One item from the listed prize pool
-Free Battle,B,2000,random_choice,Magic Key,36,prima_guide,One item from the listed prize pool
-Free Battle,B,2000,random_choice,Quest Book,36,prima_guide,One item from the listed prize pool
-Free Battle,B,2000,random_choice,SteelFang,36,prima_guide,One item from the listed prize pool
-Free Battle,A,3000,random_choice,NOT_TRANSCRIBED,37,prima_guide,Prize list requires a dedicated visual transcription
-Free Battle,S,5000,random_choice,NOT_TRANSCRIBED,38,prima_guide,Prize list requires a dedicated visual transcription
+Free Battle,C,1000,random_choice,D-Scale,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,C,1000,random_choice,ElfWater,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,C,1000,random_choice,Herb,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,C,1000,random_choice,SageRock,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,C,1000,random_choice,Sirloin,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,C,1000,random_choice,StoneFang,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,C,1000,random_choice,Wind Staff,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,C,1000,random_choice,WorldLeaf,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,B,2000,random_choice,AGLseed,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,B,2000,random_choice,BeNice Book,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,B,2000,random_choice,Comedy Book,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,B,2000,random_choice,INTseed,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,B,2000,random_choice,LoveWater,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,B,2000,random_choice,Magic Key,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,B,2000,random_choice,Quest Book,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,B,2000,random_choice,SteelFang,36,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,A,3000,random_choice,Accessory*,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,A,3000,random_choice,LifeAcorn,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,A,3000,random_choice,Magic Key,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,A,3000,random_choice,MysticNut,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,A,3000,random_choice,Smart Book,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,A,3000,random_choice,STReseed,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,A,3000,random_choice,TinyMedal,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,A,3000,random_choice,WorldLeaf,37,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,Accessory*,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,DESeed,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,Friend Staff,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,Magic Key,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,MeteorB,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,Smart Book,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,STRseed,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
+Free Battle,S,5000,random_choice,TinyMedal,38,prima_guide,One item from the class prize pool; a winner chooses one of two chests
