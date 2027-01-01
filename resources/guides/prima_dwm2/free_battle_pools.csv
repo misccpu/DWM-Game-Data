@@ -1,43 +1,118 @@
 battle_class,monster_name_printed,version_scope,printed_page,source_status,notes
-C,Angleron,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Aquawalk,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,ArcDemon,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,BeastMan,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,CaptDead,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Centasaur,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Clawster,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,CurseLamp,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,DarkEye,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,DragonKid,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Drill,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,DuckKite,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Eggplaton,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Eyeder,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Facer,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,FaceTree,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Gamanian,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Garudian,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,GateGuard,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,GiantSlug,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-C,Golem,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Golem,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Gophecada,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Lionex,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Lipsy,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,MadPecker,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,MadPlant,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,MerTiger,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,MultiEyes,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Roboster,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,RogueWave,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,RotRaven,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,SaberMan,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Saccer,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Shadow,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,SkyDragon,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,SpotKing,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Tonguella,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Voodoll,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,WhaleMage,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,WingTree,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
-B,Wyvern,color_pending,36,prima_guide_transcribed,Blue/red card-color version assignment not yet coded
+C,Angleron,Both,36,prima_guide_transcribed,
+C,Aquawalk,Both,36,prima_guide_transcribed,
+C,ArcDemon,Both,36,prima_guide_transcribed,
+C,BeastMan,Both,36,prima_guide_transcribed,
+C,CaptDead,Both,36,prima_guide_transcribed,
+C,Centasaur,Both,36,prima_guide_transcribed,
+C,Clawster,Both,36,prima_guide_transcribed,
+C,CurseLamp,Both,36,prima_guide_transcribed,
+C,DragonKid,Cobi,36,prima_guide_transcribed,
+C,Drill,Tara,36,prima_guide_transcribed,
+C,DuckKite,Both,36,prima_guide_transcribed,
+C,Eggplaton,Tara,36,prima_guide_transcribed,
+C,Eyeder,Both,36,prima_guide_transcribed,
+C,Facer,Both,36,prima_guide_transcribed,
+C,FaceTree,Both,36,prima_guide_transcribed,
+C,Gamanian,Both,36,prima_guide_transcribed,
+C,Garudian,Both,36,prima_guide_transcribed,
+C,GateGuard,Both,36,prima_guide_transcribed,
+C,GiantSlug,Both,36,prima_guide_transcribed,
+C,Golem,Both,36,prima_guide_transcribed,
+B,Golem,Both,36,prima_guide_transcribed,
+B,Gophecada,Both,36,prima_guide_transcribed,
+B,Lionex,Both,36,prima_guide_transcribed,
+B,Lipsy,Both,36,prima_guide_transcribed,
+B,MadPecker,Both,36,prima_guide_transcribed,
+B,MadPlant,Both,36,prima_guide_transcribed,
+B,MerTiger,Both,36,prima_guide_transcribed,
+B,MultiEyes,Both,36,prima_guide_transcribed,
+B,Roboster,Cobi,36,prima_guide_transcribed,
+B,RogueWave,Both,36,prima_guide_transcribed,
+B,RotRaven,Both,36,prima_guide_transcribed,
+B,SaberMan,Tara,36,prima_guide_transcribed,
+B,Saccer,Both,36,prima_guide_transcribed,
+B,Shadow,Cobi,36,prima_guide_transcribed,
+B,SkyDragon,Both,36,prima_guide_transcribed,
+B,SpotKing,Both,36,prima_guide_transcribed,
+B,Tonguella,Both,36,prima_guide_transcribed,
+B,Voodoll,Both,36,prima_guide_transcribed,
+B,WhaleMage,Both,36,prima_guide_transcribed,
+B,WingTree,Both,36,prima_guide_transcribed,
+B,Wyvern,Both,36,prima_guide_transcribed,
+A,AkuBar,Both,37,prima_guide_transcribed,
+A,Aquadon,Both,37,prima_guide_transcribed,
+A,Aquarella,Both,37,prima_guide_transcribed,
+A,AxeShark,Both,37,prima_guide_transcribed,
+A,BattleRex,Both,37,prima_guide_transcribed,
+A,BoxSlime,Both,37,prima_guide_transcribed,
+A,CloudKing,Both,37,prima_guide_transcribed,
+A,Coatol,Both,37,prima_guide_transcribed,
+A,DarkHorn,Both,37,prima_guide_transcribed,
+A,Digster,Both,37,prima_guide_transcribed,
+A,Divinegon,Both,37,prima_guide_transcribed,
+A,Durran,Both,37,prima_guide_transcribed,
+A,FishRider,Both,37,prima_guide_transcribed,
+A,Gigantes,Both,37,prima_guide_transcribed,
+A,Ghostree,Both,37,prima_guide_transcribed,
+A,GoldGolem,Both,37,prima_guide_transcribed,
+A,GoldSlime,Both,37,prima_guide_transcribed,
+A,Grakos,Both,37,prima_guide_transcribed,
+A,GreatDrak,Both,37,prima_guide_transcribed,
+A,Grendal,Both,37,prima_guide_transcribed,
+A,Jamirus,Both,37,prima_guide_transcribed,
+A,KingLeo,Both,37,prima_guide_transcribed,
+A,KingSlime,Both,37,prima_guide_transcribed,
+A,KingSquid,Both,37,prima_guide_transcribed,
+A,LampGenie,Both,37,prima_guide_transcribed,
+A,Laramun,Both,37,prima_guide_transcribed,
+A,ManEater,Both,37,prima_guide_transcribed,
+A,MetalKing,Both,37,prima_guide_transcribed,
+A,Niterich,Tara,37,prima_guide_transcribed,
+A,Orochi,Both,37,prima_guide_transcribed,
+A,RainHawk,Tara,37,prima_guide_transcribed,
+A,Rosevine,Both,37,prima_guide_transcribed,
+A,Serpentia,Both,37,prima_guide_transcribed,
+A,Servant,Both,37,prima_guide_transcribed,
+A,Shantak,Both,37,prima_guide_transcribed,
+A,Skeleton,Both,37,prima_guide_transcribed,
+A,Skullpent,Both,37,prima_guide_transcribed,
+A,Skullrider,Both,37,prima_guide_transcribed,
+A,SlimeBorg,Both,37,prima_guide_transcribed,
+A,Snapper,Both,37,prima_guide_transcribed,
+A,StoneMan,Both,37,prima_guide_transcribed,
+A,WhipBird,Both,37,prima_guide_transcribed,
+A,WhiteKing,Both,37,prima_guide_transcribed,
+S,Blizzardy,Both,38,prima_guide_transcribed,
+S,BombCrag,Both,38,prima_guide_transcribed,
+S,CaptDead,Both,38,prima_guide_transcribed,
+S,DarkHorn,Both,38,prima_guide_transcribed,
+S,Devipine,Both,38,prima_guide_transcribed,
+S,FoxFire,Both,38,prima_guide_transcribed,
+S,KiteHawk,Both,38,prima_guide_transcribed,
+S,LaveMan,Both,38,prima_guide_transcribed,
+S,MadDragon,Both,38,prima_guide_transcribed,
+S,MadHornet,Both,38,prima_guide_transcribed,
+S,MadKnight,Both,38,prima_guide_transcribed,
+S,MetalDrak,Both,38,prima_guide_transcribed,
+S,MimeSlime,Both,38,prima_guide_transcribed,
+S,NiteWhip,Both,38,prima_guide_transcribed,
+S,Orochi,Both,38,prima_guide_transcribed,
+S,Phoenix,Both,38,prima_guide_transcribed,
+S,RockSlime,Both,38,prima_guide_transcribed,
+S,RushFish,Both,38,prima_guide_transcribed,
+S,Serpentia,Both,38,prima_guide_transcribed,
+S,Servant,Both,38,prima_guide_transcribed,
+S,Shantak,Both,38,prima_guide_transcribed,
+S,Skullgon,Both,38,prima_guide_transcribed,
+S,SlimeBorg,Both,38,prima_guide_transcribed,
+S,Snapper,Both,38,prima_guide_transcribed,
+S,SpotKing,Both,38,prima_guide_transcribed,
+S,StagBug,Both,38,prima_guide_transcribed,
+S,StoneMan,Both,38,prima_guide_transcribed,
+S,SuperTen,Both,38,prima_guide_transcribed,
+S,TailEater,Both,38,prima_guide_transcribed,
+S,Unicorn,Both,38,prima_guide_transcribed,
+S,WhaleMage,Both,38,prima_guide_transcribed,
+S,WingSnake,Both,38,prima_guide_transcribed,
+S,Wyvern,Both,38,prima_guide_transcribed,
