@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# DWM ROM/RAM research: keep copyrighted ROMs and local/private data out of Git
+*.gb
+*.gbc
+*.gba
+
+# Cartridge saves, battery RAM, RTC data, and emulator save states
+*.sav
+*.srm
+*.rtc
+*.state
+*.state*
+*.ss*
+
+# Local-only research material and credentials
+/local_data/
+/private_data/
+/research/rom_ram/ram_research/captures/*
+!/research/rom_ram/ram_research/captures/README.md
