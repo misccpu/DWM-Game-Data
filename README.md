@@ -21,7 +21,8 @@ This repository serves as the shared data foundation for projects across the DWM
 - `games/dwm2/` — factual DWM2 datasets shared by Cobi's Journey and Tara's Adventure unless a verified difference requires explicit representation.
 - `shared/` — game-independent reference tables.
 - `derived/bot_evaluation/` — project-derived evaluation metrics and rankings used to compare monsters for bot planning. These are not canonical game mechanics.
-- `research/compendium/` — challenge- and guide-specific research, including DWM1 Foreign Master encounter records.
+- `research/` — research inputs, source provenance, ROM/RAM investigations, memory-map evidence, and challenge-specific research.
+- `games/dwm1/memory_maps/` — DWM1 memory layouts and structured field registries, with evidence status documented alongside them.
 
 See [DATA_CATALOG.md](DATA_CATALOG.md) for the dataset inventory, intended consumers, and interpretation notes.
 
@@ -38,6 +39,10 @@ Not every dataset is intended for every application.
 - Foreign Master encounter records under `research/compendium/` are not part of the normal bot data interface. Bot integrations should use an explicit dataset allowlist and must not ingest those records by default.
 
 **Important:** Directory placement is organizational, not an access-control mechanism. Anyone or any application with repository-wide read access can technically read every file. If encounter data must be inaccessible to a bot, it must be kept in a separate repository or other separately permissioned store.
+
+## Research and ROM/RAM materials
+
+All DWM1/DWM2 game research is maintained in this repository so there is one place to find datasets, source material, memory maps, experiments, and supporting tools. Start at [the research index](research/README.md). ROM/RAM investigations are organized under `research/rom_ram/`; original external source transcripts are under `research/sources/`. The ROM identity manifest contains filenames and checksums only. ROM binaries, save files, emulator states, private captures, credentials, and other local-only material must remain outside the repository.
 
 ## Research integrity
 

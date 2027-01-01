@@ -36,6 +36,18 @@ These files contain calculations, comparative measures, or project-defined ranki
 
 These metrics reflect the project's chosen evaluation methodology. In particular, breeding tiers are artificial rankings derived from recipe analysis, not an in-game stat or official game classification.
 
+## Memory maps and technical research
+
+| Path | Contents | Intended use |
+| --- | --- | --- |
+| `games/dwm1/memory_maps/monster_farm.md` | Provisional DWM1 monster-record layout, source reconciliation, and validation notes | RAM integration research; not yet fully live-RAM verified |
+| `games/dwm1/memory_maps/monster_farm_fields.csv` | Structured DWM1 monster-record field registry | Memory decoding and application integration |
+| `games/dwm1/memory_maps/vault_inventory_slots.csv` | Provisional registry of 40 DWM1 vault item slots | Vault inspection research; slot semantics still require validation |
+| `research/sources/dwm1/` | Original externally published GameShark source transcripts | Provenance and research leads |
+| `research/rom_ram/` | ROM/RAM research documentation, address registries, cheat-code research, ROM analyzer, and research scaffolding | Technical investigation and evidence tracking |
+
+The memory-map files preserve source-reported and pattern-derived information. Their presence here does not imply that every field has been independently verified against live RAM. See each file's evidence notes before using it as a confirmed interface.
+
 ## Challenge-specific research
 
 | Path | Contents | Intended use |
