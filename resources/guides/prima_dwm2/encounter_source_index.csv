@@ -1,5 +1,5 @@
 section,world_or_encounter,encounter_group,pdf_page,printed_page,version_scope,recruitment_treatment,notes
-Story,Oasis World,Main world encounter roster,10,9,Both,Recruitable general world encounters; verify named boss exclusions separately,Prima lists monster roster and HP/MP
+Story,Oasis World,Main world encounter roster,9,7,Both,Recruitable general world encounters; verify named boss exclusions separately,Prima lists monster roster and HP/MP
 Story,Pirate World,Main world encounter roster,11-13,10-12,Both,Recruitable general world encounters; verify named boss exclusions separately,Prima lists monster roster and HP/MP
 Story,Pirate Ship,Dungeon encounter roster,14,13,Both,Recruitable general world encounters; boss/sub-boss encounters excluded,Prima lists monster roster and HP/MP
 Story,Lighthouse,Dungeon encounter roster,14-15,13-14,Both,Recruitable general world encounters; boss/sub-boss encounters excluded,Prima lists monster roster and HP/MP
@@ -25,3 +25,9 @@ Arena,Free Battle Classes,Post-S Class battles,40-41,39-40,Both,Not recruitable,
 Special battle,Terry,Post-game visitor battle,41,40,Both,Not a recruitable encounter roster; unlocks Terry Mode breeding opportunity,Record separately if battle reference data is desired
 Special battle,Milayou,Post-Traveler's World visitor battle,41,40,Both,Special battle; recruitment status not established by this section,Keep separate pending game verification
 Special battle,Warubou,Post-game event,41,40,Both,Special event; not a standard encounter,Recruitment event notes only
+
+Special battle,Story bosses,Scripted story boss battles,10-28,8-26,Both,Not ordinary recruitable encounters; separate from world encounter roster,See special_battles.csv for boss records and available battle stats
+Special battle,Darck's Henchman,Version-specific scripted team battle,28,26,Cobi and Tara have different enemy teams,Not an ordinary recruitable encounter; separate from world encounter roster,See special_battles.csv; team composition differs by game version
+Special battle,Prince Kameha,Post-game named character battles,29-30,27-28,Both,Named character battle; monster roster not supplied in this guide section,See special_battles.csv; key unlock milestones differ by monster collection threshold
+Special battle,Terry,Post-game named character battle,41,39,Both,Named character battle; roster not supplied in this guide section,See special_battles.csv
+Special battle,Milayou,Post-game named character battle,41,39,Both,Named character battle; roster not supplied in this guide section,See special_battles.csv
