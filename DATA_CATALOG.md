@@ -21,6 +21,14 @@ This catalog distinguishes canonical game facts from derived project-specific ev
 | `games/dwm2/breeding_recipes.csv` | DWM2 breeding recipe records | General game-data consumers |
 | `shared/personalities.csv` | Shared personality names and coded attributes | General consumers; applicability should be validated per game |
 
+## Secondary reference transcriptions
+
+| Path | Contents | Intended use |
+| --- | --- | --- |
+| `resources/guides/prima_dwm2/terry_mode_conversions.csv` | Prima guide's DWM2-to-DWM1 Terry Mode breeding-equivalent conversion chart, transcribed from printed page 44 (PDF page 46) | Cross-game breeding research; guide-derived, not yet independently ROM-verified |
+
+The original copyrighted Prima PDF is retained locally and excluded from Git. This directory stores factual transcriptions and research notes, not the guide's page images or artwork. See `resources/guides/prima_dwm2/README.md` for source details and planned extraction work.
+
 ## Derived bot-evaluation data
 
 These files contain calculations, comparative measures, or project-defined rankings. They are not direct descriptions of game mechanics and should be treated as replaceable derived outputs.
