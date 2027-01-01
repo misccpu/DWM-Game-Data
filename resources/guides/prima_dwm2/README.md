@@ -20,6 +20,8 @@ The guide is a secondary reference. It is useful for historical comparison, iden
 | `magic_key_rarity_keywords.csv` | Printed page 30 (PDF page 32) | 17 generic Magic Key first-part keywords, ordered from most common to rarest | Transcribed and reviewed |
 | `magic_key_family_keywords.csv` | Printed page 30 (PDF page 32) | 56 generic Magic Key second-part keywords, mapped to one or two monster families | Transcribed and reviewed |
 | `named_magic_keys.csv` | Printed pages 9, 11, 16, 22, 28–31 | Named story and post-game keys, version availability, acquisition, and destination | Transcribed; GreatLog Key recorded from user confirmation because it was not located in the guide's key summary |
+| `encounter_source_index.csv` | PDF pages 10–41 (printed pages 8–39) | Page-by-page index of story, post-game, Arena, and special encounter roster sections, with recruitment treatment | Source index; individual rosters not yet transcribed |
+
 
 The generic Magic Key datasets describe the two-part naming system only. The first keyword controls the rarity of monsters encountered; the second identifies the monster family or family pair. They do not represent individual keys, destinations, or the additional generation parameters encoded by the game.
 
@@ -37,6 +39,13 @@ For the rarity table, `common_to_rare_rank` is 1 for the most common keyword and
 8. Breeding Patterns tables.
 9. Skills and Spells reference tables.
 10. Items Galore and remaining mechanics notes.
+
+## Encounter extraction rules
+
+- Record ordinary encounters in story and Magic Key worlds as recruitable by default, while checking explicit exceptions such as bosses and ??? Family encounters.
+- Arena battles and Challenge Battle classes are never mixed into recruitable-monster encounter data; they receive separate encounter tables.
+- Preserve version labels at the individual monster/encounter level where the guide marks Cobi-only or Tara-only appearances.
+- The encounter source index records where each roster appears before detailed monster records are transcribed.
 
 ## Source and verification policy
 
