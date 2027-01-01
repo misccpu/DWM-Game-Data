@@ -4,7 +4,7 @@ This directory preserves visual reference screenshots for Dragon Warrior Monster
 
 ## DWM1 — RSlickback's in-game monster reference
 
-The DWM1 screenshots in `dwm1_rslickback/` were collected from **RSlickback's Dragon Warrior Monsters guide** on GameFAQs:
+The DWM1 screenshots in `dwm1_library/` were collected from **RSlickback's Dragon Warrior Monsters guide** on GameFAQs:
 
 https://gamefaqs.gamespot.com/gbc/197155-dragon-warrior-monsters/faqs/82934
 
@@ -18,6 +18,6 @@ This permission applies to use of the screenshots; it does not transfer ownershi
 
 The DWM2 screenshots in `dwm2_library/` are in-game Library captures used as visual references for monster and skill-name transcription. The Library monster and skill information is complete in this collection; some breeding-suggestion text remains unresolved in the source captures.
 
-## Use and transcription
+## Organization and use
 
-Preserve the original images, filenames, and family subdirectories. Transcriptions derived from these screenshots should retain the exact printed spelling and capitalization, and should be reviewed before canonical datasets are changed.
+Both games use the same folder convention: one directory per game, with lowercase monster-family subdirectories beneath it. Original images are preserved as captured. Transcriptions derived from these screenshots should retain the exact printed spelling and capitalization, and should be reviewed before canonical datasets are changed.
