@@ -1,8 +1,6 @@
 # Cross-Dataset Integrity Validation
 
-Phase 2B supplements the CSV/JSON Schema checks in Phase 2A. Phase 2A verifies
-that each file is structurally valid; this layer checks selected relationships
-between files within each game.
+Phase 2B supplements the CSV/JSON Schema checks in Phase 2A. Phase 2A verifies that each file is structurally valid; this layer checks selected relationships between files within each game.
 
 Run all checks:
 
@@ -19,34 +17,18 @@ python scripts/validate_integrity.py --game dwm2
 
 ## Checks
 
-- Monster IDs are unique within each game's monster dataset. DWM1 and DWM2
-  have independent ID spaces.
+- Monster IDs are unique within each game's monster dataset. DWM1 and DWM2 have independent ID spaces.
 - Skill names are unique within each game's skill dataset.
-- Both endpoints of every skill-upgrade relationship exist in that game's
-  skill dataset.
-- Combo skills and all populated combo prerequisites exist in that game's
-  skill dataset.
-- Every populated breeding pedigree/mate ID and every offspring ID refers to
-  a monster in the same game's monster dataset.
+- Both endpoints of every skill-upgrade relationship exist in that game's skill dataset.
+- Combo skills and all populated combo prerequisites exist in that game's skill dataset.
+- Every populated breeding pedigree/mate ID and every offspring ID refers to a monster in the same game's monster dataset.
 
 ## Warnings and intentional limits
 
-- Monster starting-skill references are reported as warnings, not errors.
-  DWM2 starting-skill references are known to be incompletely normalized, so
-  treating every unresolved name as a hard failure would misrepresent the
-  current source data.
-- Resistance-to-skill mappings are not checked against the skill-acquisition
-  table. The resistance dataset explicitly includes staff abilities and other
-  names that are not necessarily learnable skill records.
-- Blank pedigree/mate IDs are valid: those fields can identify a family or
-  special category by name instead of a specific monster.
-- This validator checks IDs, not name-to-ID agreement in breeding records.
-  That comparison needs further source-aware review before it can be treated
-  as authoritative.
-- A passing result means the relationships covered here are internally
-  consistent; it does not establish that the underlying game research is
-  complete or independently verified.
+- Monster starting-skill references are reported as warnings, not errors. The monster starting-skill fields have been reconciled against the in-game Library screenshots, but their printed names are not guaranteed to match the separate skill-acquisition table's naming exactly. The warning identifies those cross-table differences; it does not mean the Library transcription remains unreviewed.
+- Resistance-to-skill mappings are not checked against the skill-acquisition table. The resistance dataset explicitly includes staff abilities and other names that are not necessarily learnable skill records.
+- Blank pedigree/mate IDs are valid: those fields can identify a family or special category by name instead of a specific monster.
+- This validator checks IDs, not name-to-ID agreement in breeding records. That comparison needs further source-aware review before it can be treated as authoritative.
+- A passing result means the relationships covered here are internally consistent; it does not establish that the underlying game research is complete or independently verified.
 
-Phase 2B is deliberately conservative: known incomplete or ambiguous data is
-surfaced without silently inventing values or blocking validation on
-relationships that the repository currently documents as unresolved.
+The validator is deliberately conservative: known incomplete or ambiguous data is surfaced without silently inventing values or blocking validation on relationships that the repository currently documents as unresolved.
