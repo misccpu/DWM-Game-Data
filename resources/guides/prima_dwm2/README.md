@@ -16,7 +16,7 @@ The guide is a secondary reference. It is useful for historical comparison, iden
 
 | File | Source | Contents | Status |
 | --- | --- | --- | --- |
-| `terry_mode_conversions.csv` | Printed page 44 (PDF page 46) | DWM2 monster name to DWM1 breeding-equivalent conversion chart | Transcribed; spelling preserved as printed |
+| `terry_mode_conversions.csv` | Printed page 44 (PDF page 46) | 43 DWM2 monster names mapped to their DWM1 Terry Mode breeding equivalents | Transcribed and visually reviewed; spelling preserved exactly as printed |
 
 ## Planned extraction order
 
