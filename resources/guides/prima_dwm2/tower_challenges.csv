@@ -1,0 +1,11 @@
+tower,key_name,version_of_origin,floor_order,floor_theme,guide_description,printed_page,roster_status,source_status
+Power Tower,Brawn Key,Cobi,,"Whirlwind","Six-floor tower; attack-spell challenge. Guide names Whirlwind, CleanWater, Blizzard, Thunder, and Fire themes but does not enumerate all floor teams in a roster table.",29,theme_only,prima_guide
+Power Tower,Brawn Key,Cobi,,"CleanWater","Six-floor tower; attack-spell challenge.",29,theme_only,prima_guide
+Power Tower,Brawn Key,Cobi,,"Blizzard","Six-floor tower; attack-spell challenge.",29,theme_only,prima_guide
+Power Tower,Brawn Key,Cobi,,"Thunder","Six-floor tower; attack-spell challenge.",29,theme_only,prima_guide
+Power Tower,Brawn Key,Cobi,,"Fire","Six-floor tower; attack-spell challenge.",29,theme_only,prima_guide
+Baffle Tower,Baffle Key,Tara,,"Silence","Six-floor tower; support-spell challenge. Guide names Silence, Confusion, Fatigue, and Looting themes; the final floor includes damaging conditions such as Poison or Curse.",30,theme_only,prima_guide
+Baffle Tower,Baffle Key,Tara,,"Confusion","Six-floor tower; support-spell challenge.",30,theme_only,prima_guide
+Baffle Tower,Baffle Key,Tara,,"Fatigue","Six-floor tower; support-spell challenge.",30,theme_only,prima_guide
+Baffle Tower,Baffle Key,Tara,,"Looting","Six-floor tower; support-spell challenge.",30,theme_only,prima_guide
+Soul Tower,Soul Key,Both,,,,30-31,"Tower is described as the final challenge; named chambers include Life, Pain, Healing, and Chaos. No complete floor-by-floor enemy roster is printed in the guide section.",theme_only,prima_guide
