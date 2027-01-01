@@ -21,6 +21,9 @@ The guide is a secondary reference. It is useful for historical comparison, iden
 | `magic_key_family_keywords.csv` | Printed page 30 (PDF page 32) | 56 generic Magic Key second-part keywords, mapped to one or two monster families | Transcribed and reviewed |
 | `named_magic_keys.csv` | Printed pages 9, 11, 16, 22, 28–31 | Named story and post-game keys, version availability, acquisition, and destination | Transcribed; GreatLog Key recorded from user confirmation because it was not located in the guide's key summary |
 | `encounter_source_index.csv` | PDF pages 9–41 (printed pages 7–39) | Page-by-page index of story, post-game, Arena, tower, and special encounter roster sections, with recruitment treatment | Updated to separate encounter categories and correct Oasis page references |
+| `world_encounters.csv` | Printed pages 7–29 | Combined ordinary and post-game world encounter listings, preserving area and Cobi/Tara labels | Initial roster transcription committed; guide HP/MP fields and several unclear names still need verification/completion |
+| `tower_challenges.csv` | Printed pages 29–31 | Power, Baffle, and Soul Tower themes and challenge metadata | Theme transcription committed; no full floor-by-floor enemy rosters are provided in the guide's overview |
+| `arena_battles.csv` | Printed pages 32–39 | Kid's Club and Challenge Battle round rosters, separated by version | Initial roster transcription committed; remaining rounds/classes and numeric stats still need transcription and review |
 | `special_battles.csv` | PDF pages 10–30, 41 (printed pages 8–28, 39) | Scripted story bosses and named post-game character battles; version-specific henchman teams; available levels, HP, MP, and skills | Initial transcription committed; incomplete/uncertain rosters and missing stats explicitly marked for follow-up |
 
 
@@ -44,9 +47,13 @@ For the rarity table, `common_to_rare_rank` is 1 for the most common keyword and
 ## Encounter extraction rules
 
 - Record ordinary encounters in story and Magic Key worlds as recruitable by default, while checking explicit exceptions such as bosses and ??? Family encounters.
-- Ordinary story-world and post-game Hidden Key world encounters are combined in one recruitable encounter dataset; preserve the world and area fields so their source locations remain distinct.\n- Arena battles and Challenge Battle classes are never mixed into recruitable-monster encounter data; they receive separate encounter tables.\n- Tower challenge battles receive their own dataset, separate from both ordinary encounters and Arena classes.\n- Scripted story bosses and named character battles (including Prince Kameha, Terry, and Milayou where documented) belong in `special_battles.csv`. Preserve team composition and enemy order when the guide supplies them. Bosses are not treated as ordinary recruitable encounters even when the guide says a defeated boss may offer to join.
+- Ordinary story-world and post-game Hidden Key world encounters are combined in `world_encounters.csv`; preserve the world and area fields so their source locations remain distinct. Guide HP/MP values should be captured where legible, and any missing values must remain blank rather than be inferred.\n- Arena battles and Challenge Battle classes are never mixed into recruitable-monster encounter data; they receive separate encounter tables.\n- Tower challenge battles receive their own dataset, separate from both ordinary encounters and Arena classes.\n- Scripted story bosses and named character battles (including Prince Kameha, Terry, and Milayou where documented) belong in `special_battles.csv`. Preserve team composition and enemy order when the guide supplies them. Bosses are not treated as ordinary recruitable encounters even when the guide says a defeated boss may offer to join.
 - Preserve version labels at the individual monster/encounter level where the guide marks Cobi-only or Tara-only appearances.
 - The encounter source index records where each roster appears before detailed monster records are transcribed.
+
+## Dataset status and limitations
+
+The encounter CSVs are staged transcriptions, not ROM-verified canonical data. `world_encounters.csv` currently captures the roster names and version labels across the indexed story and Hidden Key worlds; numeric HP/MP fields still require a systematic pass against the page images. `arena_battles.csv` is an initial roster transcription, not yet the complete set of all classes, rounds, and both version variants. `tower_challenges.csv` records the themes the guide explicitly names; the guide overview does not supply a full floor-by-floor enemy roster. `special_battles.csv` preserves scripted encounters and marks incomplete enemy rosters/stat blocks for follow-up. Do not interpret a blank field as zero or as evidence that a monster is absent from a version.
 
 ## Source and verification policy
 
