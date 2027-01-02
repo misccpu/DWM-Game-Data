@@ -17,7 +17,7 @@ This catalog distinguishes canonical game facts from derived project-specific ev
 | `games/shared/monster_forms.csv` | Game-specific mapping of every monster ID to a canonical name, stable form name, and form sequence | Screenshot naming, form-level references, and cross-dataset integrity checks |
 | `games/dwm2/skills.csv` | DWM2 skill acquisition requirements | General game-data consumers |
 | `games/dwm2/resistances.csv` | DWM2 resistance identifiers and associated skills | General game-data consumers |
-| `games/dwm2/upgrades.csv` | Currently confirmed DWM2 skill-upgrade relationships | General game-data consumers; known incomplete coverage |
+| `games/dwm2/upgrades.csv` | Complete DWM2 skill-upgrade relationships, including shared DWM1 upgrades and the DWM2-specific MPass chain | General game-data consumers |
 | `games/dwm2/combo_recipes.csv` | DWM2 combo-skill prerequisites | General game-data consumers |
 | `games/dwm2/breeding_recipes.csv` | DWM2 breeding recipe records | General game-data consumers |
 | `shared/personalities.csv` | Shared personality names and coded attributes | General consumers; applicability should be validated per game |
