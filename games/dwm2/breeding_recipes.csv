@@ -191,7 +191,7 @@ DragonFamily,,Centasaur,235,GreatDrak,56,family_or_special,,,,mitchhymel/dwm2l:d
 DragonKid,36,DragonKid,36,GreatDrak,56,specific_monster,PlusFive,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),191
 Dragon,45,Dragon,45,GreatDrak,56,specific_monster,PlusFive,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),192
 DragonFamily,,BigRoost,117,Crestpent,57,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),193
-Crestpent,57,Crestpent,57,WindSnake,58,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),194
+Crestpent,57,Crestpent,57,WingSnake,58,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),194
 Pteranod,38,DarkHorn,97,Coatol,59,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),195
 Pteranod,38,MadKnight,232,Coatol,59,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),196
 Pteranod,38,Copycat,269,Coatol,59,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),197
@@ -411,8 +411,8 @@ ArrowDog,87,Dracky,115,NoctoKing,88,specific_monster,,,,mitchhymel/dwm2l:databas
 ArrowDog,87,Shadow,253,NoctoKing,88,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),412
 BeastFamily,,EvilArmor,236,BeastNite,89,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),413
 CatMage,101,DemonFamily,,BeastNite,89,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),414
-MapGopher,90,Dumbira,102,BeastNite,89,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),415
-BeastFamily,,SabreMan,294,MapGopher,90,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),416
+MadGopher,90,Dumbira,102,BeastNite,89,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),415
+BeastFamily,,SabreMan,294,MadGopher,90,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),416
 BeastFamily,,LizardFly,50,FairyRat,91,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),417
 Tonguella,71,SlimeFamily,,Unicorn,92,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),418
 GulpBeast,76,SlimeFamily,,Unicorn,92,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),419
@@ -1270,5 +1270,5 @@ DeathMore,368,GranSlime,25,Darkdrium,369,specific_monster,,,,mitchhymel/dwm2l:da
 DeathMore,368,AsuraZoma,359,Darkdrium,369,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),1275
 DeathMore,368,Watabou,165,Darkdrium,369,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),1276
 PsychoPiz,361,Niterich,272,Orgodemir,370,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),1277
-Orgodemir,370,LordDraco,353,Orgodemir,371,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),1278
-Orgodemir,370,GigaDraco,66,Orgodemir,371,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),1279
+Orgodemir,370,LordDraco,353,Orgodemir2,371,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),1278
+Orgodemir,370,GigaDraco,66,Orgodemir2,371,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),1279
