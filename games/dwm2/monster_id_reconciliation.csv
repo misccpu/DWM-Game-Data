@@ -1,0 +1,11 @@
+name,monster_id,status,source,notes
+ArmyCrab,192,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation; current monsters.csv has AmyCrab at ID 192 and needs name reconciliation.
+Copycat,269,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
+Eggplaton,166,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
+Genosidoh,356,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
+MadGopher,90,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
+Octoreach,325,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
+Rosevine,162,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
+SlimeBorg,14,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
+Slurperon,149,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
+WingSnake,58,needs_monster_record,mitchhymel/dwm2l:databaseprep/recipes.txt,ID recovered from community breeding compilation.
