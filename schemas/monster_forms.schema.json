@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "monster_forms.schema.json",
+  "title": "Monster Form Mapping",
+  "description": "Maps each game's canonical monster records to stable form names and form sequence numbers. Every monster record must have exactly one mapping.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["game", "monster_name", "form_name", "monster_id", "form_sequence"],
+  "properties": {
+    "game": {"type": "string", "enum": ["DWM1", "DWM2"]},
+    "monster_name": {"type": "string", "minLength": 1},
+    "form_name": {"type": "string", "minLength": 1},
+    "monster_id": {"type": "integer", "minimum": 0},
+    "form_sequence": {"type": "integer", "minimum": 1}
+  }
+}
