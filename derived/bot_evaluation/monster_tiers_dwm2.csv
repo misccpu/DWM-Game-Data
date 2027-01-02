@@ -12,7 +12,7 @@ monster_id,name,family,tier,tier_letter,status,recipe_count,qualifying_recipe_co
 11,Healer,Slime,0.5,F,tiered,4,4,true,true,
 12,FangSlime,Slime,0.5,F,tiered,6,6,true,true,
 13,RockSlime,Slime,0.5,F,tiered,4,4,true,true,
-14,SlimeBorg,Slime,1,D,tiered,6,6,true,true,
+14,Slimeborg,Slime,1,D,tiered,6,6,true,true,
 15,Slabbit,Slime,0.5,F,tiered,1,1,false,true,never_used_as_parent
 16,KingSlime,Slime,1,D,tiered,15,15,true,true,
 17,Metaly,Slime,1.5,D,tiered,1,1,true,true,
@@ -123,7 +123,7 @@ monster_id,name,family,tier,tier_letter,status,recipe_count,qualifying_recipe_co
 146,Gulpple,Plant,0,F,tiered,1,1,true,true,
 147,Toadstool,Plant,0,F,tiered,1,1,false,true,never_used_as_parent
 148,AmberWeed,Plant,0,F,tiered,1,1,true,true,
-149,Slurperon,Plant,0,F,tiered,1,1,true,true,
+149,Slurpeon,Plant,0,F,tiered,1,1,true,true,
 150,Stubsuck,Plant,0.5,F,tiered,2,2,true,true,
 151,Oniono,Plant,0.5,F,tiered,2,2,false,true,never_used_as_parent
 152,DanceVegi,Plant,0.5,F,tiered,2,2,true,true,
@@ -136,11 +136,11 @@ monster_id,name,family,tier,tier_letter,status,recipe_count,qualifying_recipe_co
 159,ManEater,Plant,1,D,tiered,2,2,true,true,
 160,Snapper,Plant,2,C,tiered,1,1,true,true,
 161,GhosTree,Plant,1,D,tiered,2,2,true,true,
-162,Rosevine,Plant,2.5,C,tiered,1,1,true,true,
+162,RoseVine,Plant,2.5,C,tiered,1,1,true,true,
 163,Egdracil,Plant,3,B,tiered,1,1,false,true,never_used_as_parent
 164,Warubou,Plant,5,S,manual_high_tier_seed,0,0,true,false,never_produced_as_offspring
 165,Watabou,Plant,5,S,manual_high_tier_seed,1,1,true,true,
-166,Eggplaton,Plant,0.5,F,tiered,3,3,true,true,
+166,Eggplanton,Plant,0.5,F,tiered,3,3,true,true,
 167,FooHero,Plant,1,D,tiered,3,3,true,true,
 176,GiantSlug,Bug,0,F,tiered,1,1,true,true,
 177,Catapila,Bug,0,F,tiered,1,1,true,true,
@@ -266,7 +266,7 @@ monster_id,name,family,tier,tier_letter,status,recipe_count,qualifying_recipe_co
 322,Merman,Water,0,F,tiered,1,1,true,true,
 323,Octokid,Water,0,F,tiered,1,1,true,true,
 324,PutreFish,Water,0,F,tiered,1,1,false,true,never_used_as_parent
-325,Octoreach,Water,0.5,F,tiered,1,1,true,true,
+325,OctoReach,Water,0.5,F,tiered,1,1,true,true,
 326,Angleron,Water,0.5,F,tiered,1,1,true,true,
 327,FishRider,Water,1,D,tiered,4,4,true,true,
 328,RushFish,Water,1,D,tiered,3,3,true,true,
@@ -294,7 +294,7 @@ monster_id,name,family,tier,tier_letter,status,recipe_count,qualifying_recipe_co
 353,LordDraco,???,3,B,tiered,1,1,true,true,
 354,Hargon,???,2.5,C,tiered,1,1,true,true,
 355,Sidoh,???,3,B,tiered,1,1,true,true,
-356,Genosidoh,???,4,A,tiered,1,1,false,true,never_used_as_parent
+356,GenoSidoh,???,4,A,tiered,1,1,false,true,never_used_as_parent
 357,Baramos,???,3,B,tiered,1,1,true,true,
 358,Zoma,???,3.5,B,tiered,2,2,true,true,
 359,AsuraZoma,???,4.5,A,tiered,1,1,true,true,
@@ -309,5 +309,5 @@ monster_id,name,family,tier,tier_letter,status,recipe_count,qualifying_recipe_co
 368,DeathMore,???,5,S,tiered,3,3,true,true,
 369,Darkdrium,???,5.5,S,tiered,3,3,false,true,never_used_as_parent
 370,Orgodemir,???,4.5,A,tiered,1,1,true,true,
-371,Orgodemir,???,5,S,tiered,2,2,false,true,never_used_as_parent
+371,Orgodemir2,???,5,S,tiered,2,2,false,true,never_used_as_parent
 372,Darck,???,1.5,D,derived_question_family_baseline,0,0,false,false,never_used_as_parent;never_produced_as_offspring;no_breeding_recipe_involvement
