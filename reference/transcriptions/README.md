@@ -7,7 +7,7 @@ This directory preserves the monster names and three listed skills transcribed f
 **Reconciliation complete.** The canonical monster datasets in `games/dwm1/monsters.csv` and `games/dwm2/monsters.csv` have been reconciled against their respective Library screenshot transcriptions. Dependent transcription indexes use the canonical game-specific spellings.
 
 - DWM1: 215 screenshot entries; 211 unique printed monster names.
-- DWM2: 312 screenshot entries; 308 unique printed monster names.
+- DWM2: 312 screenshot entries; 307 unique canonical monster names.
 - All transcribed monster names and three listed skills match the corresponding canonical game records after game-specific spelling normalization.
 - Skill order in the canonical monster records follows the order shown in the screenshots.
 - No DWM1 values were normalized to DWM2, or vice versa.
