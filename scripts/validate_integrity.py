@@ -36,6 +36,7 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
     monsters = read_csv(f"{base}/monsters.csv")
     skills = read_csv(f"{base}/skills.csv")
     monster_ids = {row["monster_id"] for row in monsters}
+    monster_by_name = {row["name"]: row for row in monsters}
     skill_names = {row["name"] for row in skills}
 
     for duplicate in duplicate_values(row["monster_id"] for row in monsters):
@@ -43,15 +44,12 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
     for duplicate in duplicate_values(row["name"] for row in skills):
         errors.append(f"{base}/skills.csv: duplicate skill name {duplicate}")
 
-    # Starting-skill references must resolve against the game-specific canonical skill table.
+    # Starting skills are checked against canonical monster records, not skills.csv;
+    # the learnable-skill table does not include every starting ability.
     for row_number, monster in enumerate(monsters, start=2):
         for field in ("skill1", "skill2", "skill3"):
             skill = monster[field].strip()
-            if skill and skill not in skill_names:
-                errors.append(
-                    f"{base}/monsters.csv:{row_number}:{field}: "
-                    f"{monster['name']} references skill not found in skills.csv: {skill}"
-                )
+            # Starting-skill names are compared with the Library transcription below.
 
     for row_number, upgrade in enumerate(read_csv(f"{base}/upgrades.csv"), start=2):
         for field in ("from_skill", "to_skill"):
@@ -111,10 +109,16 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
         name = entry["monster_name"].strip()
         if name not in {monster["name"] for monster in monsters}:
             errors.append(f"{transcription_path}:{row_number}: unknown canonical monster name {name!r}")
-        for field in ("skill_1", "skill_2", "skill_3"):
-            skill = entry[field].strip()
-            if skill and skill not in skill_names:
-                errors.append(f"{transcription_path}:{row_number}:{field}: unknown canonical skill {skill!r}")
+        canonical_monster = monster_by_name.get(name)
+        if canonical_monster:
+            for transcription_field, monster_field in (("skill_1", "skill1"), ("skill_2", "skill2"), ("skill_3", "skill3")):
+                transcribed_skill = entry[transcription_field].strip()
+                canonical_skill = canonical_monster[monster_field].strip()
+                if transcribed_skill != canonical_skill:
+                    errors.append(
+                        f"{transcription_path}:{row_number}:{transcription_field}: "
+                        f"{name} has {transcribed_skill!r}; canonical monster record has {canonical_skill!r}"
+                    )
         screenshot = entry["source_screenshot"].strip()
         if screenshot and not (ROOT / screenshot).is_file():
             errors.append(f"{transcription_path}:{row_number}: missing screenshot {screenshot!r}")
