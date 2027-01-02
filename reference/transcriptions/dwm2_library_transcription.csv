@@ -40,7 +40,7 @@ DWM2,CragDevil,Infernos,PanicAll,EagleEye,reference/screenshots/dwm2_library/bir
 DWM2,Dracky,Sleep,Antidote,RobMagic,reference/screenshots/dwm2_library/bird/Dracky.png,transcribed
 DWM2,DuckKite,Sleep,PanicAll,Curse,reference/screenshots/dwm2_library/bird/DuckKite.png,transcribed
 DWM2,Emyu,WindBeast,Hustle,Errand,reference/screenshots/dwm2_library/bird/Emyu.png,transcribed
-DWM2,Florajay,Speed,BeatCut,LifeSong,reference/screenshots/dwm2_library/bird/Florajay.png,transcribed
+DWM2,Florajay,Speed,BeastCut,LifeSong,reference/screenshots/dwm2_library/bird/Florajay.png,transcribed
 DWM2,FunkyBird,PaniDance,LifeDance,Hustle,reference/screenshots/dwm2_library/bird/FunkyBird.png,transcribed
 DWM2,Garudian,Infernos,AquaCut,WindBeast,reference/screenshots/dwm2_library/bird/Garudian.png,transcribed
 DWM2,KiteHawk,Curse,TailWind,MagicWall,reference/screenshots/dwm2_library/bird/KiteHawk.png,transcribed
@@ -63,7 +63,7 @@ DWM2,Baramos,Bang,RockThrow,Hellblast,reference/screenshots/dwm2_library/boss/Ba
 DWM2,Darkdrium,FireAir,FrigidAir,Bolt,reference/screenshots/dwm2_library/boss/Darkdrium.png,transcribed
 DWM2,DeathMore,BigBang,TatsuCall,Hellblast,reference/screenshots/dwm2_library/boss/DeathMore1.png,transcribed
 DWM2,DeathMore,FireAir,Ramming,UltraDown,reference/screenshots/dwm2_library/boss/DeathMore2.png,transcribed
-DWM2,DeathMore,DeMagic,Focus,BiBang,reference/screenshots/dwm2_library/boss/DeathMore3.png,transcribed
+DWM2,DeathMore,DeMagic,Focus,BigBang,reference/screenshots/dwm2_library/boss/DeathMore3.png,transcribed
 DWM2,DracoLord,Firebal,BeDragon,Meditate,reference/screenshots/dwm2_library/boss/DracoLord1.png,transcribed
 DWM2,DracoLord,FireAir,Massacre,Surge,reference/screenshots/dwm2_library/boss/DracoLord2.png,transcribed
 DWM2,Orgodemir,Bang,EvilSlash,Focus,reference/screenshots/dwm2_library/boss/Orgodemir.png,transcribed
@@ -77,9 +77,9 @@ DWM2,Mirudraas,Blaze,Bang,Bolt,reference/screenshots/dwm2_library/boss/Mirudraas
 DWM2,Mirudraas,FireAir,SuckAir,DeMagic,reference/screenshots/dwm2_library/boss/Mirudraas2.png,transcribed
 DWM2,Mudou,FireAir,FrigidAir,PoisonGas,reference/screenshots/dwm2_library/boss/Mudou.png,transcribed
 DWM2,Pizzaro,FireAir,BiAttack,Hellblast,reference/screenshots/dwm2_library/boss/Pizzaro.png,transcribed
-DWM2,PsychoPiz,FrigidAir,DeMagic,BiBang,reference/screenshots/dwm2_library/boss/PsychoPiz.png,transcribed
+DWM2,PsychoPiz,FrigidAir,DeMagic,BigBang,reference/screenshots/dwm2_library/boss/PsychoPiz.png,transcribed
 DWM2,Sidoh,FireAir,FrigidAir,Hellblast,reference/screenshots/dwm2_library/boss/Sidoh.png,transcribed
-DWM2,Zoma,FrigidAir,DeMagic,BiBang,reference/screenshots/dwm2_library/boss/Zoma.png,transcribed
+DWM2,Zoma,FrigidAir,DeMagic,BigBang,reference/screenshots/dwm2_library/boss/Zoma.png,transcribed
 DWM2,ArmyCrab,Upper,CallHelp,MetalCut,reference/screenshots/dwm2_library/bug/ArmyCrab.png,transcribed
 DWM2,ArmorPede,Upper,TwinSlash,TwinHits,reference/screenshots/dwm2_library/bug/ArmorPede.png,transcribed
 DWM2,Armorpion,ZombieCut,RainSlash,EvilSlash,reference/screenshots/dwm2_library/bug/Armorpion.png,transcribed
@@ -141,7 +141,7 @@ DWM2,BattleRex,FireAir,MetalCut,EvilSlash,reference/screenshots/dwm2_library/dra
 DWM2,Chamelgon,Paralyze,PanicAll,PalsyAir,reference/screenshots/dwm2_library/dragon/Chamelgon.png,transcribed
 DWM2,Coatol,Bang,BoltSlash,EvilSlash,reference/screenshots/dwm2_library/dragon/Coatol.png,transcribed
 DWM2,Crestpent,StopSpell,PoisonHit,BeDragon,reference/screenshots/dwm2_library/dragon/Crestpent.png,transcribed
-DWM2,Divinegon,FrigidAir,BiBang,Meditate,reference/screenshots/dwm2_library/dragon/Divinegon.png,transcribed
+DWM2,Divinegon,FrigidAir,BigBang,Meditate,reference/screenshots/dwm2_library/dragon/Divinegon.png,transcribed
 DWM2,Dragon,FireAir,FireSlash,SuckAir,reference/screenshots/dwm2_library/dragon/Dragon.png,transcribed
 DWM2,DragonKid,SleepAir,FireAir,Dodge,reference/screenshots/dwm2_library/dragon/DragonKid.png,transcribed
 DWM2,Drygon,Sap,WarCry,Ramming,reference/screenshots/dwm2_library/dragon/Drygon.png,transcribed
@@ -179,7 +179,7 @@ DWM2,EvilWand,FrigidAir,DeChaos,MapMagic,reference/screenshots/dwm2_library/mate
 DWM2,Exaucers,TakeMagic,WindBeast,PaniDance,reference/screenshots/dwm2_library/material/Exaucers.png,transcribed
 DWM2,Facer,Infernos,Sacrifice,LifeSong,reference/screenshots/dwm2_library/material/Facer.png,transcribed
 DWM2,Gismo,FireAir,FrigidAir,SuckAir,reference/screenshots/dwm2_library/material/Gismo.png,transcribed
-DWM2,GoldGolem,TatsuCall,Surge,BiBang,reference/screenshots/dwm2_library/material/GoldGolem.png,transcribed
+DWM2,GoldGolem,TatsuCall,Surge,BigBang,reference/screenshots/dwm2_library/material/GoldGolem.png,transcribed
 DWM2,Golem,ChargeUp,PsycheUp,Meditate,reference/screenshots/dwm2_library/material/Golem.png,transcribed
 DWM2,Goopi,CallHelp,LegSweep,Dodge,reference/screenshots/dwm2_library/material/Goopi.png,transcribed
 DWM2,IceMan,IceBolt,FrigidAir,StrongD,reference/screenshots/dwm2_library/material/IceMan.png,transcribed
@@ -231,7 +231,7 @@ DWM2,BoxSlime,Blaze,Upper,Ramming,reference/screenshots/dwm2_library/slime/BoxSl
 DWM2,WonderEgg,Ironize,Sacrifice,Chance,reference/screenshots/dwm2_library/slime/Dragon Warrior Monsters 2 - Tara's Adventure (USA) (SGB Enhanced) (GB Compatible)-25.png,needs_review
 DWM2,DrakSlime,FireAir,SuckAir,BeDragon,reference/screenshots/dwm2_library/slime/DrakSlime.png,transcribed
 DWM2,FangSlime,CallHelp,ChargeUp,WarCry,reference/screenshots/dwm2_library/slime/FangSlime.png,transcribed
-DWM2,GoldSlime,Chance,BiBang,Surge,reference/screenshots/dwm2_library/slime/GoldSlime.png,transcribed
+DWM2,GoldSlime,Chance,BigBang,Surge,reference/screenshots/dwm2_library/slime/GoldSlime.png,transcribed
 DWM2,GranSlime,Informer,Farewell,Focus,reference/screenshots/dwm2_library/slime/GranSlime.png,transcribed
 DWM2,HaloSlime,Sleep,SealPray,LifeSong,reference/screenshots/dwm2_library/slime/HaloSlime.png,transcribed
 DWM2,Healer,Heal,Upper,HealUs,reference/screenshots/dwm2_library/slime/Healer.png,transcribed
