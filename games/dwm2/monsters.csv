@@ -52,7 +52,7 @@ Clawster,330,Water,45,11,,,0,12,20,24,18,20,14,DrakSlash,MetalCut,BiAttack,2,2,2
 CloudKing,312,Material,45,8,,,0,8,24,14,16,11,26,Infernos,Barrier,Surge,1,0,0,1,3,1,0,2,3,2,2,1,0,0,1,0,2,2,3,2,1,1,1,0,0,2,2
 Coatol,59,Dragon,60,23,2,0,0,25,14,20,22,18,14,Bang,BoltSlash,EvilSlash,2,2,2,1,1,1,1,2,2,1,1,1,1,1,3,1,3,1,1,1,1,2,2,1,1,1,2
 CoilBird,284,Material,35,10,2,0,0,16,13,5,14,14,7,DeChaos,NumbOff,SuckAir,0,0,0,1,1,2,2,0,2,0,0,0,0,0,2,0,0,2,0,0,0,1,1,1,1,1,1
-CopyCat,269,Zombie,40,1,2,1,0,11,20,1,2,21,5,Transform,OddDance,Imitate,0,0,0,0,0,0,2,2,3,0,0,2,0,0,2,0,0,0,2,3,2,1,0,0,0,0,1
+Copycat,269,Zombie,40,1,2,1,0,11,20,1,2,21,5,Transform,OddDance,Imitate,0,0,0,0,0,0,2,2,3,0,0,2,0,0,2,0,0,0,2,3,2,1,0,0,0,0,1
 CragDevil,132,Bird,35,4,,,0,7,8,13,5,14,11,Infernos,PanicAll,EagleEye,0,0,0,0,0,3,1,1,1,1,1,1,1,0,0,0,0,3,0,1,0,2,1,1,0,0,2
 Crestpent,57,Dragon,35,18,2,0,0,14,4,15,5,19,8,StopSpell,PoisonHit,BeDragon,2,2,2,1,1,0,0,0,0,0,0,0,0,0,2,0,2,0,0,0,0,2,2,1,1,1,1
 CurseLamp,295,Material,45,9,2,1,0,12,18,9,19,13,15,Upper,Speed,TwinHits,0,0,0,2,1,2,0,0,2,1,1,0,0,0,2,0,0,2,0,0,0,2,2,2,0,0,0
