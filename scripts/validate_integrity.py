@@ -91,6 +91,8 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
                  if row["game"].lower() == game]
     form_ids = [row["monster_id"] for row in form_rows]
     form_names = [row["form_name"] for row in form_rows]
+    monster_by_id = {row["monster_id"]: row for row in monsters}
+    form_by_name = {row["form_name"]: row for row in form_rows}
     for duplicate in duplicate_values(form_ids):
         errors.append(f"games/shared/monster_forms.csv: duplicate {game.upper()} monster_id {duplicate}")
     for duplicate in duplicate_values(form_names):
@@ -107,9 +109,14 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
     transcription_path = f"reference/transcriptions/{game}_library_transcription.csv"
     for row_number, entry in enumerate(read_csv(transcription_path), start=2):
         name = entry["monster_name"].strip()
-        if name not in {monster["name"] for monster in monsters}:
-            errors.append(f"{transcription_path}:{row_number}: unknown canonical monster name {name!r}")
-        canonical_monster = monster_by_name.get(name)
+        screenshot = entry["source_screenshot"].strip()
+        screenshot_name = Path(screenshot).stem if screenshot else ""
+        form = form_by_name.get(screenshot_name)
+        canonical_monster = monster_by_id.get(form["monster_id"]) if form else monster_by_name.get(name)
+        if not form:
+            errors.append(f"{transcription_path}:{row_number}: screenshot form {screenshot_name!r} has no canonical form mapping")
+        elif form["monster_name"] != name:
+            errors.append(f"{transcription_path}:{row_number}: screenshot form {screenshot_name!r} maps to {form['monster_name']!r}, not {name!r}")
         if canonical_monster:
             for transcription_field, monster_field in (("skill_1", "skill1"), ("skill_2", "skill2"), ("skill_3", "skill3")):
                 transcribed_skill = entry[transcription_field].strip()
@@ -119,7 +126,6 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
                         f"{transcription_path}:{row_number}:{transcription_field}: "
                         f"{name} has {transcribed_skill!r}; canonical monster record has {canonical_skill!r}"
                     )
-        screenshot = entry["source_screenshot"].strip()
         if screenshot and not (ROOT / screenshot).is_file():
             errors.append(f"{transcription_path}:{row_number}: missing screenshot {screenshot!r}")
 
