@@ -4,7 +4,7 @@ DWM1,Anteater,MetalCut,SquallHit,LushLicks,reference/screenshots/dwm1_library/be
 DWM1,BigEye,IceBolt,Heal,FrigidAir,reference/screenshots/dwm1_library/beast/BigEye.png,transcribed
 DWM1,CatFly,StopSpell,Slow,OddDance,reference/screenshots/dwm1_library/beast/CatFly.png,transcribed
 DWM1,DarkHorn,Sleep,StopSpell,PsycheUp,reference/screenshots/dwm1_library/beast/DarkHorn.png,transcribed
-DWM1,FairyRat,Surround,Slow,SlimeBlow,reference/screenshots/dwm1_library/beast/FairyRat.png,transcribed
+DWM1,FairyRat,Surround,Slow,,reference/screenshots/dwm1_library/beast/FairyRat.png,transcribed
 DWM1,Goategon,Firebal,SleepAir,Slow,reference/screenshots/dwm1_library/beast/Goategon.png,transcribed
 DWM1,Grizzly,TwinSlash,SquallHit,LegSweep,reference/screenshots/dwm1_library/beast/Grizzly.png,transcribed
 DWM1,GulpBeast,Ramming,Massacre,WarCry,reference/screenshots/dwm1_library/beast/GulpBeast.png,transcribed
@@ -29,7 +29,7 @@ DWM1,Blizzardy,Beat,IceSlash,FrigidAir,reference/screenshots/dwm1_library/bird/B
 DWM1,BullBird,Ramming,ChargeUP,Branching,reference/screenshots/dwm1_library/bird/BullBird.png,transcribed
 DWM1,Dracky,Sleep,RobMagic,Antidote,reference/screenshots/dwm1_library/bird/Dracky.png,transcribed
 DWM1,DuckKite,Sleep,PanicAll,Surround,reference/screenshots/dwm1_library/bird/DuckKite.png,transcribed
-DWM1,Florajay,Speed,BeatCut,LifeSong,reference/screenshots/dwm1_library/bird/Florajay.png,transcribed
+DWM1,Florajay,Speed,BeastCut,LifeSong,reference/screenshots/dwm1_library/bird/Florajay.png,transcribed
 DWM1,FunkyBird,PaniDance,Hustle,LifeDance,reference/screenshots/dwm1_library/bird/FunkyBird.png,transcribed
 DWM1,LandOwl,Infernos,BoltSlash,SideStep,reference/screenshots/dwm1_library/bird/LandOwl.png,transcribed
 DWM1,MadCondor,Firebal,HealUs,MultiCut,reference/screenshots/dwm1_library/bird/MadCondor.png,transcribed
@@ -38,9 +38,9 @@ DWM1,MadPecker,Infernos,Sap,VacuSlash,reference/screenshots/dwm1_library/bird/Ma
 DWM1,MadRaven,HighJump,DrakSlash,TailWind,reference/screenshots/dwm1_library/bird/MadRaven.png,transcribed
 DWM1,MistyWing,Surround,Barrier,EerieLite,reference/screenshots/dwm1_library/bird/MistyWing.png,transcribed
 DWM1,Phoenix,SquallHit,FireAir,TwinSlash,reference/screenshots/dwm1_library/bird/Phoenix.png,transcribed
-DWM1,Picky,Surround,Sap,SlapDodge,reference/screenshots/dwm1_library/bird/Picky.png,transcribed
+DWM1,Picky,Surround,Sap,Sheldodge,reference/screenshots/dwm1_library/bird/Picky.png,transcribed
 DWM1,RainHawk,MegaMagic,Surge,StrongD,reference/screenshots/dwm1_library/bird/RainHawk.png,transcribed
-DWM1,StubBird,TwinHits,RainSlash,SlapDodge,reference/screenshots/dwm1_library/bird/StubBird.png,transcribed
+DWM1,StubBird,TwinHits,RainSlash,Sheldodge,reference/screenshots/dwm1_library/bird/StubBird.png,transcribed
 DWM1,WhipBird,Ironize,ThickFog,TatsuCall,reference/screenshots/dwm1_library/bird/WhipBird.png,transcribed
 DWM1,Wyvern,Sleep,Heal,FrigidAir,reference/screenshots/dwm1_library/bird/Wyvern.png,transcribed
 DWM1,ZapBird,BoltSlash,Lightning,Hellblast,reference/screenshots/dwm1_library/bird/ZapBird.png,transcribed
@@ -88,7 +88,7 @@ DWM1,ChopClown,TwinHits,VacuSlash,SquallHit,reference/screenshots/dwm1_library/d
 DWM1,DarkEye,MetalCut,PalsyAir,Radiant,reference/screenshots/dwm1_library/devil/DarkEye.png,transcribed
 DWM1,Demonite,Blaze,FireSlash,FrigidAir,reference/screenshots/dwm1_library/devil/Demonite.png,transcribed
 DWM1,Durran,DrakSlash,BirdBlow,WindBeast,reference/screenshots/dwm1_library/devil/Durran.png,transcribed
-DWM1,EvilArmor,FireSlash,BoltSlash,DarkSlash,reference/screenshots/dwm1_library/devil/EvilArmor.png,transcribed
+DWM1,EvilArmor,FireSlash,BoltSlash,DrakSlash,reference/screenshots/dwm1_library/devil/EvilArmor.png,transcribed
 DWM1,EvilBeast,Firebal,Ironize,FrigidAir,reference/screenshots/dwm1_library/devil/EvilBeast.png,transcribed
 DWM1,EyeBall,MagicBack,Ironize,WarCry,reference/screenshots/dwm1_library/devil/EyeBall.png,transcribed
 DWM1,GateGuard,Blaze,CleanCut,ThickFog,reference/screenshots/dwm1_library/devil/GateGuard.png,transcribed
@@ -109,7 +109,7 @@ DWM1,BattleRex,EvilSlash,MetalCut,FireAir,reference/screenshots/dwm1_library/dra
 DWM1,Chamelgon,PanicAll,Paralyze,Surround,reference/screenshots/dwm1_library/dragon/Chamelgon.png,transcribed
 DWM1,Coatol,Bang,BoltSlash,BoltSlash,reference/screenshots/dwm1_library/dragon/Coatol.png,transcribed
 DWM1,Crestpent,StopSpell,PoisonHit,BeDragon,reference/screenshots/dwm1_library/dragon/Crestpent.png,transcribed
-DWM1,Divinegon,FrigidAir,BiBang,Meditate,reference/screenshots/dwm1_library/dragon/Divinegon.png,transcribed
+DWM1,Divinegon,FrigidAir,BigBang,Meditate,reference/screenshots/dwm1_library/dragon/Divinegon.png,transcribed
 DWM1,Dragon,FireSlash,FireAir,SuckAir,reference/screenshots/dwm1_library/dragon/Dragon.png,transcribed
 DWM1,DragonKid,FireAir,SleepAir,Dodge,reference/screenshots/dwm1_library/dragon/DragonKid.png,transcribed
 DWM1,FairyDrak,Surround,SleepAir,LushLicks,reference/screenshots/dwm1_library/dragon/FairyDrak.png,transcribed
@@ -151,7 +151,7 @@ DWM1,MudDoll,OddDance,SideStep,Hustle,reference/screenshots/dwm1_library/materia
 DWM1,Roboster,BiAttack,SquallHit,RainSlash,reference/screenshots/dwm1_library/material/Roboster.png,transcribed
 DWM1,RogueNite,Heal,EvilSlash,MetalCut,reference/screenshots/dwm1_library/material/RogueNite.png,transcribed
 DWM1,SabreMan,RobMagic,DevilCut,Paralyze,reference/screenshots/dwm1_library/material/SabreMan.png,transcribed
-DWM1,SpikyBoy,Sacrifice,HighJump,SmashTime,reference/screenshots/dwm1_library/material/SpikyBoy.png,transcribed
+DWM1,SpikyBoy,Sacrifice,HighJump,Smashlime,reference/screenshots/dwm1_library/material/SpikyBoy.png,transcribed
 DWM1,StoneMan,Cover,SuckAir,Meditate,reference/screenshots/dwm1_library/material/StoneMan.png,transcribed
 DWM1,Voodoll,Surround,PanicAll,Sap,reference/screenshots/dwm1_library/material/Voodoll.png,transcribed
 DWM1,AmberWeed,Barrier,TwinHits,MagicWall,reference/screenshots/dwm1_library/plant/AmberWeed.png,transcribed
@@ -178,7 +178,7 @@ DWM1,Babble,Surround,PoisonHit,EerieLite,reference/screenshots/dwm1_library/slim
 DWM1,BoxSlime,Blaze,Upper,Ramming,reference/screenshots/dwm1_library/slime/BoxSlime.png,transcribed
 DWM1,DrakSlime,SuckAir,FireAir,BeDragon,reference/screenshots/dwm1_library/slime/DrakSlime.png,transcribed
 DWM1,FangSlime,ChargeUP,CallHelp,WarCry,reference/screenshots/dwm1_library/slime/FangSlime.png,transcribed
-DWM1,GoldSlime,Chance,BiBang,Surge,reference/screenshots/dwm1_library/slime/GoldSlime.png,transcribed
+DWM1,GoldSlime,Chance,BigBang,Surge,reference/screenshots/dwm1_library/slime/GoldSlime.png,transcribed
 DWM1,Healer,Upper,Heal,HealUs,reference/screenshots/dwm1_library/slime/Healer.png,transcribed
 DWM1,KingSlime,Barrier,Heal,Vivify,reference/screenshots/dwm1_library/slime/KingSlime.png,transcribed
 DWM1,Metabble,Firebal,Bang,Sacrifice,reference/screenshots/dwm1_library/slime/Metabble.png,transcribed
