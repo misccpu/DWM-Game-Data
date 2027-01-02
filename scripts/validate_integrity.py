@@ -132,6 +132,79 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
+def check_monster_identity_references() -> list[str]:
+    """Validate dependent monster names against game-specific native IDs."""
+    errors: list[str] = []
+    forms = read_csv("games/shared/monster_forms.csv")
+    form_by_id = {
+        (row["game"].upper(), row["monster_id"]): row
+        for row in forms
+    }
+
+    def check_pair(path: str, row_number: int, game: str,
+                   name_field: str, id_field: str, row: dict[str, str]) -> None:
+        monster_id = (row.get(id_field) or "").strip()
+        name = (row.get(name_field) or "").strip()
+        if not monster_id:
+            return
+        form = form_by_id.get((game.upper(), monster_id))
+        if form is None:
+            errors.append(
+                f"{path}:{row_number}:{id_field}: unknown {game.upper()} monster_id {monster_id!r}"
+            )
+        elif name != form["monster_name"]:
+            errors.append(
+                f"{path}:{row_number}:{name_field}: monster_id {monster_id} "
+                f"is {form['monster_name']!r}, not {name!r}"
+            )
+
+    # Breeding names and IDs must identify the same monster. Form IDs are
+    # required here because multi-form monsters share a display name.
+    for game in ("dwm1", "dwm2"):
+        path = f"games/{game}/breeding_recipes.csv"
+        for row_number, row in enumerate(read_csv(path), start=2):
+            for name_field, id_field in (
+                ("pedigree", "pedigree_id"),
+                ("mate", "mate_id"),
+                ("offspring", "offspring_id"),
+            ):
+                check_pair(path, row_number, game, name_field, id_field, row)
+
+    # Derived per-monster datasets retain native IDs and must retain the
+    # canonical game-specific monster spelling.
+    derived_paths = [
+        "derived/bot_evaluation/monster_resistance_profiles.csv",
+        "derived/bot_evaluation/monster_stat_growth_analysis.csv",
+        "derived/bot_evaluation/monster_tiers_dwm1.csv",
+        "derived/bot_evaluation/monster_tiers_dwm2.csv",
+    ]
+    for path in derived_paths:
+        default_game = "DWM1" if path.endswith("dwm1.csv") else "DWM2"
+        for row_number, row in enumerate(read_csv(path), start=2):
+            game = (row.get("game") or default_game).upper()
+            check_pair(path, row_number, game, "name", "monster_id", row)
+
+    # Cross-game valuation tables contain separate native IDs and names for
+    # each game; validate each side independently.
+    for path in (
+        "derived/bot_evaluation/monster_resistance_valuations.csv",
+        "derived/bot_evaluation/monster_shared_valuations.csv",
+    ):
+        for row_number, row in enumerate(read_csv(path), start=2):
+            for game in ("dwm1", "dwm2"):
+                check_pair(
+                    path, row_number, game, f"{game}_name",
+                    f"{game}_monster_id", row
+                )
+
+    # Reconciliation records are DWM2-specific native IDs.
+    path = "games/dwm2/monster_id_reconciliation.csv"
+    for row_number, row in enumerate(read_csv(path), start=2):
+        check_pair(path, row_number, "dwm2", "name", "monster_id", row)
+
+    return errors
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -143,6 +216,8 @@ def main() -> int:
     games = [args.game] if args.game else ["dwm1", "dwm2"]
     all_errors: list[str] = []
     all_warnings: list[str] = []
+    identity_errors = check_monster_identity_references()
+    all_errors.extend(identity_errors)
 
     for game in games:
         errors, warnings = check_game(game)
@@ -157,6 +232,7 @@ def main() -> int:
         print(f"WARNING: {issue}")
 
     print()
+    print(f"Monster identity references: {len(identity_errors)} error(s).")
     print(
         f"Cross-dataset integrity: {len(games)} game(s), "
         f"{len(all_errors)} error(s), {len(all_warnings)} warning(s)."
