@@ -309,5 +309,5 @@ monster_id,name,family,tier,tier_letter,status,recipe_count,qualifying_recipe_co
 368,DeathMore,???,5,S,tiered,3,3,true,true,
 369,Darkdrium,???,5.5,S,tiered,3,3,false,true,never_used_as_parent
 370,Orgodemir,???,4.5,A,tiered,1,1,true,true,
-371,Orgodemir2,???,5,S,tiered,2,2,false,true,never_used_as_parent
+371,Orgodemir,???,5,S,tiered,2,2,false,true,never_used_as_parent
 372,Darck,???,1.5,D,derived_question_family_baseline,0,0,false,false,never_used_as_parent;never_produced_as_offspring;no_breeding_recipe_involvement
