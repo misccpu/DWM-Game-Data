@@ -1,14 +1,14 @@
 # DWM Library Screenshot Transcriptions
 
-This directory preserves the monster names and three listed skills transcribed from the in-game Library screenshots. The screenshots are the authority for these fields. DWM1 and DWM2 are maintained independently; genuine differences between the games are preserved.
+This directory preserves the monster names and three listed skills transcribed from the in-game Library screenshots. Screenshot content is the evidence source; transcription values are normalized to the game-specific canonical spelling in `games/dwm1/skills.csv`, `games/dwm2/skills.csv`, and the canonical monster datasets. DWM1 and DWM2 are maintained independently; genuine differences between the games are preserved.
 
 ## Reconciliation status
 
-**Reconciliation complete.** The canonical monster datasets in `games/dwm1/monsters.csv` and `games/dwm2/monsters.csv` have been reconciled against their respective Library screenshot transcriptions.
+**Reconciliation complete.** The canonical monster datasets in `games/dwm1/monsters.csv` and `games/dwm2/monsters.csv` have been reconciled against their respective Library screenshot transcriptions. Dependent transcription indexes use the canonical game-specific spellings.
 
 - DWM1: 215 screenshot entries; 211 unique printed monster names.
 - DWM2: 312 screenshot entries; 308 unique printed monster names.
-- All screenshot monster names and three listed skills match the corresponding canonical game records.
+- All transcribed monster names and three listed skills match the corresponding canonical game records after game-specific spelling normalization.
 - Skill order in the canonical monster records follows the order shown in the screenshots.
 - No DWM1 values were normalized to DWM2, or vice versa.
 - Other canonical fields not shown in these Library screenshots (stats, resistance values, growth, and other metadata) were not changed by this reconciliation.
@@ -35,8 +35,8 @@ This directory preserves the monster names and three listed skills transcribed f
 
 The consolidated CSVs contain:
 - `game`
-- `monster_name` — name read from the screenshot header, preserved exactly as printed
-- `skill_1`, `skill_2`, `skill_3` — the three skills shown in the screenshot, in screenshot order
+- `monster_name` — screenshot-derived monster name, normalized to the canonical game spelling
+- `skill_1`, `skill_2`, `skill_3` — the three skills shown in the screenshot, in screenshot order, normalized to canonical game spellings
 - `source_screenshot` — repository-relative source image
 - `review_status` — transcription review status
 
