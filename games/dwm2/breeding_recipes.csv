@@ -600,7 +600,7 @@ PlantFamily,,BirdFamily,,CactiBall,145,family_or_special,,,,mitchhymel/dwm2l:dat
 PlantFamily,,DemonFamily,,Gulpple,146,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),601
 PlantFamily,,ZombieFamily,,Toadstool,147,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),602
 PlantFamily,,MaterialFamily,,AmberWeed,148,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),603
-PlantFamily,,WaterFamily,,Slurperor,149,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),604
+PlantFamily,,WaterFamily,,Slurpeon,149,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),604
 AmberWeed,148,BeastFamily,,Stubsuck,150,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),605
 GhosTree,161,GhosTree,161,Stubsuck,150,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),606
 PlantFamily,,Anemon,320,Oniono,151,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),607
@@ -630,7 +630,7 @@ PlantFamily,,Gamanian,329,EvilSeed,158,family_or_special,,,,mitchhymel/dwm2l:dat
 PlantFamily,,KiteHawk,116,EvilSeed,158,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),631
 Eggplanton,166,ZombieFamily,,EvilSeed,158,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),632
 EvilSeed,158,EvilSeed,158,ManEater,159,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),633
-EvilSeed,158,Slurperor,149,ManEater,159,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),634
+EvilSeed,158,Slurpeon,149,ManEater,159,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),634
 ManEater,159,ManEater,159,Snapper,160,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),635
 Stubsuck,150,Puppetor,289,GhosTree,161,specific_monster,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),636
 Stubsuck,150,ZombieFamily,,GhosTree,161,family_or_special,,,,mitchhymel/dwm2l:databaseprep/recipes.txt (community guide compilation),637
