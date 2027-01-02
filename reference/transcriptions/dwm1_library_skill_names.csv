@@ -5,11 +5,9 @@ DWM1,Bang
 DWM1,Barrier
 DWM1,BeastCut
 DWM1,Beat
-DWM1,BeatCut
 DWM1,BeDragon
 DWM1,Berserker
 DWM1,BiAttack
-DWM1,BiBang
 DWM1,BigBang
 DWM1,BirdBlow
 DWM1,BladeD
@@ -25,7 +23,6 @@ DWM1,Cover
 DWM1,Curse
 DWM1,CurseOff
 DWM1,DanceShut
-DWM1,DarkSlash
 DWM1,DeChaos
 DWM1,DeMagic
 DWM1,DevilCut
@@ -65,7 +62,6 @@ DWM1,Massacre
 DWM1,Meditate
 DWM1,MegaMagic
 DWM1,MetalCut
-DWM1,MetalCut
 DWM1,MouthShut
 DWM1,MultiCut
 DWM1,NapAttack
@@ -78,7 +74,6 @@ DWM1,Paralyze
 DWM1,PoisonGas
 DWM1,PoisonHit
 DWM1,PsycheUp
-DWM1,PsycheUp
 DWM1,Radiant
 DWM1,RainSlash
 DWM1,Ramming
@@ -87,13 +82,12 @@ DWM1,RockThrow
 DWM1,Sacrifice
 DWM1,SandStorm
 DWM1,Sap
+DWM1,Sheldodge
 DWM1,SideStep
-DWM1,SlapDodge
 DWM1,Sleep
 DWM1,SleepAir
-DWM1,SlimeBlow
 DWM1,Slow
-DWM1,SmashTime
+DWM1,Smashlime
 DWM1,Speed
 DWM1,SquallHit
 DWM1,StepGuard
