@@ -1,5 +1,5 @@
 game,monster_name,skill_1,skill_2,skill_3,source_screenshot,review_status
-DWM2,AmyCrab,Upper,CallHelp,MetalCut,reference/screenshots/dwm2_library/bug/AmyCrab.png,transcribed
+DWM2,ArmyCrab,Upper,CallHelp,MetalCut,reference/screenshots/dwm2_library/bug/ArmyCrab.png,transcribed
 DWM2,ArmorPede,Upper,TwinSlash,TwinHits,reference/screenshots/dwm2_library/bug/ArmorPede.png,transcribed
 DWM2,Armorpion,ZombieCut,RainSlash,EvilSlash,reference/screenshots/dwm2_library/bug/Armorpion.png,transcribed
 DWM2,ArmyAnt,NapAttack,CallHelp,Kamikaze,reference/screenshots/dwm2_library/bug/ArmyAnt.png,transcribed
