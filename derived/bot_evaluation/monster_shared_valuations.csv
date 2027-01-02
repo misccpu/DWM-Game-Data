@@ -304,7 +304,7 @@ shared:mirudraas:1,Mirudraas,shared,case_insensitive_name_and_occurrence,1,???,M
 dwm2:370,Orgodemir,dwm2_only_form,known_distinct_form_without_dwm1_counterpart,1,???,,,,,Orgodemir,370,4.5,A,4.5,A,dwm2_only
 shared:deathmore:1,DeathMore,shared,case_insensitive_name_and_occurrence,1,???,DeathMore,211,5,S,DeathMore,366,4,A,5,S,higher_of_dwm1_and_dwm2
 shared:mirudraas:2,Mirudraas,shared,case_insensitive_name_and_occurrence,2,???,Mirudraas,209,5,S,Mirudraas,364,4.5,A,5,S,higher_of_dwm1_and_dwm2
-dwm2:371,Orgodemir,dwm2_only_form,known_distinct_form_without_dwm1_counterpart,2,???,,,,,Orgodemir2,371,5,S,5,S,dwm2_only
+dwm2:371,Orgodemir,dwm2_only_form,known_distinct_form_without_dwm1_counterpart,2,???,,,,,Orgodemir,371,5,S,5,S,dwm2_only
 dwm2:164,Warubou,dwm2_only,no_matching_dwm1_record,1,Plant,,,,,Warubou,164,5,S,5,S,dwm2_only
 shared:watabou,Watabou,shared,case_insensitive_name_and_occurrence,1,Plant,Watabou,109,5,S,Watabou,165,5,S,5,S,higher_of_dwm1_and_dwm2
 dwm2:26,WonderEgg,dwm2_only,no_matching_dwm1_record,1,Slime,,,,,WonderEgg,26,5,S,5,S,dwm2_only
