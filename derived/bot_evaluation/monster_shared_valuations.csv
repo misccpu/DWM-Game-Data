@@ -76,7 +76,7 @@ dwm2:254,Skulpent,dwm2_only,no_matching_dwm1_record,1,Zombie,,,,,Skulpent,254,0,
 shared:skulrider,SkulRider,shared,case_insensitive_name_and_occurrence,1,Devil,SkulRider,136,0,F,SkulRider,217,0,F,0,F,higher_of_dwm1_and_dwm2
 shared:slime,Slime,shared,case_insensitive_name_and_occurrence,1,Slime,Slime,8,0,F,Slime,10,0,F,0,F,higher_of_dwm1_and_dwm2
 shared:slimenite,SlimeNite,shared,case_insensitive_name_and_occurrence,1,Slime,SlimeNite,5,0,F,SlimeNite,6,0,F,0,F,higher_of_dwm1_and_dwm2
-dwm2:149,Slurperon,dwm2_only,no_matching_dwm1_record,1,Plant,,,,,Slurperon,149,0,F,0,F,dwm2_only
+dwm2:149,Slurperon,dwm2_only,no_matching_dwm1_record,1,Plant,,,,,Slurpeon,149,0,F,0,F,dwm2_only
 shared:snaily,Snaily,shared,case_insensitive_name_and_occurrence,1,Slime,Snaily,4,0,F,Snaily,5,0,F,0,F,higher_of_dwm1_and_dwm2
 shared:spikyboy,SpikyBoy,shared,case_insensitive_name_and_occurrence,1,Material,SpikyBoy,180,0,F,SpikyBoy,286,0,F,0,F,higher_of_dwm1_and_dwm2
 shared:spooky,Spooky,shared,case_insensitive_name_and_occurrence,1,Zombie,Spooky,155,0,F,Spooky,246,0,F,0,F,higher_of_dwm1_and_dwm2
@@ -111,7 +111,7 @@ shared:dancevegi,DanceVegi,shared,case_insensitive_name_and_occurrence,1,Plant,D
 dwm2:154,Devipine,dwm2_only,no_matching_dwm1_record,1,Plant,,,,,Devipine,154,0.5,F,0.5,F,dwm2_only
 shared:dracky,Dracky,shared,case_insensitive_name_and_occurrence,1,Bird,Dracky,78,0.5,F,Dracky,115,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
 shared:droll,Droll,shared,case_insensitive_name_and_occurrence,1,Bug,Droll,124,0.5,F,Droll,191,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
-dwm2:166,Eggplaton,dwm2_only,no_matching_dwm1_record,1,Plant,,,,,Eggplaton,166,0.5,F,0.5,F,dwm2_only
+dwm2:166,Eggplaton,dwm2_only,no_matching_dwm1_record,1,Plant,,,,,Eggplanton,166,0.5,F,0.5,F,dwm2_only
 shared:evilpot,EvilPot,shared,case_insensitive_name_and_occurrence,1,Material,EvilPot,190,0.5,F,EvilPot,299,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
 shared:evilseed,EvilSeed,shared,case_insensitive_name_and_occurrence,1,Plant,EvilSeed,105,0.5,F,EvilSeed,158,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
 shared:eyeder,Eyeder,shared,case_insensitive_name_and_occurrence,1,Bug,Eyeder,122,0.5,F,Eyeder,189,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
@@ -140,7 +140,7 @@ shared:minidrak,MiniDrak,shared,case_insensitive_name_and_occurrence,1,Dragon,Mi
 shared:mommonja,Mommonja,shared,case_insensitive_name_and_occurrence,1,Beast,Mommonja,56,0.5,F,Mommonja,83,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
 shared:mudron,Mudron,shared,case_insensitive_name_and_occurrence,1,Zombie,Mudron,164,0.5,F,Mudron,256,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
 shared:nitewhip,NiteWhip,shared,case_insensitive_name_and_occurrence,1,Zombie,NiteWhip,165,0.5,F,NiteWhip,257,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
-dwm2:325,Octoreach,dwm2_only,no_matching_dwm1_record,1,Water,,,,,Octoreach,325,0.5,F,0.5,F,dwm2_only
+dwm2:325,Octoreach,dwm2_only,no_matching_dwm1_record,1,Water,,,,,OctoReach,325,0.5,F,0.5,F,dwm2_only
 shared:oniono,Oniono,shared,case_insensitive_name_and_occurrence,1,Plant,Oniono,99,0.5,F,Oniono,151,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
 shared:phoenix,Phoenix,shared,case_insensitive_name_and_occurrence,1,Bird,Phoenix,85,0.5,F,Phoenix,124,0.5,F,0.5,F,higher_of_dwm1_and_dwm2
 dwm2:311,ProtoMech,dwm2_only,no_matching_dwm1_record,1,Material,,,,,ProtoMech,311,0.5,F,0.5,F,dwm2_only
@@ -221,7 +221,7 @@ dwm2:333,Scallopa,dwm2_only,no_matching_dwm1_record,1,Water,,,,,Scallopa,333,1,D
 shared:servant,Servant,shared,case_insensitive_name_and_occurrence,1,Zombie,Servant,173,1,D,Servant,267,1,D,1,D,higher_of_dwm1_and_dwm2
 dwm2:197,Sickler,dwm2_only,no_matching_dwm1_record,1,Bug,,,,,Sickler,197,1,D,1,D,dwm2_only
 shared:skydragon,SkyDragon,shared,case_insensitive_name_and_occurrence,1,Dragon,SkyDragon,43,1,D,SkyDragon,62,1,D,1,D,higher_of_dwm1_and_dwm2
-shared:slimeborg,SlimeBorg,shared,case_insensitive_name_and_occurrence,1,Slime,SlimeBorg,12,1,D,SlimeBorg,14,1,D,1,D,higher_of_dwm1_and_dwm2
+shared:slimeborg,SlimeBorg,shared,case_insensitive_name_and_occurrence,1,Slime,SlimeBorg,12,1,D,Slimeborg,14,1,D,1,D,higher_of_dwm1_and_dwm2
 shared:spikerous,Spikerous,shared,case_insensitive_name_and_occurrence,1,Dragon,Spikerous,36,1,D,Spikerous,55,1,D,1,D,higher_of_dwm1_and_dwm2
 shared:spotking,SpotKing,shared,case_insensitive_name_and_occurrence,1,Slime,SpotKing,14,1,D,SpotKing,19,1,D,1,D,higher_of_dwm1_and_dwm2
 dwm2:347,Starfish,dwm2_only,no_matching_dwm1_record,1,Water,,,,,Starfish,347,1,D,1,D,dwm2_only
@@ -279,7 +279,7 @@ dwm2:344,Grakos,dwm2_only,no_matching_dwm1_record,1,Water,,,,,Grakos,344,2.5,C,2
 shared:hargon,Hargon,shared,case_insensitive_name_and_occurrence,1,???,Hargon,202,2.5,C,Hargon,354,2.5,C,2.5,C,higher_of_dwm1_and_dwm2
 dwm2:240,LampGenie,dwm2_only,no_matching_dwm1_record,1,Devil,,,,,LampGenie,240,2.5,C,2.5,C,dwm2_only
 dwm2:65,Orligon,dwm2_only,no_matching_dwm1_record,1,Dragon,,,,,Orligon,65,2.5,C,2.5,C,dwm2_only
-shared:rosevine,Rosevine,shared,case_insensitive_name_and_occurrence,1,Plant,Rosevine,108,2.5,C,Rosevine,162,2.5,C,2.5,C,higher_of_dwm1_and_dwm2
+shared:rosevine,Rosevine,shared,case_insensitive_name_and_occurrence,1,Plant,Rosevine,108,2.5,C,RoseVine,162,2.5,C,2.5,C,higher_of_dwm1_and_dwm2
 dwm2:200,Skularach,dwm2_only,no_matching_dwm1_record,1,Bug,,,,,Skularach,200,2.5,C,2.5,C,dwm2_only
 dwm2:341,WhaleMage,dwm2_only,no_matching_dwm1_record,1,Water,,,,,WhaleMage,341,2.5,C,2.5,C,dwm2_only
 shared:baramos,Baramos,shared,case_insensitive_name_and_occurrence,1,???,Baramos,204,3,B,Baramos,357,3,B,3,B,higher_of_dwm1_and_dwm2
@@ -295,7 +295,7 @@ shared:mudou,Mudou,shared,case_insensitive_name_and_occurrence,1,???,Mudou,210,3
 shared:pizzaro,Pizzaro,shared,case_insensitive_name_and_occurrence,1,???,Pizzaro,206,3.5,B,Pizzaro,360,3,B,3.5,B,higher_of_dwm1_and_dwm2
 shared:zoma,Zoma,shared,case_insensitive_name_and_occurrence,1,???,Zoma,205,3.5,B,Zoma,358,3.5,B,3.5,B,higher_of_dwm1_and_dwm2
 shared:esterk,Esterk,shared,case_insensitive_name_and_occurrence,1,???,Esterk,207,4,A,Esterk,362,3.5,B,4,A,higher_of_dwm1_and_dwm2
-dwm2:356,Genosidoh,dwm2_only,no_matching_dwm1_record,1,???,,,,,Genosidoh,356,4,A,4,A,dwm2_only
+dwm2:356,Genosidoh,dwm2_only,no_matching_dwm1_record,1,???,,,,,GenoSidoh,356,4,A,4,A,dwm2_only
 dwm2:25,GranSlime,dwm2_only,no_matching_dwm1_record,1,Slime,,,,,GranSlime,25,4,A,4,A,dwm2_only
 dwm2:345,Poseidon,dwm2_only,no_matching_dwm1_record,1,Water,,,,,Poseidon,345,4,A,4,A,dwm2_only
 dwm2:361,PsychoPiz,dwm2_only,no_matching_dwm1_record,1,???,,,,,PsychoPiz,361,4,A,4,A,dwm2_only
@@ -304,7 +304,7 @@ shared:mirudraas:1,Mirudraas,shared,case_insensitive_name_and_occurrence,1,???,M
 dwm2:370,Orgodemir,dwm2_only_form,known_distinct_form_without_dwm1_counterpart,1,???,,,,,Orgodemir,370,4.5,A,4.5,A,dwm2_only
 shared:deathmore:1,DeathMore,shared,case_insensitive_name_and_occurrence,1,???,DeathMore,211,5,S,DeathMore,366,4,A,5,S,higher_of_dwm1_and_dwm2
 shared:mirudraas:2,Mirudraas,shared,case_insensitive_name_and_occurrence,2,???,Mirudraas,209,5,S,Mirudraas,364,4.5,A,5,S,higher_of_dwm1_and_dwm2
-dwm2:371,Orgodemir,dwm2_only_form,known_distinct_form_without_dwm1_counterpart,2,???,,,,,Orgodemir,371,5,S,5,S,dwm2_only
+dwm2:371,Orgodemir,dwm2_only_form,known_distinct_form_without_dwm1_counterpart,2,???,,,,,Orgodemir2,371,5,S,5,S,dwm2_only
 dwm2:164,Warubou,dwm2_only,no_matching_dwm1_record,1,Plant,,,,,Warubou,164,5,S,5,S,dwm2_only
 shared:watabou,Watabou,shared,case_insensitive_name_and_occurrence,1,Plant,Watabou,109,5,S,Watabou,165,5,S,5,S,higher_of_dwm1_and_dwm2
 dwm2:26,WonderEgg,dwm2_only,no_matching_dwm1_record,1,Slime,,,,,WonderEgg,26,5,S,5,S,dwm2_only
