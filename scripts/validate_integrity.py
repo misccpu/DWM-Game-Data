@@ -43,13 +43,12 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
     for duplicate in duplicate_values(row["name"] for row in skills):
         errors.append(f"{base}/skills.csv: duplicate skill name {duplicate}")
 
-    # Starting-skill fields in DWM2 are known to contain unnormalized names.
-    # Report these as warnings until their source records are fully reconciled.
+    # Starting-skill references must resolve against the game-specific canonical skill table.
     for row_number, monster in enumerate(monsters, start=2):
         for field in ("skill1", "skill2", "skill3"):
             skill = monster[field].strip()
             if skill and skill not in skill_names:
-                warnings.append(
+                errors.append(
                     f"{base}/monsters.csv:{row_number}:{field}: "
                     f"{monster['name']} references skill not found in skills.csv: {skill}"
                 )
@@ -88,6 +87,37 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
                     f"{base}/breeding_recipes.csv:{row_number}:{field}: "
                     "offspring_id is blank"
                 )
+
+    # Shared form mapping must cover every canonical monster exactly once.
+    form_rows = [row for row in read_csv("games/shared/monster_forms.csv")
+                 if row["game"].lower() == game]
+    form_ids = [row["monster_id"] for row in form_rows]
+    form_names = [row["form_name"] for row in form_rows]
+    for duplicate in duplicate_values(form_ids):
+        errors.append(f"games/shared/monster_forms.csv: duplicate {game.upper()} monster_id {duplicate}")
+    for duplicate in duplicate_values(form_names):
+        errors.append(f"games/shared/monster_forms.csv: duplicate {game.upper()} form_name {duplicate}")
+    missing_forms = sorted(monster_ids - set(form_ids))
+    extra_forms = sorted(set(form_ids) - monster_ids)
+    if missing_forms:
+        errors.append(f"games/shared/monster_forms.csv: {game.upper()} monsters missing form mappings: {', '.join(missing_forms)}")
+    if extra_forms:
+        errors.append(f"games/shared/monster_forms.csv: {game.upper()} form mappings reference unknown monster IDs: {', '.join(extra_forms)}")
+
+    # Consolidated Library transcription is a dependent dataset: all names,
+    # skills, and screenshot paths must resolve against canonical game data.
+    transcription_path = f"reference/transcriptions/{game}_library_transcription.csv"
+    for row_number, entry in enumerate(read_csv(transcription_path), start=2):
+        name = entry["monster_name"].strip()
+        if name not in {monster["name"] for monster in monsters}:
+            errors.append(f"{transcription_path}:{row_number}: unknown canonical monster name {name!r}")
+        for field in ("skill_1", "skill_2", "skill_3"):
+            skill = entry[field].strip()
+            if skill and skill not in skill_names:
+                errors.append(f"{transcription_path}:{row_number}:{field}: unknown canonical skill {skill!r}")
+        screenshot = entry["source_screenshot"].strip()
+        if screenshot and not (ROOT / screenshot).is_file():
+            errors.append(f"{transcription_path}:{row_number}: missing screenshot {screenshot!r}")
 
     return errors, warnings
 
