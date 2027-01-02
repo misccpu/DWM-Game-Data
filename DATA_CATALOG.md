@@ -14,6 +14,7 @@ This catalog distinguishes canonical game facts from derived project-specific ev
 | `games/dwm1/breeding_recipes.csv` | DWM1 breeding recipe records | General game-data consumers |
 | `games/dwm1/growths_by_level.csv` | DWM1 level-by-level growth reference | General game-data consumers |
 | `games/dwm2/monsters.csv` | DWM2 monster reference data | General game-data consumers |
+| `games/shared/monster_forms.csv` | Game-specific mapping of every monster ID to a canonical name, stable form name, and form sequence | Screenshot naming, form-level references, and cross-dataset integrity checks |
 | `games/dwm2/skills.csv` | DWM2 skill acquisition requirements | General game-data consumers |
 | `games/dwm2/resistances.csv` | DWM2 resistance identifiers and associated skills | General game-data consumers |
 | `games/dwm2/upgrades.csv` | Currently confirmed DWM2 skill-upgrade relationships | General game-data consumers; known incomplete coverage |
