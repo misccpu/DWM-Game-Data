@@ -113,9 +113,9 @@ def check_game(game: str) -> tuple[list[str], list[str]]:
         screenshot_name = Path(screenshot).stem if screenshot else ""
         form = form_by_name.get(screenshot_name)
         canonical_monster = monster_by_id.get(form["monster_id"]) if form else monster_by_name.get(name)
-        if not form:
+        if not form and entry.get("review_status") != "needs_review":
             errors.append(f"{transcription_path}:{row_number}: screenshot form {screenshot_name!r} has no canonical form mapping")
-        elif form["monster_name"] != name:
+        elif form and form["monster_name"] != name:
             errors.append(f"{transcription_path}:{row_number}: screenshot form {screenshot_name!r} maps to {form['monster_name']!r}, not {name!r}")
         if canonical_monster:
             for transcription_field, monster_field in (("skill_1", "skill1"), ("skill_2", "skill2"), ("skill_3", "skill3")):
